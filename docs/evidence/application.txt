@@ -1,0 +1,84 @@
+00:00 +0: loading app/test/adaptive_test.dart
+00:00 +0: app/test/adaptive_test.dart: (setUpAll)
+00:00 +0: app/test/adaptive_test.dart: Q1 fixed safety, notices and undo at Size(320.0, 568.0), large RTL false
+00:02 +1: app/test/adaptive_test.dart: Q1 fixed safety, notices and undo at Size(320.0, 568.0), large RTL true
+00:02 +2: app/test/adaptive_test.dart: Q1 fixed safety, notices and undo at Size(360.0, 800.0), large RTL false
+00:02 +3: app/test/adaptive_test.dart: Q1 fixed safety, notices and undo at Size(360.0, 800.0), large RTL true
+00:02 +4: app/test/adaptive_test.dart: Q1 fixed safety, notices and undo at Size(412.0, 915.0), large RTL false
+00:02 +5: app/test/adaptive_test.dart: Q1 fixed safety, notices and undo at Size(412.0, 915.0), large RTL true
+00:02 +6: app/test/adaptive_test.dart: AC-X1 expanded strings fit the rail layout and schedule opens
+00:03 +7: app/test/adaptive_test.dart: Rating choices have distinct speech, targets and gaps
+00:03 +8: app/test/adaptive_test.dart: Keyboard leaves the check-in save action reachable
+00:03 +9: app/test/adaptive_test.dart: Q2 colliding times keep every routine and open the matching cluster
+00:04 +10: app/test/adaptive_test.dart: Q2 an oversized single label falls back to Day Line
+00:04 +11: app/test/adaptive_test.dart: Q2 progress cannot shift the track or current time marker
+00:04 +12: app/test/adaptive_test.dart: Denied notifications and a locked Vault allow a current routine link
+00:05 +13: app/test/adaptive_test.dart: A locked photo route cannot reveal thumbnails
+00:05 +14: app/test/adaptive_test.dart: Q3 freezing a missed day preserves prior credit without counting the miss
+00:05 +15: app/test/adaptive_test.dart: Q3 replanning and ending a pause recalculate only eligible steps
+00:05 +16: app/test/adaptive_test.dart: Only successful backdated edits and deletions increment revisions
+00:05 +17: app/test/adaptive_test.dart: AC-X1 text and non-text contrast in both palettes
+00:05 +18: app/test/adaptive_test.dart: (tearDownAll)
+00:05 +18: loading app/test/habits_test.dart
+00:08 +18: app/test/habits_test.dart: O1 | year range and exact boundary
+00:08 +19: app/test/habits_test.dart: O1b/c | ambiguous year and No leave no setup or profile
+00:10 +20: app/test/habits_test.dart: AC-A4 | stale reminder generation cannot open an active occurrence
+00:11 +21: app/test/habits_test.dart: Offline launch recovery allows a limited diagnostics view and retry
+00:11 +22: app/test/habits_test.dart: AC-R1, M1, C1, X2 | offline setup, denied reminders, session, rating, report
+00:12 +23: app/test/habits_test.dart: AC-M1 | duplicate tap, failed save, retry and undo
+00:13 +24: app/test/habits_test.dart: AC-R2 | nested step edits are drafts, with retry and immutable session snapshots
+00:14 +25: app/test/habits_test.dart: AC-R2 | unsaved exit preserves the previous plan after discard
+00:15 +26: app/test/habits_test.dart: AC-R3 | accessible move updates future steps and preserves history
+00:15 +27: app/test/habits_test.dart: AC-M2 | timer pause, extend, restart and explicit completion
+00:15 +28: loading app/test/progress_test.dart
+00:19 +28: app/test/progress_test.dart: AC-C3: require at least 5 distinct ratings in each adjacent week
+00:19 +29: app/test/progress_test.dart: AC-C2: compare unrounded values at both thresholds, and keep mixed evidence
+00:19 +30: app/test/progress_test.dart: Q7: 11/13 eligible, 24/7 to 21/6 ratings, four counted breakout days
+00:19 +31: app/test/progress_test.dart: AC-R4: future days, manual runs and excused steps never create a denominator
+00:19 +32: app/test/progress_test.dart: AC-S1: only adjacent flags suggest a pause. No automatic pause
+00:19 +33: app/test/progress_test.dart: Q4: emergency takes priority, opens only the empty dialer adapter, and deselects
+00:22 +34: app/test/progress_test.dart: Progress and Details expand independently and preserve table mode
+00:23 +35: app/test/progress_test.dart: Product start survives a save failure, opens patch guidance and supports Undo
+00:28 +36: loading app/test/render_test.dart
+00:33 +36: app/test/render_test.dart: (setUpAll)
+00:33 +36: app/test/render_test.dart: Render today
+00:37 +37: app/test/render_test.dart: Render routine
+00:37 +38: app/test/render_test.dart: Render editor
+00:38 +39: app/test/render_test.dart: Render session
+00:38 +40: app/test/render_test.dart: Render checkin
+00:39 +41: app/test/render_test.dart: Render reports
+00:39 +42: app/test/render_test.dart: Render more
+00:40 +43: app/test/render_test.dart: Render locked
+00:40 +44: app/test/render_test.dart: Render welcome
+00:41 +45: app/test/render_test.dart: Render safety
+00:41 +46: app/test/render_test.dart: Render reminders
+00:41 +47: app/test/render_test.dart: Render status
+00:41 +48: app/test/render_test.dart: Render intro
+00:42 +49: app/test/render_test.dart: Render history
+00:42 +50: app/test/render_test.dart: Render profile
+00:42 +51: app/test/render_test.dart: Render privacy
+00:42 +52: app/test/render_test.dart: Render diagnostics
+00:43 +53: app/test/render_test.dart: Render appearance
+00:43 +54: app/test/render_test.dart: Render data
+00:43 +55: app/test/render_test.dart: Render about
+00:43 +56: app/test/render_test.dart: Render products
+00:43 +57: app/test/render_test.dart: Render step
+00:44 +58: app/test/render_test.dart: Render templates
+00:44 +59: app/test/render_test.dart: Render pause
+00:44 +60: app/test/render_test.dart: Render empty
+00:44 +61: app/test/render_test.dart: Render alldone
+00:45 +62: app/test/render_test.dart: Render long
+00:45 +63: app/test/render_test.dart: Render cluster
+00:45 +64: app/test/render_test.dart: Render week
+00:45 +65: app/test/render_test.dart: Render gallery
+00:46 +66: app/test/render_test.dart: Render dark
+00:46 +67: app/test/render_test.dart: Render large
+00:46 +68: app/test/render_test.dart: Render tablet
+00:46 +69: app/test/render_test.dart: (tearDownAll)
+00:46 +69: loading app/test/vault_test.dart
+00:50 +69: app/test/vault_test.dart: AC-V6 | unacknowledged secure window blocks even credentials
+00:51 +70: app/test/vault_test.dart: AC-V2 | fifth wrong attempt delays access and never wipes
+00:52 +71: app/test/vault_test.dart: Q6 | Compare is available after auth only, locking removes its controls
+00:53 +72: app/test/vault_test.dart: AC-P2 | manual camera stays idle until the shutter is used
+00:54 +73: app/test/vault_test.dart: Q5 | setup stage deep link cannot reveal a code
+00:54 +74: All tests passed!

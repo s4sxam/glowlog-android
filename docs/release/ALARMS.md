@@ -1,0 +1,37 @@
+# Android reminder verification
+
+**Internal evaluation only.** The physical-device release gate is open. No OEM reliability percentage or pre-unlock delivery claim follows from the host tests.
+
+## Code and data boundaries
+
+- `app/lib/reminders.dart` constructs up to seven civil days of routine, patch, weekly, Photo Day and elapsed timer candidates. Routine slots use the active revision. An already started, closed, paused-out or superseded occurrence cannot create a new routine reminder. A weekly report and Photo Day on the same day share one slot. Returning to the app renews coverage.
+- `app/lib/journal_model.dart` and `app/lib/data/journal.dart` commit state and a revision marker together. `Reminders.prepare` asks the receiver to pause delivery during a change. After a successful commit the app projects the latest plan and acknowledges the matching revision. Foreground reconciliation recomputes from durable data. A failed bridge call leaves pending work for the next open.
+- `app/pigeons/reminders.dart` defines Pigeon 31.1.0 messages and protocol version 1. From `app`, run `dart run pigeon --input pigeons/reminders.dart` to regenerate both clients. `ReminderBridge.kt` connects the generated host to a single serial lane shared with `AlarmReceiver.kt`.
+- `AlarmAndroid.kt` owns six generic notification channels, immutable explicit pending intents, the exact alarm permission check and inexact fallback. A permission or channel block suppresses delivery. A user can still complete a routine without notifications. `habits_reminders.dart` exposes settings, restrictions, test post status, current budget and device help.
+- `AlarmEngine.kt` owns action tokens, one 30-minute follow-up, same-day 5/10/15-minute snooze, quiet hours, supplementary reservations, duplicate admission and post-attempt accounting. The default three-nudge cap excludes routine alarms, snooze, timers and explicit tests. A claim is saved before posting. An uncertain charge is retained. At most two current cues and up to 30 calendar slots are selected, with a combined active target of 31. Future slots refill on delivery and reconciliation.
+- `AlarmJournal.kt` keeps two no-backup files. The device-protected index contains only a random slot token, generation, local minute, weekday mask, UTC alarm instant, generic channel and state. Device protection offers weaker confidentiality. The credential-protected delivery file holds pseudonymous slots, a bounded queue of 32 action receipts, relative deadlines and recent attempt accounting. Neither file holds names, care details, journal notes, photo identifiers or Vault credentials. Skip receipts use the original civil date and generation. Replaying a receipt cannot complete an already started step.
+- `habits_session.dart` interpolates native elapsed time while counting and requests keep-screen-on only while running in the foreground. Restore checks boot continuity. A different boot or unverifiable restored deadline asks for a restart. A timer cue does not complete a step.
+
+## Host evidence and limitations
+
+The policy suite in `app/android/app/src/test/kotlin/dev/quietlight/glowlog/AlarmPolicyTest.kt` passed **8 of 8** on JDK 17 with JUnit 4.13.2, compiled independently with the Gradle-distributed Kotlin compiler. The result applies to the pure policy functions. Reproduce from `app/android` with `gradlew.bat :app:testDebugUnitTest --tests dev.quietlight.glowlog.AlarmPolicyTest` after Flutter resolves dependencies. It covers DST gap and overlap, local-time preservation in another zone, quiet interval boundaries, priority reservations, stale or claimed callbacks, bucket boundaries and boot continuity.
+
+The projection and restoration cases are in `app/test/reminder_projection_test.dart`. Run `flutter test --no-pub test/reminder_projection_test.dart test/habits_test.dart` from `app`. See [verification](VERIFICATION.md) for executed Flutter and Android results. A widget fixture simulates the permission answer only in a debug test without an attached host.
+
+A successful NotificationManager call measures a post attempt. On time covers 0 through 60 seconds. Late covers over 60 through 600 seconds. An eligible attempt absent after 600 seconds is missed. Visibility, vibration and sound are separate observations. Diagnostics expose recent routine buckets. Separate force-stop attribution, a complete per-mode diagnostic export, long-run receiver recovery and crash-atomic projection fault injection remain open. The app cannot prove that a user heard an alert. The native index can re-arm safe generic slots during locked boot, but the current user-facing guidance requires unlocking and reopening after restart. Explicit force-stop also requires reopening.
+
+## Required Android checks
+
+Use fabricated journal entries only. Record the app build hash, OS API, device family, zone, relevant user settings and timing bucket. Keep private media, raw schedule identifiers and user content out of evidence. All rows below require device evidence unless superseded in the verification report.
+
+| Master | Procedure | Required observations |
+|---|---|---|
+| AC-R1, AC-A2 | Set morning and night times. Allow notifications and deny exact access, then grant and revoke it. Disable the routine channel separately. | Check approximate warning, real OS scheduling mode, blocked channel state and recovery on return. |
+| AC-A1, AC-A6 | Reboot with a secure lock. Keep locked through one alarm, then unlock and reopen. Repeat after unlocking before the slot. Force-stop and reopen separately. | Generic pre-unlock content only if supported, no duplicate after reconciliation, no launch while locked, no delivery promise after force-stop. |
+| AC-A3 | Cross a time zone and midnight. Test a spring gap and both folds of an autumn overlap. Move the clock back after posting. | Local minute retained, gap moved to the first valid instant, earlier overlap used once, no replay. |
+| AC-A4 | Arrange routine, combined weekly, patch and follow-up slots. Change the budget to zero and one. Cross overnight quiet hours and restart. | Three supplementary posts at most by default. Preserve prior charges, drop follow-up first, leave user alarms outside the cap. |
+| AC-A5 | Snooze, then change the plan or complete it. Replay a stale callback. Simultaneously press Skip and finish a step. Kill after claiming and before acknowledgement. | No duplicate post, no obsolete session, no lost completed result or duplicate skip. Check one 30-minute follow-up at most. |
+| AC-M2, AC-V5 | Leave Vault locked. Start Routine Mode from a notification, run a timer, background the app, extend or pause, then reboot during another countdown. | Keep screen awake while running, generic cue only for an active background timer, interruption after reboot, no automatic completion or Vault access. |
+| AC-X2 | Deny notifications, disable exact access, turn on Do Not Disturb and battery saver. Send a 10-second test and leave the screen. | Routine still usable, accurate status and test outcome after return. Distinguish post attempt from seeing or hearing it. |
+
+Master §19.3 requires Pixel, Samsung, Xiaomi/Redmi, Oppo/Vivo or Realme, OnePlus and Motorola. Include eight hours screen-off, battery saver, Do Not Disturb, swiping away the app, reboot, zone/DST and permission changes. The lab target per device is zero misses and at most one late in roughly 14 alarms over a week. The beta target is at least 98% on time across at least 1,000 measured events. Smaller samples are directional.

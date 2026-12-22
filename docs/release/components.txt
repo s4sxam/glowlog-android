@@ -1,0 +1,27 @@
+00:00 +0: loading glowlog_components/test/behavior_test.dart
+00:00 +0: glowlog_components/test/behavior_test.dart: Q2 responsive weekday boundaries, mirrored clock and repeated cluster
+00:00 +1: glowlog_components/test/behavior_test.dart: Q6 exact fraction, endpoints and invalid span
+00:00 +2: glowlog_components/test/behavior_test.dart: Q7 consistency, gaps and zero denominator
+00:00 +3: glowlog_components/test/behavior_test.dart: AC-M2 deadline rounds up, rejects reboot
+00:00 +4: glowlog_components/test/behavior_test.dart: AC-C1 choose once, committed rating offers edit
+00:02 +5: glowlog_components/test/behavior_test.dart: Q2 duplicate times form one ordered action
+00:02 +6: glowlog_components/test/behavior_test.dart: Q4 emergency outranks urgent and disables None on the first frame
+00:02 +7: glowlog_components/test/behavior_test.dart: Q5 no media on a credential lease or after revoke
+00:02 +8: glowlog_components/test/behavior_test.dart: Q5 masked recovery never reads any group
+00:02 +9: glowlog_components/test/behavior_test.dart: Manual shutter never overrides a hard gate
+00:02 +10: glowlog_components/test/behavior_test.dart: Single-use export requires a media lease and blocks duplicate taps
+00:02 +11: glowlog_components/test/behavior_test.dart: Q7 Progress revokes before collapse
+00:02 +12: glowlog_components/test/behavior_test.dart: Q7 locked weekly panel cannot leak a date or availability
+00:02 +13: loading glowlog_components/test/catalog_test.dart
+00:07 +13: glowlog_components/test/catalog_test.dart: 100 components at 360.0 dp, scale 1.0, RTL false
+00:11 +14: glowlog_components/test/catalog_test.dart: 100 components at 288.0 dp, scale 2.0, RTL true
+00:12 +15: glowlog_components/test/catalog_test.dart: 100 components at 840.0 dp, scale 1.5, RTL false
+00:14 +16: loading glowlog_components/test/interaction_test.dart
+00:19 +16: glowlog_components/test/interaction_test.dart: One group can navigate past a disabled radio with arrow keys
+00:21 +17: glowlog_components/test/interaction_test.dart: A revoked session immediately clears the visible note
+00:22 +18: glowlog_components/test/interaction_test.dart: The same summary stays visible while toggling a data table
+00:22 +19: glowlog_components/test/interaction_test.dart: An explicit Continue submits once and clears a synthetic PIN
+00:22 +20: glowlog_components/test/interaction_test.dart: Discard stale time picker result after value changes
+00:22 +21: glowlog_components/test/interaction_test.dart: A dirty sheet checks one pending back request and can stay open
+00:22 +22: All tests passed!
+

@@ -1,0 +1,36 @@
+**/build/
+**/.dart_tool/
+**/.gradle/
+**/.idea/
+**/*.jks
+**/*.p12
+**/*.keystore
+**/.flutter-plugins-dependencies
+**/local.properties
+**/.kotlin/
+**/.cxx/
+
+# Local credentials and signing files
+.env
+.env.*
+!.env.example
+*.secret
+*.pfx
+*.pem
+*.key
+key.properties
+keystore.properties
+signing.properties
+
+# Local builds, test data and device exports
+*.apk
+*.aab
+*.apks
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.hprof
+coverage/
+.DS_Store
+Thumbs.db

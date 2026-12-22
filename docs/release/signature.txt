@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=GlowLog Internal Test
+Signer #1 certificate SHA-256 digest: 2efa6f45bb04d159f567bf24b0cd1eb0977894cf698cfc1e199c66a54ac76ff6
+Signer #1 certificate SHA-1 digest: 820ea3c8c7b9aff5c1dfd2ed9888cb969136132b
+Signer #1 certificate MD5 digest: 2bad20020f4b5add8566fd01a2bd6c84
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: 04a03854f4189a9fb3775421153b947fc1691ba177cb1b59c43a86e75f8534ba
+Signer #1 public key SHA-1 digest: b9a8b4add2d3c23ec13c2bb40d955512bacfed66
+Signer #1 public key MD5 digest: dd416b6659f9ad2a38d7eeb0503c1f2f

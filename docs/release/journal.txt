@@ -1,0 +1,14 @@
+00:00 +0: loading app/test/journal_test.dart
+00:00 +0: S1 | read-only engine reply opens, commits and reopens the encrypted journal
+00:00 +1: Startup diagnostics discard paths, SQL statements and error messages
+00:00 +2: AC-R2/R3/R4 | encrypted restart, old snapshots, reorder and gap days
+00:01 +3: S1 | encrypted v1 fixture migrates without altering the original log
+00:01 +4: S1 | wrong key cannot replace a previously encrypted file
+Shell: 2026-12-22 13:15:17.874: ERROR CORE sqlcipher_page_cipher: hmac check failed for pgno=1
+Shell: 2026-12-22 13:15:17.881: ERROR CORE sqlite3Codec: error decrypting page 1 data: 1
+Shell: 2026-12-22 13:15:17.881: ERROR CORE sqlcipher_codec_ctx_set_error: 1 lock=0
+00:01 +5: AC-R2 | duplicate step identity rolls the whole transaction back
+00:01 +6: A failed write retains the last good frame and retries exactly once
+00:01 +7: AC-M1/R4 | skipped, excused, neutral and duplicate civil days
+00:01 +8: All tests passed!
+

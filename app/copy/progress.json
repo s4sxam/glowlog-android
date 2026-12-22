@@ -1,0 +1,1142 @@
+{
+  "pref_skin": "Skin profile and safety",
+  "@pref_skin": {
+    "description": "NEEDS_CLINICAL_REVIEW | pref skin"
+  },
+  "pref_vault": "Vault settings",
+  "@pref_vault": {
+    "description": "pref vault"
+  },
+  "pref_recovery": "Recovery and backup",
+  "@pref_recovery": {
+    "description": "pref recovery"
+  },
+  "pref_privacy": "What the Vault can and can’t do",
+  "@pref_privacy": {
+    "description": "pref privacy"
+  },
+  "pref_vault_empty": "Not set up",
+  "@pref_vault_empty": {
+    "description": "pref vault empty"
+  },
+  "pref_reminders": "Reminders",
+  "@pref_reminders": {
+    "description": "pref reminders"
+  },
+  "pref_reminder_settings": "Reminder settings",
+  "@pref_reminder_settings": {
+    "description": "pref reminder settings"
+  },
+  "pref_needs_help": "Needs a look",
+  "@pref_needs_help": {
+    "description": "pref needs help"
+  },
+  "pref_display": "Display and language",
+  "@pref_display": {
+    "description": "pref display"
+  },
+  "pref_appearance": "Appearance and accessibility",
+  "@pref_appearance": {
+    "description": "pref appearance"
+  },
+  "pref_language": "Language",
+  "@pref_language": {
+    "description": "pref language"
+  },
+  "pref_english": "English",
+  "@pref_english": {
+    "description": "pref english"
+  },
+  "pref_language_os": "Open app language settings",
+  "@pref_language_os": {
+    "description": "pref language os"
+  },
+  "pref_language_beta": "English is the only language in the private beta.",
+  "@pref_language_beta": {
+    "description": "pref language beta"
+  },
+  "pref_language_unavailable": "This phone doesn’t offer per-app language settings. GlowLog will use English.",
+  "@pref_language_unavailable": {
+    "description": "pref language unavailable"
+  },
+  "pref_data_group": "App and data",
+  "@pref_data_group": {
+    "description": "pref data group"
+  },
+  "pref_data": "Data and deletion",
+  "@pref_data": {
+    "description": "pref data"
+  },
+  "pref_diagnostics": "Diagnostics",
+  "@pref_diagnostics": {
+    "description": "pref diagnostics"
+  },
+  "pref_about": "About",
+  "@pref_about": {
+    "description": "pref about"
+  },
+  "pref_gallery": "Preview tools",
+  "@pref_gallery": {
+    "description": "pref gallery"
+  },
+  "pref_skin_notice": "Changing your profile won’t change your routines.",
+  "@pref_skin_notice": {
+    "description": "pref skin notice"
+  },
+  "pref_pregnant": "Pregnant, breastfeeding or trying to conceive",
+  "@pref_pregnant": {
+    "description": "NEEDS_CLINICAL_REVIEW | pref pregnant"
+  },
+  "pref_pregnant_detail": "Shows “Ask your doctor” on retinoid steps. Stored only on this phone.",
+  "@pref_pregnant_detail": {
+    "description": "NEEDS_CLINICAL_REVIEW | pref pregnant detail"
+  },
+  "pref_skin_help": "About the Safety Net",
+  "@pref_skin_help": {
+    "description": "NEEDS_CLINICAL_REVIEW | pref skin help"
+  },
+  "pref_skin_body": "If your skin feels irritated, open the safety checklist from Today or during any routine. A pause always needs your confirmation.",
+  "@pref_skin_body": {
+    "description": "pref skin body"
+  },
+  "pref_theme": "Theme",
+  "@pref_theme": {
+    "description": "pref theme"
+  },
+  "pref_system": "System",
+  "@pref_system": {
+    "description": "pref system"
+  },
+  "pref_motion": "Reduce motion",
+  "@pref_motion": {
+    "description": "pref motion"
+  },
+  "pref_motion_follow": "Follow system",
+  "@pref_motion_follow": {
+    "description": "pref motion follow"
+  },
+  "pref_motion_reduce": "Reduce",
+  "@pref_motion_reduce": {
+    "description": "pref motion reduce"
+  },
+  "pref_motion_full": "Full",
+  "@pref_motion_full": {
+    "description": "pref motion full"
+  },
+  "pref_motion_os": "Your phone has reduced motion on. Full motion is unavailable.",
+  "@pref_motion_os": {
+    "description": "pref motion os"
+  },
+  "pref_haptics": "Haptics",
+  "@pref_haptics": {
+    "description": "pref haptics"
+  },
+  "pref_size": "Text size",
+  "@pref_size": {
+    "description": "pref size"
+  },
+  "pref_size_body": "Uses your phone’s text size and bold text settings.",
+  "@pref_size_body": {
+    "description": "pref size body"
+  },
+  "pref_size_unavailable": "Open your phone’s display settings to change the text size.",
+  "@pref_size_unavailable": {
+    "description": "pref size unavailable"
+  },
+  "pref_timers": "Auto-start step timers",
+  "@pref_timers": {
+    "description": "pref timers"
+  },
+  "pref_setting_error": "Couldn’t save the setting. Try again.",
+  "@pref_setting_error": {
+    "description": "pref setting error"
+  },
+  "pref_intro_privacy": "Photos stay in the private Vault. Daily routines and ratings are separate. You choose what to export.",
+  "@pref_intro_privacy": {
+    "description": "pref intro privacy"
+  },
+  "pref_protect": "What it protects against",
+  "@pref_protect": {
+    "description": "pref protect"
+  },
+  "pref_protect_body": "The Vault is designed to keep photos out of your gallery, cloud photo libraries, backups and recent-app previews. It helps protect photos if someone opens GlowLog or finds your locked phone.",
+  "@pref_protect_body": {
+    "description": "pref protect body"
+  },
+  "pref_limits": "What it can’t protect against",
+  "@pref_limits": {
+    "description": "pref limits"
+  },
+  "pref_limits_body": "A rooted or infected phone, someone who has both your phone and your PIN, or a camera pointed at your screen.",
+  "@pref_limits_body": {
+    "description": "pref limits body"
+  },
+  "pref_tradeoffs": "Trade-offs",
+  "@pref_tradeoffs": {
+    "description": "pref tradeoffs"
+  },
+  "pref_tradeoffs_body": "Routines, ratings and check-in notes open without your Vault PIN. Anyone holding your unlocked phone could see them. Exported files may leave the device through other apps. If you lose your PIN and recovery code, we can’t recover your photos.",
+  "@pref_tradeoffs_body": {
+    "description": "pref tradeoffs body"
+  },
+  "pref_preview_privacy": "This preview uses sample photos. It does not provide protected storage.",
+  "@pref_preview_privacy": {
+    "description": "pref preview privacy"
+  },
+  "pref_wipe_photos": "Keeps routines, ratings, history and the Vault lock.",
+  "@pref_wipe_photos": {
+    "description": "pref wipe photos"
+  },
+  "pref_wipe_all": "Removes routines, photos, ratings, settings and the Vault keys.",
+  "@pref_wipe_all": {
+    "description": "pref wipe all"
+  },
+  "pref_wipe_need": "Fresh authorization is required. External copies and backups remain. Physical erasure from flash storage cannot be guaranteed.",
+  "@pref_wipe_need": {
+    "description": "pref wipe need"
+  },
+  "pref_wipe_result": "Preview photos removed.",
+  "@pref_wipe_result": {
+    "description": "pref wipe result"
+  },
+  "pref_version": "Version 1.0.0 · Build 1",
+  "@pref_version": {
+    "description": "pref version"
+  },
+  "pref_licenses": "Open-source licenses",
+  "@pref_licenses": {
+    "description": "pref licenses"
+  },
+  "pref_clinical": "Content review status",
+  "@pref_clinical": {
+    "description": "NEEDS_CLINICAL_REVIEW | pref clinical"
+  },
+  "pref_clinical_pending": "Safety and skin-care content hasn’t been reviewed by a clinician yet.",
+  "@pref_clinical_pending": {
+    "description": "NEEDS_CLINICAL_REVIEW | pref clinical pending"
+  },
+  "pref_local": "Privacy",
+  "@pref_local": {
+    "description": "pref local"
+  },
+  "pref_local_body": "Your journal stays on this device. GlowLog works offline, without accounts, ads or analytics.",
+  "@pref_local_body": {
+    "description": "pref local body"
+  },
+  "pref_feedback": "Send feedback",
+  "@pref_feedback": {
+    "description": "pref feedback"
+  },
+  "pref_feedback_missing": "The feedback email address hasn’t been set for this build.",
+  "@pref_feedback_missing": {
+    "description": "pref feedback missing"
+  },
+  "pref_diag_intro": "This is exactly what would be shared. Nothing is sent automatically.",
+  "@pref_diag_intro": {
+    "description": "pref diag intro"
+  },
+  "pref_diag_basics": "App and phone basics",
+  "@pref_diag_basics": {
+    "description": "pref diag basics"
+  },
+  "pref_diag_permissions": "Permission states",
+  "@pref_diag_permissions": {
+    "description": "pref diag permissions"
+  },
+  "pref_diag_alarms": "Alarm counts by timing mode",
+  "@pref_diag_alarms": {
+    "description": "pref diag alarms"
+  },
+  "pref_diag_totals": "Routine, check-in and photo totals",
+  "@pref_diag_totals": {
+    "description": "pref diag totals"
+  },
+  "pref_diag_errors": "Error codes",
+  "@pref_diag_errors": {
+    "description": "pref diag errors"
+  },
+  "pref_diag_preview": "Preview",
+  "@pref_diag_preview": {
+    "description": "pref diag preview"
+  },
+  "pref_diag_device": "GlowLog 1.0.0 (1) · Android internal test",
+  "@pref_diag_device": {
+    "description": "pref diag device"
+  },
+  "pref_diag_permission_line": "Reminder mode · {mode}",
+  "@pref_diag_permission_line": {
+    "description": "pref diag permission line",
+    "placeholders": {
+      "mode": {
+        "type": "String",
+        "example": "Example"
+      }
+    }
+  },
+  "pref_diag_disabled": "Off",
+  "@pref_diag_disabled": {
+    "description": "pref diag disabled"
+  },
+  "pref_diag_denied": "Denied",
+  "@pref_diag_denied": {
+    "description": "pref diag denied"
+  },
+  "pref_diag_approximate": "Approximate",
+  "@pref_diag_approximate": {
+    "description": "pref diag approximate"
+  },
+  "pref_diag_exact": "Exact",
+  "@pref_diag_exact": {
+    "description": "pref diag exact"
+  },
+  "pref_diag_alarm_line": "Alarm attempt counts unavailable",
+  "@pref_diag_alarm_line": {
+    "description": "pref diag alarm line"
+  },
+  "pref_diag_totals_line": "Routines · {routines}\nCheck-ins · {checks}\nPhoto total unavailable",
+  "@pref_diag_totals_line": {
+    "description": "pref diag totals line",
+    "placeholders": {
+      "routines": {
+        "type": "int",
+        "example": "5"
+      },
+      "checks": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "pref_diag_none": "No recorded error codes",
+  "@pref_diag_none": {
+    "description": "pref diag none"
+  },
+  "pref_diag_no_selection": "Choose a category to preview it.",
+  "@pref_diag_no_selection": {
+    "description": "pref diag no selection"
+  },
+  "pref_diag_no_personal": "No photos, notes, product names, step titles, rating values, PINs or keys are included.",
+  "@pref_diag_no_personal": {
+    "description": "pref diag no personal"
+  },
+  "pref_diag_copy": "Copy preview",
+  "@pref_diag_copy": {
+    "description": "pref diag copy"
+  },
+  "pref_diag_copied": "Preview copied",
+  "@pref_diag_copied": {
+    "description": "pref diag copied"
+  },
+  "pref_diag_export": "File export isn’t connected. Copy the preview to save it yourself.",
+  "@pref_diag_export": {
+    "description": "pref diag export"
+  },
+  "pref_diag_method": "How timing is measured",
+  "@pref_diag_method": {
+    "description": "pref diag method"
+  },
+  "pref_diag_method_body": "We measure when Android tries to post the reminder. This doesn’t tell us if you saw or heard it.\n\nOn time means within 60 seconds. Late means over 60 seconds and up to 10 minutes. Missed means no successful post attempt within 10 minutes.\n\nDisabled, canceled, force-stopped, blocked and unknown outcomes are counted separately.",
+  "@pref_diag_method_body": {
+    "description": "pref diag method body"
+  },
+  "saf_title": "Sorry your skin feels this way.",
+  "@saf_title": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf title"
+  },
+  "saf_question": "First, any of these right now?",
+  "@saf_question": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf question"
+  },
+  "saf_severe": "Symptoms that are severe or getting worse fast",
+  "@saf_severe": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf severe"
+  },
+  "saf_emergency": "Get emergency help now.",
+  "@saf_emergency": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf emergency"
+  },
+  "saf_call_local": "Call your local emergency number.",
+  "@saf_call_local": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf call local"
+  },
+  "saf_urgent": "Get urgent medical care today.",
+  "@saf_urgent": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf urgent"
+  },
+  "saf_stop_product": "If it’s safe, stop using the product you think caused this. Don’t stop prescribed medicine without asking a doctor or pharmacist.",
+  "@saf_stop_product": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf stop product"
+  },
+  "saf_pause_title": "Give your skin a break",
+  "@saf_pause_title": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf pause title"
+  },
+  "saf_pause_cta": "Pause strong steps and switch",
+  "@saf_pause_cta": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf pause cta"
+  },
+  "saf_pause_action": "Pause strong steps",
+  "@saf_pause_action": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf pause action"
+  },
+  "saf_pause_manual": "My doctor or pharmacist advised this",
+  "@saf_pause_manual": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf pause manual"
+  },
+  "saf_days": "{days} days",
+  "@saf_days": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf days",
+    "placeholders": {
+      "days": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "saf_open": "Until I end it",
+  "@saf_open": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf open"
+  },
+  "saf_pause_untagged": "We can only pause steps you’ve tagged as active. If you think a product is causing this, stop using it if it’s safe to, and ask a pharmacist or doctor.",
+  "@saf_pause_untagged": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf pause untagged"
+  },
+  "saf_pause_period": "Pause strong steps for 7 days until {date}",
+  "@saf_pause_period": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf pause period",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "Example"
+      }
+    }
+  },
+  "saf_pause_affected": "{routine} · {step} ({tag})",
+  "@saf_pause_affected": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf pause affected",
+    "placeholders": {
+      "routine": {
+        "type": "String",
+        "example": "Example"
+      },
+      "step": {
+        "type": "String",
+        "example": "Example"
+      },
+      "tag": {
+        "type": "String",
+        "example": "Example"
+      }
+    }
+  },
+  "saf_gentle": "Switch to a gentle routine",
+  "@saf_gentle": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf gentle"
+  },
+  "saf_gentle_cleanser": "Gentle cleanser",
+  "@saf_gentle_cleanser": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf gentle cleanser"
+  },
+  "saf_gentle_moisturizer": "Moisturizer",
+  "@saf_gentle_moisturizer": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf gentle moisturizer"
+  },
+  "saf_gentle_sunscreen": "Sunscreen",
+  "@saf_gentle_sunscreen": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf gentle sunscreen"
+  },
+  "saf_ask": "If it doesn’t settle, ask a pharmacist or doctor.",
+  "@saf_ask": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf ask"
+  },
+  "saf_end_title": "Bring strong steps back now?",
+  "@saf_end_title": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf end title"
+  },
+  "saf_end_body": "Consider adding them back one at a time. If you’re unsure, ask a pharmacist or doctor.",
+  "@saf_end_body": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf end body"
+  },
+  "saf_end_choice": "Bring back",
+  "@saf_end_choice": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf end choice"
+  },
+  "saf_end_cancel": "Keep paused",
+  "@saf_end_cancel": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf end cancel"
+  },
+  "saf_end_success": "Strong steps are back.",
+  "@saf_end_success": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf end success"
+  },
+  "saf_last_day": "Your pause ends today.",
+  "@saf_last_day": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf last day"
+  },
+  "saf_last_action": "Bring steps back",
+  "@saf_last_action": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf last action"
+  },
+  "saf_pause_error": "Couldn’t update your pause. Try again.",
+  "@saf_pause_error": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf pause error"
+  },
+  "saf_skip_day": "Not now",
+  "@saf_skip_day": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf skip day"
+  },
+  "saf_patch_title": "Patch test first?",
+  "@saf_patch_title": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf patch title"
+  },
+  "saf_patch_step1": "1. Put a small amount on a small area, like the inner forearm.",
+  "@saf_patch_step1": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf patch step1"
+  },
+  "saf_patch_step2": "2. Leave it for 24 hours, or as the product instructions say.",
+  "@saf_patch_step2": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf patch step2"
+  },
+  "saf_patch_step3": "3. If you see redness, itching, swelling or pain, rinse it off and don’t use the product.",
+  "@saf_patch_step3": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf patch step3"
+  },
+  "saf_patch_caveat": "A patch test can catch some reactions, but it can’t promise a product is safe for you.",
+  "@saf_patch_caveat": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf patch caveat"
+  },
+  "saf_patch_tip": "Introduce one new product at a time.",
+  "@saf_patch_tip": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf patch tip"
+  },
+  "saf_patch_rx": "Prescribed by a clinician? Follow their instructions.",
+  "@saf_patch_rx": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf patch rx"
+  },
+  "saf_patch_remind": "Remind me tomorrow to check",
+  "@saf_patch_remind": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf patch remind"
+  },
+  "saf_patch_skip": "Skip patch test",
+  "@saf_patch_skip": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf patch skip"
+  },
+  "saf_patch_budget": "Your daily nudge budget is zero. You can change it in reminder settings.",
+  "@saf_patch_budget": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf patch budget"
+  },
+  "saf_patch_off": "Reminders are off. You can change this in reminder settings.",
+  "@saf_patch_off": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf patch off"
+  },
+  "saf_patch_preview": "We couldn’t save that reminder. Your product change is still logged.",
+  "@saf_patch_preview": {
+    "description": "NEEDS_CLINICAL_REVIEW | saf patch preview"
+  },
+  "prod_log": "Product log",
+  "@prod_log": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod log"
+  },
+  "prod_none": "Nothing logged yet",
+  "@prod_none": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod none"
+  },
+  "prod_empty_body": "Note when you start, stop or swap a product, and it will show up on your photo timeline.",
+  "@prod_empty_body": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod empty body"
+  },
+  "prod_add": "Log a product change",
+  "@prod_add": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod add"
+  },
+  "prod_started": "Started",
+  "@prod_started": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod started"
+  },
+  "prod_stopped": "Stopped",
+  "@prod_stopped": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod stopped"
+  },
+  "prod_replaced": "Replaced",
+  "@prod_replaced": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod replaced"
+  },
+  "prod_name": "Product",
+  "@prod_name": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod name"
+  },
+  "prod_replacement": "New product",
+  "@prod_replacement": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod replacement"
+  },
+  "prod_old": "Previous product",
+  "@prod_old": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod old"
+  },
+  "prod_date": "Date",
+  "@prod_date": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod date"
+  },
+  "prod_required": "Enter a product name.",
+  "@prod_required": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod required"
+  },
+  "prod_tip": "You started {name} {days, plural, =0{today} one{yesterday} other{{days} days ago}}. Changing one thing at a time makes results easier to read.",
+  "@prod_tip": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod tip",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Example"
+      },
+      "days": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "prod_tip_past": "You started {name} on {date}. Changing one thing at a time makes results easier to read.",
+  "@prod_tip_past": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod tip past",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Example"
+      },
+      "date": {
+        "type": "String",
+        "example": "Example"
+      }
+    }
+  },
+  "prod_saved": "Product change logged",
+  "@prod_saved": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod saved"
+  },
+  "prod_event_start": "Started · {name}",
+  "@prod_event_start": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod event start",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Example"
+      }
+    }
+  },
+  "prod_event_stop": "Stopped · {name}",
+  "@prod_event_stop": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod event stop",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Example"
+      }
+    }
+  },
+  "prod_event_replace": "Replaced {name} with {replacement}",
+  "@prod_event_replace": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod event replace",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Example"
+      },
+      "replacement": {
+        "type": "String",
+        "example": "Example"
+      }
+    }
+  },
+  "prod_validate_date": "Choose today or an earlier date.",
+  "@prod_validate_date": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod validate date"
+  },
+  "prod_optional_note": "Note (optional)",
+  "@prod_optional_note": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod optional note"
+  },
+  "rep_range": "{from} – {through}",
+  "@rep_range": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep range",
+    "placeholders": {
+      "from": {
+        "type": "String",
+        "example": "Example"
+      },
+      "through": {
+        "type": "String",
+        "example": "Example"
+      }
+    }
+  },
+  "rep_previous": "Previous week, {period}",
+  "@rep_previous": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep previous",
+    "placeholders": {
+      "period": {
+        "type": "String",
+        "example": "Example"
+      }
+    }
+  },
+  "rep_next": "Next week, {period}",
+  "@rep_next": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep next",
+    "placeholders": {
+      "period": {
+        "type": "String",
+        "example": "Example"
+      }
+    }
+  },
+  "rep_unavailable": "That week is unavailable.",
+  "@rep_unavailable": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep unavailable"
+  },
+  "rep_today": "Go to Today",
+  "@rep_today": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep today"
+  },
+  "rep_empty": "Nothing logged this week",
+  "@rep_empty": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep empty"
+  },
+  "rep_empty_body": "Ratings and routine steps will appear here as you log them.",
+  "@rep_empty_body": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep empty body"
+  },
+  "rep_building": "Your first report builds as you log.",
+  "@rep_building": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep building"
+  },
+  "rep_first_end": "Your week ends on {date}.",
+  "@rep_first_end": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep first end",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "Example"
+      }
+    }
+  },
+  "rep_no_work": "N/A · Strong steps were paused",
+  "@rep_no_work": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep no work"
+  },
+  "rep_consistency_label": "{percent}, {done} of {eligible} steps done",
+  "@rep_consistency_label": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep consistency label",
+    "placeholders": {
+      "percent": {
+        "type": "String",
+        "example": "Example"
+      },
+      "done": {
+        "type": "int",
+        "example": "5"
+      },
+      "eligible": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "rep_trend": "Skin trend",
+  "@rep_trend": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep trend"
+  },
+  "rep_averages": "Average rating went from {before} to {after}",
+  "@rep_averages": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep averages",
+    "placeholders": {
+      "before": {
+        "type": "String",
+        "example": "Example"
+      },
+      "after": {
+        "type": "String",
+        "example": "Example"
+      }
+    }
+  },
+  "rep_rating_count": "{previous, plural, one{1 rating last week} other{{previous} ratings last week}} · {current} this week",
+  "@rep_rating_count": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep rating count",
+    "placeholders": {
+      "previous": {
+        "type": "int",
+        "example": "5"
+      },
+      "current": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "rep_trend_down": "Ratings change for many reasons. If your skin feels irritated, see options.",
+  "@rep_trend_down": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep trend down"
+  },
+  "rep_trend_need": "A trend needs 5 ratings in each of two weeks. You have {previous} and {current}.",
+  "@rep_trend_need": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep trend need",
+    "placeholders": {
+      "previous": {
+        "type": "int",
+        "example": "5"
+      },
+      "current": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "rep_mixed": "Your ratings and breakout counts tell different stories.",
+  "@rep_mixed": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep mixed"
+  },
+  "rep_all_excused": "All planned steps were paused this week.",
+  "@rep_all_excused": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep all excused"
+  },
+  "rep_some_excused": "Your paused steps were left out of consistency.",
+  "@rep_some_excused": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep some excused"
+  },
+  "rep_logged": "You logged a rating on {n, plural, one{one day} other{{n} days}} this week.",
+  "@rep_logged": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep logged",
+    "placeholders": {
+      "n": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "rep_so_far": "You’ve logged {n, plural, one{one rating} other{{n} ratings}} this week.",
+  "@rep_so_far": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep so far",
+    "placeholders": {
+      "n": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "rep_finished": "You finished {n, plural, one{one step} other{{n} steps}} this week.",
+  "@rep_finished": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep finished",
+    "placeholders": {
+      "n": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "rep_progress_hint": "Photos, daily activity and breakouts",
+  "@rep_progress_hint": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep progress hint"
+  },
+  "rep_details_hint": "Skipped steps, statistics and calculations",
+  "@rep_details_hint": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep details hint"
+  },
+  "rep_skipped": "Skipped steps",
+  "@rep_skipped": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep skipped"
+  },
+  "rep_no_skips": "No skipped steps this week.",
+  "@rep_no_skips": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep no skips"
+  },
+  "rep_excused": "Excused steps",
+  "@rep_excused": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep excused"
+  },
+  "rep_not_counted": "Left out of consistency",
+  "@rep_not_counted": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep not counted"
+  },
+  "rep_reason_count": "{reason} · {count}",
+  "@rep_reason_count": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep reason count",
+    "placeholders": {
+      "reason": {
+        "type": "String",
+        "example": "Example"
+      },
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "rep_reason_pause": "Strong steps paused",
+  "@rep_reason_pause": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep reason pause"
+  },
+  "rep_reason_skip": "Skipped",
+  "@rep_reason_skip": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep reason skip"
+  },
+  "rep_reason_other": "Something else",
+  "@rep_reason_other": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep reason other"
+  },
+  "rep_reason_time": "I don’t have time",
+  "@rep_reason_time": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep reason time"
+  },
+  "rep_reason_out": "I ran out of product",
+  "@rep_reason_out": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep reason out"
+  },
+  "rep_stats": "Also this week",
+  "@rep_stats": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep stats"
+  },
+  "rep_streak": "Streak",
+  "@rep_streak": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep streak"
+  },
+  "rep_best": "Best streak",
+  "@rep_best": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep best"
+  },
+  "rep_freezes": "Freezes used",
+  "@rep_freezes": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep freezes"
+  },
+  "rep_sunscreen": "Sunscreen days",
+  "@rep_sunscreen": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep sunscreen"
+  },
+  "rep_photo_days": "Photo days",
+  "@rep_photo_days": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep photo days"
+  },
+  "rep_withheld": "Private",
+  "@rep_withheld": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep withheld"
+  },
+  "rep_rules": "Calculated with rules v1",
+  "@rep_rules": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep rules"
+  },
+  "rep_calculation": "Consistency is completed steps divided by eligible planned steps. We count missed and skipped steps. Excused steps and unscheduled routines stay out of the calculation.",
+  "@rep_calculation": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep calculation"
+  },
+  "rep_method_trend": "We compare the average of your own ratings in two adjacent weeks with at least 5 ratings each. A change of 0.5 or more in either direction sets the trend. We round only for display.",
+  "@rep_method_trend": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep method trend"
+  },
+  "rep_method_counts": "We compare average breakout counts only when you’ve counted on at least 5 days in both weeks. Missing counts stay unknown. If your ratings and breakout counts point in opposite directions, we show mixed signals.",
+  "@rep_method_counts": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep method counts"
+  },
+  "rep_revisions": "Revisions",
+  "@rep_revisions": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep revisions"
+  },
+  "rep_revision": "Updated after a check-in changed on {date}. Previous calculation used rules v1.",
+  "@rep_revision": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep revision",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "Example"
+      }
+    }
+  },
+  "rep_history_updated": "{summary} · {changes, plural, =1{1 edit} other{{changes} edits}}",
+  "@rep_history_updated": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep_history_updated",
+    "placeholders": {
+      "changes": {
+        "type": "int"
+      },
+      "summary": {
+        "type": "String"
+      }
+    }
+  },
+  "rep_history_entry": "{percent} · {trend} · Rules v1",
+  "@rep_history_entry": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep history entry",
+    "placeholders": {
+      "percent": {
+        "type": "String",
+        "example": "Example"
+      },
+      "trend": {
+        "type": "String",
+        "example": "Example"
+      }
+    }
+  },
+  "rep_history_na": "N/A",
+  "@rep_history_na": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep history na"
+  },
+  "rep_day_hint": "Choose a day to edit its check-in. An open circle means no rating.",
+  "@rep_day_hint": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep day hint"
+  },
+  "rep_date": "Date",
+  "@rep_date": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep date"
+  },
+  "rep_rated": "Rating recorded",
+  "@rep_rated": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep rated"
+  },
+  "rep_future": "Future date",
+  "@rep_future": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep future"
+  },
+  "rep_unscheduled": "Unscheduled",
+  "@rep_unscheduled": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep unscheduled"
+  },
+  "rep_day_semantics": "{date}, {status}, {rating}",
+  "@rep_day_semantics": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep day semantics",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "Example"
+      },
+      "status": {
+        "type": "String",
+        "example": "Example"
+      },
+      "rating": {
+        "type": "String",
+        "example": "Example"
+      }
+    }
+  },
+  "rep_ratings_summary": "{n, plural, =0{No ratings this week.} one{One rating this week.} other{{n} ratings this week.}} A gap means no rating.",
+  "@rep_ratings_summary": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep ratings summary",
+    "placeholders": {
+      "n": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "rep_rating_units": "Rating from 1 to 5",
+  "@rep_rating_units": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep rating units"
+  },
+  "rep_count_coverage": "Counted on {n} of 7 days",
+  "@rep_count_coverage": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep count coverage",
+    "placeholders": {
+      "n": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "rep_count_summary": "A hatched bar means unknown. A baseline mark means zero.",
+  "@rep_count_summary": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep count summary"
+  },
+  "rep_count_comparison": "Average count per recorded day, {before} last week and {after} this week.",
+  "@rep_count_comparison": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep count comparison",
+    "placeholders": {
+      "before": {
+        "type": "String",
+        "example": "Example"
+      },
+      "after": {
+        "type": "String",
+        "example": "Example"
+      }
+    }
+  },
+  "rep_count_baseline": "Last week’s average was zero. This week’s average changed by {delta} per counted day.",
+  "@rep_count_baseline": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep count baseline",
+    "placeholders": {
+      "delta": {
+        "type": "String",
+        "example": "Example"
+      }
+    }
+  },
+  "rep_activity_title": "Steps completed",
+  "@rep_activity_title": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep activity title"
+  },
+  "rep_activity_summary": "Morning and night steps by day. Days without a plan are marked separately.",
+  "@rep_activity_summary": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep activity summary"
+  },
+  "rep_activity_legend": "{morning} · {night}",
+  "@rep_activity_legend": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep activity legend",
+    "placeholders": {
+      "morning": {
+        "type": "String",
+        "example": "Example"
+      },
+      "night": {
+        "type": "String",
+        "example": "Example"
+      }
+    }
+  },
+  "rep_activity_unplanned": "No plan",
+  "@rep_activity_unplanned": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep activity unplanned"
+  },
+  "rep_activity_none": "No steps scheduled",
+  "@rep_activity_none": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep activity none"
+  },
+  "rep_activity_days": "{n, plural, one{1 day} other{{n} days}}",
+  "@rep_activity_days": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep activity days",
+    "placeholders": {
+      "n": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "rep_no_history": "No earlier reports yet.",
+  "@rep_no_history": {
+    "description": "NEEDS_CLINICAL_REVIEW | rep no history"
+  },
+  "pref_light": "Light",
+  "pref_dark": "Dark",
+  "rep_completion": "Routine completion",
+  "rep_activity": "Routine activity",
+  "rep_checkins": "Skin check-ins",
+  "rep_show_data": "View data",
+  "rep_evening": "Evening",
+  "rep_both": "Both",
+  "rep_all_steps": "Completed steps",
+  "rep_details": "Report details and method",
+  "rep_none": "No ratings recorded this week.",
+  "rep_no_counts": "No counts recorded this week.",
+  "rep_legend": "Hatching means no plan. A baseline mark means zero.",
+  "rep_day_details": "Day details",
+  "rep_no_series": "No morning or evening steps this week.",
+  "rep_eligible": "{done} of {eligible} eligible steps",
+  "@rep_eligible": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "eligible": {
+        "type": "int"
+      }
+    }
+  }
+}

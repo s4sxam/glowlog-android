@@ -1,0 +1,20 @@
+<resources>
+    <string name="reminder_routines">Routine reminders</string>
+    <string name="reminder_weekly">Weekly check-ins</string>
+    <string name="reminder_photo_day">Photo Day</string>
+    <string name="reminder_product">Product reminders</string>
+    <string name="reminder_timer">Timers</string>
+    <string name="reminder_test">Test reminders</string>
+    <string name="notice_private">You have a reminder.</string>
+    <string name="notice_routine">Time for your routine.</string>
+    <string name="notice_follow">Still want to do your routine? It only takes a few minutes.</string>
+    <string name="notice_photo">It’s Photo Day.</string>
+    <string name="notice_weekly">Your weekly check-in is ready.</string>
+    <string name="notice_both">Your weekly check-in is ready. It’s Photo Day.</string>
+    <string name="notice_patch">You have a product reminder.</string>
+    <string name="notice_timer">Timer finished</string>
+    <string name="notice_test">This is your test reminder.</string>
+    <string name="notice_start">Start</string>
+    <string name="notice_snooze">Snooze %1$d min</string>
+    <string name="notice_skip">Skip</string>
+</resources>

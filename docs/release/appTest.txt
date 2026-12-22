@@ -1,0 +1,125 @@
+00:00 +0: loading app/test/adaptive_test.dart
+00:00 +0: app/test/adaptive_test.dart: (setUpAll)
+00:00 +0: app/test/adaptive_test.dart: Q1 fixed safety, notices and undo at Size(320.0, 568.0), large RTL false
+00:02 +1: app/test/adaptive_test.dart: Q1 fixed safety, notices and undo at Size(320.0, 568.0), large RTL true
+00:02 +2: app/test/adaptive_test.dart: Q1 fixed safety, notices and undo at Size(360.0, 800.0), large RTL false
+00:02 +3: app/test/adaptive_test.dart: Q1 fixed safety, notices and undo at Size(360.0, 800.0), large RTL true
+00:02 +4: app/test/adaptive_test.dart: Q1 fixed safety, notices and undo at Size(412.0, 915.0), large RTL false
+00:03 +5: app/test/adaptive_test.dart: Q1 fixed safety, notices and undo at Size(412.0, 915.0), large RTL true
+00:03 +6: app/test/adaptive_test.dart: AC-X1 expanded strings fit the rail layout and schedule opens
+00:03 +7: app/test/adaptive_test.dart: Rating choices have distinct speech, targets and gaps
+00:03 +8: app/test/adaptive_test.dart: Keyboard leaves the check-in save action reachable
+00:04 +9: app/test/adaptive_test.dart: Q2 colliding times keep every routine and open the matching cluster
+00:04 +10: app/test/adaptive_test.dart: Q2 an oversized single label falls back to Day Line
+00:05 +11: app/test/adaptive_test.dart: Q2 progress cannot shift the track or current time marker
+00:05 +12: app/test/adaptive_test.dart: Denied notifications and a locked Vault allow a current routine link
+00:05 +13: app/test/adaptive_test.dart: A locked photo route cannot reveal thumbnails
+00:05 +14: app/test/adaptive_test.dart: Q3 freezing a missed day preserves prior credit without counting the miss
+00:05 +15: app/test/adaptive_test.dart: Q3 replanning and ending a pause recalculate only eligible steps
+00:05 +16: app/test/adaptive_test.dart: Only successful backdated edits and deletions increment revisions
+00:05 +17: app/test/adaptive_test.dart: AC-X1 text and non-text contrast in both palettes
+00:05 +18: app/test/adaptive_test.dart: (tearDownAll)
+00:05 +18: loading app/test/habits_test.dart
+00:08 +18: app/test/habits_test.dart: O1 | year range and exact boundary
+00:08 +19: app/test/habits_test.dart: O1b/c | ambiguous year and No leave no setup or profile
+00:09 +20: app/test/habits_test.dart: AC-A4 | stale reminder generation cannot open an active occurrence
+00:10 +21: app/test/habits_test.dart: Offline launch recovery allows a limited diagnostics view and retry
+00:10 +22: app/test/habits_test.dart: AC-R1, M1, C1, X2 | offline setup, denied reminders, session, rating, report
+00:12 +23: app/test/habits_test.dart: AC-M1 | duplicate tap, failed save, retry and undo
+00:12 +24: app/test/habits_test.dart: AC-R2 | nested step edits are drafts, with retry and immutable session snapshots
+00:14 +25: app/test/habits_test.dart: AC-R2 | unsaved exit preserves the previous plan after discard
+00:15 +26: app/test/habits_test.dart: AC-R3 | accessible move updates future steps and preserves history
+00:15 +27: app/test/habits_test.dart: AC-M2 | timer pause, extend, restart and explicit completion
+00:15 +28: loading app/test/insights_test.dart
+00:20 +28: app/test/insights_test.dart: (setUpAll)
+00:20 +28: app/test/insights_test.dart: AC-R4 three-day fold includes only eligible scheduled steps
+00:20 +29: app/test/insights_test.dart: Freeze uses yesterday’s week, survives week-start change, and never adds a completion
+00:20 +30: app/test/insights_test.dart: No freeze for open work, no credit, declined date or stale callback
+00:20 +31: app/test/insights_test.dart: AC-C2/AC-C3 exact rational rating thresholds across all 0–7 sample widths
+00:23 +32: app/test/insights_test.dart: AC-C3 separate count coverage, explicit zero, disagreement, and edits of prior week
+00:23 +33: app/test/insights_test.dart: AC-S2 all 128 red-flag combinations resolve with immediate priority
+00:23 +34: app/test/insights_test.dart: AC-S1 gentle run reuses own untagged steps without mutating scores or plans
+00:23 +35: app/test/insights_test.dart: Product journal validates replacement, stable order and inclusive 14-day lookback
+00:23 +36: app/test/insights_test.dart: Patch reminder is optional, budgeted, quiet aware and cancelled by event undo
+00:23 +37: app/test/insights_test.dart: AC-M1 and AC-R4 keep empty, excused and paused reports distinct
+00:25 +38: app/test/insights_test.dart: An extra run cannot turn a paused day into a completed planned day
+00:26 +39: app/test/insights_test.dart: AC-R2 AC-X1 read recorded history in calendar, compact false
+00:27 +40: app/test/insights_test.dart: AC-R2 AC-X1 read recorded history in calendar, compact true
+00:27 +41: app/test/insights_test.dart: (tearDownAll)
+00:28 +41: loading app/test/journal_test.dart
+00:31 +41: app/test/journal_test.dart: S1 | read-only engine reply opens, commits and reopens the encrypted journal
+00:32 +42: app/test/journal_test.dart: Startup diagnostics discard paths, SQL statements and error messages
+00:32 +43: app/test/journal_test.dart: AC-R2/R3/R4 | encrypted restart, old snapshots, reorder and gap days
+00:32 +44: app/test/journal_test.dart: S1 | encrypted v1 fixture migrates without altering the original log
+00:33 +45: app/test/journal_test.dart: S1 | wrong key cannot replace a previously encrypted file
+Shell: 2026-12-22 13:17:39.547: ERROR CORE sqlcipher_page_cipher: hmac check failed for pgno=1
+Shell: 2026-12-22 13:17:39.568: ERROR CORE sqlite3Codec: error decrypting page 1 data: 1
+Shell: 2026-12-22 13:17:39.568: ERROR CORE sqlcipher_codec_ctx_set_error: 1 lock=0
+00:33 +46: app/test/journal_test.dart: AC-R2 | duplicate step identity rolls the whole transaction back
+00:33 +47: app/test/journal_test.dart: A failed write retains the last good frame and retries exactly once
+00:33 +48: app/test/journal_test.dart: AC-M1/R4 | skipped, excused, neutral and duplicate civil days
+00:33 +49: loading app/test/progress_test.dart
+00:36 +49: app/test/progress_test.dart: AC-C3: require at least 5 distinct ratings in each adjacent week
+00:36 +50: app/test/progress_test.dart: AC-C2: compare unrounded values at both thresholds, and keep mixed evidence
+00:36 +51: app/test/progress_test.dart: Q7: 11/13 eligible, 24/7 to 21/6 ratings, four counted breakout days
+00:36 +52: app/test/progress_test.dart: AC-R4: future days, manual runs and excused steps never create a denominator
+00:36 +53: app/test/progress_test.dart: AC-S1: only adjacent flags suggest a pause. No automatic pause
+00:36 +54: app/test/progress_test.dart: Q4: emergency takes priority, opens only the empty dialer adapter, and deselects
+00:38 +55: app/test/progress_test.dart: Progress and Details expand independently and preserve table mode
+00:39 +56: app/test/progress_test.dart: Product start survives a save failure, opens patch guidance and supports Undo
+00:40 +57: loading app/test/reminder_projection_test.dart
+00:44 +57: app/test/reminder_projection_test.dart: AC-A2/A3/A4 | approximate jobs use civil dates and no journal text
+00:44 +58: app/test/reminder_projection_test.dart: AC-A5 | edits, pause and started sessions retire stale jobs
+00:44 +59: app/test/reminder_projection_test.dart: AC-A4 | patch removal cancels projection without product details
+00:44 +60: app/test/reminder_projection_test.dart: AC-M2 | elapsed timer restores only in the same boot and never completes a step
+00:44 +61: loading app/test/render_test.dart
+00:48 +61: app/test/render_test.dart: (setUpAll)
+00:48 +61: app/test/render_test.dart: Render today
+00:50 +62: app/test/render_test.dart: Render routine
+00:50 +63: app/test/render_test.dart: Render editor
+00:51 +64: app/test/render_test.dart: Render session
+00:51 +65: app/test/render_test.dart: Render checkin
+00:51 +66: app/test/render_test.dart: Render reports
+00:52 +67: app/test/render_test.dart: Render more
+00:52 +68: app/test/render_test.dart: Render locked
+00:52 +69: app/test/render_test.dart: Render welcome
+00:52 +70: app/test/render_test.dart: Render safety
+00:53 +71: app/test/render_test.dart: Render reminders
+00:53 +72: app/test/render_test.dart: Render status
+00:53 +73: app/test/render_test.dart: Render intro
+00:54 +74: app/test/render_test.dart: Render history
+00:54 +75: app/test/render_test.dart: Render profile
+00:54 +76: app/test/render_test.dart: Render privacy
+00:54 +77: app/test/render_test.dart: Render diagnostics
+00:55 +78: app/test/render_test.dart: Render appearance
+00:55 +79: app/test/render_test.dart: Render data
+00:55 +80: app/test/render_test.dart: Render about
+00:55 +81: app/test/render_test.dart: Render products
+00:56 +82: app/test/render_test.dart: Render step
+00:56 +83: app/test/render_test.dart: Render templates
+00:56 +84: app/test/render_test.dart: Render pause
+00:57 +85: app/test/render_test.dart: Render empty
+00:57 +86: app/test/render_test.dart: Render alldone
+00:57 +87: app/test/render_test.dart: Render long
+00:58 +88: app/test/render_test.dart: Render cluster
+00:58 +89: app/test/render_test.dart: Render week
+00:58 +90: app/test/render_test.dart: Render gallery
+00:58 +91: app/test/render_test.dart: Render dark
+00:59 +92: app/test/render_test.dart: Render large
+00:59 +93: app/test/render_test.dart: Render tablet
+00:59 +94: app/test/render_test.dart: (tearDownAll)
+00:59 +94: loading app/test/session_recovery_test.dart
+01:02 +94: app/test/session_recovery_test.dart: AC-M2 | an extension at expiry waits for Start and never completes a step
+01:02 +95: app/test/session_recovery_test.dart: AC-M2 | untimed, interrupted and one-hour timers reject extensions
+01:02 +96: app/test/session_recovery_test.dart: AC-M2 | only a confirmed switch can pause another running timer
+01:02 +97: app/test/session_recovery_test.dart: AC-M2 | a timer tap returns to its manual run and rejects a later step
+01:02 +98: app/test/session_recovery_test.dart: AC-M1 | retry after a failed skip preserves the selected reason
+01:04 +99: loading app/test/vault_test.dart
+01:08 +99: app/test/vault_test.dart: Native entry sends only a destination and never exposes credentials
+01:10 +100: app/test/vault_test.dart: AC-V6 | unacknowledged secure window blocks even credentials
+01:10 +101: app/test/vault_test.dart: AC-V2 | fifth wrong attempt delays access and never wipes
+01:10 +102: app/test/vault_test.dart: Q6 | Compare is available after auth only, locking removes its controls
+01:11 +103: app/test/vault_test.dart: AC-P2 | manual camera stays idle until the shutter is used
+01:11 +104: app/test/vault_test.dart: Q5 | setup stage deep link cannot reveal a code
+01:12 +105: All tests passed!
+

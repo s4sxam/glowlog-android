@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+gradlew text eol=lf
+*.jar binary
+*.png binary
+*.jpg binary
+*.webp binary
+# Preserve exact resource bytes used in the asset review inventory.
+app/android/app/src/main/res/**/*.xml -text diff

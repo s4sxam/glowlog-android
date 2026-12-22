@@ -1,0 +1,63 @@
+{
+  "calendar_title": "Calendar",
+  "calendar_hint": "Review routines, check-ins and product changes by date.",
+  "calendar_extra": "Extra routine · excluded from consistency",
+  "calendar_frozen": "Freeze used on this day",
+  "calendar_protected": "A freeze preserves your streak. Steps completed stay the same.",
+  "calendar_jump": "Choose a date",
+  "calendar_checkin": "Add a check-in",
+  "calendar_key": "A tick means all eligible steps were done. A line means some were unfinished. A snowflake marks a freeze.",
+  "calendar_manual": "Extra routine",
+  "calendar_edited": "Edit check-in",
+  "calendar_recorded": "Check-in recorded",
+  "freeze_expired": "This freeze is no longer available. Check your streak again.",
+  "saf_gentle_start": "Start gentle routine",
+  "@saf_gentle_start": {
+    "description": "NEEDS_CLINICAL_REVIEW | Explicit manual session during an active pause"
+  },
+  "saf_gentle_note": "This extra routine won’t change your scheduled steps or consistency.",
+  "@saf_gentle_note": {
+    "description": "NEEDS_CLINICAL_REVIEW | Explain manual run status at launch"
+  },
+  "saf_patch_saved": "Reminder requested for tomorrow. Your phone settings can affect delivery.",
+  "@saf_patch_saved": {
+    "description": "NEEDS_CLINICAL_REVIEW | Patch reminder request saved locally"
+  },
+  "saf_patch_quiet": "That time is in your quiet hours. Choose a different time.",
+  "@saf_patch_quiet": {
+    "description": "NEEDS_CLINICAL_REVIEW | Invalid patch reminder time"
+  },
+  "saf_patch_limit": "You’ve used tomorrow’s reminder budget. Your product change is still logged.",
+  "@saf_patch_limit": {
+    "description": "NEEDS_CLINICAL_REVIEW | No space in tomorrow’s supplementary budget"
+  },
+  "prod_same": "Enter a different name for the new product.",
+  "prod_undo_failed": "Couldn’t undo that product change. Check your product log.",
+  "rep_counts_both": "Breakout counts logged on {previous} of 7 days last week and {current} of 7 this week.",
+  "@rep_counts_both": {
+    "description": "NEEDS_CLINICAL_REVIEW | Breakout coverage for neighboring weekly windows. A recorded zero is included.",
+    "placeholders": {
+      "previous": {
+        "type": "int"
+      },
+      "current": {
+        "type": "int"
+      }
+    }
+  },
+  "@prod_same": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod_same"
+  },
+  "@prod_undo_failed": {
+    "description": "NEEDS_CLINICAL_REVIEW | prod_undo_failed"
+  },
+  "@today_pause_offer": {
+    "description": "NEEDS_CLINICAL_REVIEW | today_pause_offer"
+  },
+  "@today_pause_end": {
+    "description": "NEEDS_CLINICAL_REVIEW | today_pause_end"
+  },
+  "@today_none_steps": {
+    "description": "NEEDS_CLINICAL_REVIEW | today_none_steps"
+  }
+}

@@ -1,0 +1,84 @@
+00:00 +0: loading WORK/baseline/GlowLog/app/test/adaptive_test.dart
+00:00 +0: WORK/baseline/GlowLog/app/test/adaptive_test.dart: (setUpAll)
+00:00 +0: WORK/baseline/GlowLog/app/test/adaptive_test.dart: Q1 fixed safety, notices and undo at Size(320.0, 568.0), large RTL false
+00:09 +1: WORK/baseline/GlowLog/app/test/adaptive_test.dart: Q1 fixed safety, notices and undo at Size(320.0, 568.0), large RTL true
+00:09 +2: WORK/baseline/GlowLog/app/test/adaptive_test.dart: Q1 fixed safety, notices and undo at Size(360.0, 800.0), large RTL false
+00:10 +3: WORK/baseline/GlowLog/app/test/adaptive_test.dart: Q1 fixed safety, notices and undo at Size(360.0, 800.0), large RTL true
+00:11 +4: WORK/baseline/GlowLog/app/test/adaptive_test.dart: Q1 fixed safety, notices and undo at Size(412.0, 915.0), large RTL false
+00:11 +5: WORK/baseline/GlowLog/app/test/adaptive_test.dart: Q1 fixed safety, notices and undo at Size(412.0, 915.0), large RTL true
+00:11 +6: WORK/baseline/GlowLog/app/test/adaptive_test.dart: AC-X1 expanded strings fit the rail layout and schedule opens
+00:12 +7: WORK/baseline/GlowLog/app/test/adaptive_test.dart: Rating choices have distinct speech, targets and gaps
+00:12 +8: WORK/baseline/GlowLog/app/test/adaptive_test.dart: Keyboard leaves the check-in save action reachable
+00:14 +9: WORK/baseline/GlowLog/app/test/adaptive_test.dart: Q2 colliding times keep every routine and open the matching cluster
+00:15 +10: WORK/baseline/GlowLog/app/test/adaptive_test.dart: Q2 an oversized single label falls back to Day Line
+00:15 +11: WORK/baseline/GlowLog/app/test/adaptive_test.dart: Q2 progress cannot shift the track or current time marker
+00:16 +12: WORK/baseline/GlowLog/app/test/adaptive_test.dart: Denied notifications and a locked Vault allow a current routine link
+00:16 +13: WORK/baseline/GlowLog/app/test/adaptive_test.dart: A locked photo route cannot reveal thumbnails
+00:17 +14: WORK/baseline/GlowLog/app/test/adaptive_test.dart: Q3 freezing a missed day preserves prior credit without counting the miss
+00:17 +15: WORK/baseline/GlowLog/app/test/adaptive_test.dart: Q3 replanning and ending a pause recalculate only eligible steps
+00:17 +16: WORK/baseline/GlowLog/app/test/adaptive_test.dart: Only successful backdated edits and deletions increment revisions
+00:17 +17: WORK/baseline/GlowLog/app/test/adaptive_test.dart: AC-X1 text and non-text contrast in both palettes
+00:17 +18: WORK/baseline/GlowLog/app/test/adaptive_test.dart: (tearDownAll)
+00:17 +18: loading WORK/baseline/GlowLog/app/test/habits_test.dart
+00:32 +18: WORK/baseline/GlowLog/app/test/habits_test.dart: O1 | year range and exact boundary
+00:32 +19: WORK/baseline/GlowLog/app/test/habits_test.dart: O1b/c | ambiguous year and No leave no setup or profile
+00:37 +20: WORK/baseline/GlowLog/app/test/habits_test.dart: AC-A4 | stale reminder generation cannot open an active occurrence
+00:37 +21: WORK/baseline/GlowLog/app/test/habits_test.dart: Offline launch recovery allows a limited diagnostics view and retry
+00:38 +22: WORK/baseline/GlowLog/app/test/habits_test.dart: AC-R1, M1, C1, X2 | offline setup, denied reminders, session, rating, report
+00:40 +23: WORK/baseline/GlowLog/app/test/habits_test.dart: AC-M1 | duplicate tap, failed save, retry and undo
+00:40 +24: WORK/baseline/GlowLog/app/test/habits_test.dart: AC-R2 | nested step edits are drafts, with retry and immutable session snapshots
+00:42 +25: WORK/baseline/GlowLog/app/test/habits_test.dart: AC-R2 | unsaved exit preserves the previous plan after discard
+00:42 +26: WORK/baseline/GlowLog/app/test/habits_test.dart: AC-R3 | accessible move updates future steps and preserves history
+00:43 +27: WORK/baseline/GlowLog/app/test/habits_test.dart: AC-M2 | timer pause, extend, restart and explicit completion
+00:43 +28: loading WORK/baseline/GlowLog/app/test/progress_test.dart
+00:50 +28: WORK/baseline/GlowLog/app/test/progress_test.dart: AC-C3: require at least 5 distinct ratings in each adjacent week
+00:50 +29: WORK/baseline/GlowLog/app/test/progress_test.dart: AC-C2: compare unrounded values at both thresholds, and keep mixed evidence
+00:50 +30: WORK/baseline/GlowLog/app/test/progress_test.dart: Q7: 11/13 eligible, 24/7 to 21/6 ratings, four counted breakout days
+00:50 +31: WORK/baseline/GlowLog/app/test/progress_test.dart: AC-R4: future days, manual runs and excused steps never create a denominator
+00:50 +32: WORK/baseline/GlowLog/app/test/progress_test.dart: AC-S1: only adjacent flags suggest a pause. No automatic pause
+00:50 +33: WORK/baseline/GlowLog/app/test/progress_test.dart: Q4: emergency takes priority, opens only the empty dialer adapter, and deselects
+00:55 +34: WORK/baseline/GlowLog/app/test/progress_test.dart: Progress and Details expand independently and preserve table mode
+00:56 +35: WORK/baseline/GlowLog/app/test/progress_test.dart: Product start survives a save failure, opens patch guidance and supports Undo
+00:58 +36: loading WORK/baseline/GlowLog/app/test/render_test.dart
+01:16 +36: WORK/baseline/GlowLog/app/test/render_test.dart: (setUpAll)
+01:17 +36: WORK/baseline/GlowLog/app/test/render_test.dart: Render today
+01:22 +37: WORK/baseline/GlowLog/app/test/render_test.dart: Render routine
+01:22 +38: WORK/baseline/GlowLog/app/test/render_test.dart: Render editor
+01:23 +39: WORK/baseline/GlowLog/app/test/render_test.dart: Render session
+01:23 +40: WORK/baseline/GlowLog/app/test/render_test.dart: Render checkin
+01:24 +41: WORK/baseline/GlowLog/app/test/render_test.dart: Render reports
+01:25 +42: WORK/baseline/GlowLog/app/test/render_test.dart: Render more
+01:25 +43: WORK/baseline/GlowLog/app/test/render_test.dart: Render locked
+01:25 +44: WORK/baseline/GlowLog/app/test/render_test.dart: Render welcome
+01:25 +45: WORK/baseline/GlowLog/app/test/render_test.dart: Render safety
+01:26 +46: WORK/baseline/GlowLog/app/test/render_test.dart: Render reminders
+01:26 +47: WORK/baseline/GlowLog/app/test/render_test.dart: Render status
+01:27 +48: WORK/baseline/GlowLog/app/test/render_test.dart: Render intro
+01:27 +49: WORK/baseline/GlowLog/app/test/render_test.dart: Render history
+01:27 +50: WORK/baseline/GlowLog/app/test/render_test.dart: Render profile
+01:28 +51: WORK/baseline/GlowLog/app/test/render_test.dart: Render privacy
+01:28 +52: WORK/baseline/GlowLog/app/test/render_test.dart: Render diagnostics
+01:28 +53: WORK/baseline/GlowLog/app/test/render_test.dart: Render appearance
+01:28 +54: WORK/baseline/GlowLog/app/test/render_test.dart: Render data
+01:29 +55: WORK/baseline/GlowLog/app/test/render_test.dart: Render about
+01:29 +56: WORK/baseline/GlowLog/app/test/render_test.dart: Render products
+01:29 +57: WORK/baseline/GlowLog/app/test/render_test.dart: Render step
+01:29 +58: WORK/baseline/GlowLog/app/test/render_test.dart: Render templates
+01:30 +59: WORK/baseline/GlowLog/app/test/render_test.dart: Render pause
+01:30 +60: WORK/baseline/GlowLog/app/test/render_test.dart: Render empty
+01:30 +61: WORK/baseline/GlowLog/app/test/render_test.dart: Render alldone
+01:30 +62: WORK/baseline/GlowLog/app/test/render_test.dart: Render long
+01:30 +63: WORK/baseline/GlowLog/app/test/render_test.dart: Render cluster
+01:31 +64: WORK/baseline/GlowLog/app/test/render_test.dart: Render week
+01:31 +65: WORK/baseline/GlowLog/app/test/render_test.dart: Render gallery
+01:31 +66: WORK/baseline/GlowLog/app/test/render_test.dart: Render dark
+01:31 +67: WORK/baseline/GlowLog/app/test/render_test.dart: Render large
+01:32 +68: WORK/baseline/GlowLog/app/test/render_test.dart: Render tablet
+01:32 +69: WORK/baseline/GlowLog/app/test/render_test.dart: (tearDownAll)
+01:32 +69: loading WORK/baseline/GlowLog/app/test/vault_test.dart
+01:44 +69: WORK/baseline/GlowLog/app/test/vault_test.dart: AC-V6 | unacknowledged secure window blocks even credentials
+01:49 +70: WORK/baseline/GlowLog/app/test/vault_test.dart: AC-V2 | fifth wrong attempt delays access and never wipes
+01:50 +71: WORK/baseline/GlowLog/app/test/vault_test.dart: Q6 | Compare is available after auth only, locking removes its controls
+01:51 +72: WORK/baseline/GlowLog/app/test/vault_test.dart: AC-P2 | manual camera stays idle until the shutter is used
+01:52 +73: WORK/baseline/GlowLog/app/test/vault_test.dart: Q5 | setup stage deep link cannot reveal a code
+01:53 +74: All tests passed!

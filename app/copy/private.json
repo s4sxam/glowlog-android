@@ -1,0 +1,349 @@
+{
+  "vlt_intro_title": "Take photos you can compare",
+  "vlt_intro_align": "Use the same angle each week. Next time, a faint outline helps you line up.",
+  "vlt_intro_alt": "Matching frames show how to repeat the same position.",
+  "vlt_intro_2": "Routines and ratings open without the lock.",
+  "vlt_preview": "Preview only. Use a made-up lock. All images are illustrations and changes stay in memory.",
+  "vlt_prep": "Have paper ready for 8 groups of 4 characters.",
+  "vlt_setup_trade": "If you lose access and the code, we can’t recover your photos. The code isn’t a backup.",
+  "vlt_setup_start": "Set up for photos",
+  "vlt_setup_progress": "Step {n} of 3",
+  "vlt_setup_lock": "Choose a lock",
+  "vlt_setup_write": "Write the code",
+  "vlt_setup_confirm": "Confirm the code",
+  "vlt_setup_import": "Import instead",
+  "vlt_limits": "What the Vault can and can’t do",
+  "vlt_setup_exit": "Stop setup?",
+  "vlt_stop_body": "Your unfinished lock and recovery code will be discarded.",
+  "vlt_stop_action": "Stop setup",
+  "vlt_keep": "Keep going",
+  "vlt_no_access": "We can’t open these photos without a working unlock method or recovery code. You can still use routines and ratings.",
+  "vlt_locked": "Locked",
+  "vlt_pin": "PIN",
+  "vlt_pass": "passphrase",
+  "vlt_enter": "Enter your {method}",
+  "vlt_repeat": "Repeat your PIN",
+  "vlt_enter_new": "Choose a new PIN",
+  "vlt_digits": "Use 6–12 digits. Choose a code just for this preview.",
+  "vlt_pin_weak": "Pick a PIN that’s harder to guess.",
+  "vlt_mismatch": "Those PINs don’t match. Try the second one again.",
+  "vlt_use_pass": "Use a passphrase",
+  "vlt_use_pin": "Use a PIN",
+  "vlt_pass_low": "Use at least 10 characters and several unrelated words.",
+  "vlt_pass_ok": "A longer phrase is harder to guess.",
+  "vlt_wrong": "That {method} doesn’t match.",
+  "vlt_attempts": "Five failed attempts start a wait before trying again.",
+  "vlt_forgot": "Forgot your {method}?",
+  "vlt_try_rec": "Use recovery code",
+  "vlt_to_today": "Back to Today",
+  "vlt_rec_title": "Your recovery code",
+  "vlt_rec_body": "This can unlock your Vault if you forget your {method} on this phone. It can’t bring back photos if you uninstall the app or wipe data.",
+  "vlt_rec_paper": "Write it on paper and keep it somewhere safe, away from this phone.",
+  "vlt_paper_done": "I’ve written it down",
+  "vlt_rec_confirm": "To check it, enter groups {a} and {b}.",
+  "vlt_rec_wrong": "That doesn’t match. Check your paper copy.",
+  "vlt_rec_enter": "Enter all eight groups in order.",
+  "vlt_rec_error": "That code doesn’t match.",
+  "vlt_rec_replace": "After recovery, choose a new PIN to get back to your photos.",
+  "vlt_storage_err": "The Vault storage can’t be opened right now. Your photos haven’t been changed.",
+  "vlt_unavailable": "The Vault needs a protected window and local storage service. Routines and ratings are still available.",
+  "vlt_demo_lock": "Sample Vault · Use the PIN from the design gallery.",
+  "vlt_change": "Change PIN or passphrase",
+  "vlt_new_code": "Make a new recovery code",
+  "vlt_success": "Your Vault lock is updated.",
+  "vlt_code_success": "Your new recovery code is ready. The previous one no longer works.",
+  "vlt_settings": "Vault settings",
+  "vlt_recovery": "Recovery and backup",
+  "vlt_protect": "Screenshot protection",
+  "vlt_on": "On for the Vault",
+  "vlt_idle": "Auto-lock when idle",
+  "vlt_idle_desc": "Leaving GlowLog always locks the Vault immediately.",
+  "vlt_lock_now": "Lock now",
+  "vlt_idle_short": "30 s",
+  "vlt_idle_long": "1 min",
+  "vlt_code": "Recovery code",
+  "vlt_created": "Set up · created {date}",
+  "vlt_not_set": "Not set up",
+  "vlt_backup": "Backup",
+  "vlt_backup_body": "Backups arrive in a later update. Until then, uninstalling the app or wiping data permanently removes your photos.",
+  "vlt_old_code": "Your previous recovery code keeps working until you confirm the new one.",
+  "vlt_verify": "Confirm it’s you",
+  "vlt_wipe_unavailable": "Owner verification is unavailable. Typing WIPE alone can’t authorize deletion. Your data hasn’t changed.",
+  "vlt_wipe_all": "Deletes all sample photos, routines, ratings, reports, settings and Vault credentials. GlowLog returns to first launch. This can’t be undone.",
+  "vlt_wipe_photos": "Deletes {n, plural, =0{all sample photos} =1{1 sample photo} other{all {n} sample photos}}, including thumbnails, notes and photo-based reports. Your routines, ratings, history and Vault lock stay. This can’t be undone.",
+  "vlt_wipe_word": "WIPE",
+  "vlt_wipe_failed": "Couldn’t finish deletion. Nothing was removed.",
+  "vlt_empty": "No photos yet",
+  "vlt_empty_angle": "No photos from this angle",
+  "vlt_all": "All",
+  "vlt_photo_week": "Week",
+  "vlt_photo_month": "Month",
+  "vlt_week_now": "This week",
+  "vlt_week_last": "Last week",
+  "vlt_select": "Select",
+  "vlt_select_n": "{n} selected",
+  "vlt_import": "Import",
+  "vlt_check": "Check quality",
+  "vlt_continue": "Continue set",
+  "vlt_unreadable": "This photo couldn’t be opened. It may be damaged.",
+  "vlt_import_intro": "Select up to 20 sample images. No camera or gallery access is used.",
+  "vlt_import_result": "Import results",
+  "vlt_import_warning": "Your originals are still in your Gallery. Delete them yourself once you’ve checked the import. Copies may also remain in cloud backups, Trash or other apps.",
+  "vlt_import_problem": "Couldn’t read this image.",
+  "vlt_import_choose": "Choose samples",
+  "vlt_import_busy": "Checking sample images…",
+  "vlt_import_count": "Number of sample images",
+  "vlt_import_future": "Choose today or an earlier day.",
+  "vlt_export": "Export",
+  "vlt_export_fixture": "Sample destination",
+  "vlt_export_body": "This preview can rehearse a save. No file will be written or shared.",
+  "vlt_export_test": "Preview a save",
+  "vlt_export_preview": "Preview finished. No file was written.",
+  "vlt_delete_photo": "Delete this photo?",
+  "vlt_delete_number": "Delete {n} photos?",
+  "vlt_delete_body": "Removes the selected photos, thumbnails and notes from this phone. This can’t be undone. Copies you exported or backed up elsewhere aren’t deleted.",
+  "del_photo_body": "Removes the photo, its thumbnail and its note from this phone. This can’t be undone. Copies you exported or backed up elsewhere aren’t deleted.",
+  "vlt_discard": "Discard this note?",
+  "vlt_discard_text": "Your edits to the note will be lost.",
+  "vlt_detail_prev": "Previous photo",
+  "vlt_detail_next": "Next photo",
+  "vlt_photo_desc": "{angle} · {date} · {quality}",
+  "vlt_angled": "{angle} · {date}",
+  "vlt_selected_angle": "{angle} selected",
+  "vlt_select_diff": "Choose another angle",
+  "vlt_pair_gone": "This pair is no longer available. Select two other photos.",
+  "vlt_no_week": "No matching photos across these two weeks.",
+  "cmp_fraction": "{percent} percent earlier",
+  "cmp_flagged": "At least one photo isn’t ideal for comparison. Different light can make skin look different.",
+  "cmp_area": "Do both close-ups show the same area?",
+  "cmp_earlier": "Earlier · {date}",
+  "cmp_later": "Later · {date}",
+  "cmp_original": "View original",
+  "cmp_zoom_in": "Zoom in",
+  "cmp_zoom_out": "Zoom out",
+  "cmp_reset": "Reset view",
+  "cmp_pan_up": "Pan up",
+  "cmp_pan_down": "Pan down",
+  "cmp_pan_left": "Pan left",
+  "cmp_pan_right": "Pan right",
+  "cmp_last": "Compare with last week",
+  "cam_sample": "Sample camera",
+  "cam_demo_choice": "Preview conditions",
+  "cam_try": "Align in the same spot, at the same time of day. Keep your hair back and remove glasses.",
+  "cam_preview_only": "The preview uses a sample illustration. No camera access is requested.",
+  "cam_perm_denied": "Camera access is off. Turn it on in Settings to take photos.",
+  "cam_busy": "Another app is using the camera. Close it and try again.",
+  "cam_no_face": "No face found",
+  "cam_many": "More than one face in view",
+  "cam_model": "Face guidance is unavailable. Use the oval to line up.",
+  "cam_hint_dark": "Too dark. Face a window.",
+  "cam_hint_ok": "Looks good. Hold still.",
+  "cam_hint_left": "Turn so your left cheek faces the camera.",
+  "cam_hint_right": "Turn so your right cheek faces the camera.",
+  "cam_storage_low": "Not enough storage to save photos safely.",
+  "cam_checks": "All good",
+  "cam_adjust": "1 to adjust",
+  "cam_distance": "Distance",
+  "cam_center": "Centered",
+  "cam_head": "Head angle",
+  "cam_eyes": "Eyes open",
+  "cam_light": "Light",
+  "cam_steady": "Steady",
+  "cam_focus": "In focus",
+  "cam_quality_needs": "The light or framing could make comparison harder.",
+  "cam_quality_ok": "The sample has even light and consistent framing.",
+  "cam_new": "Current shot",
+  "cam_retake": "Retake",
+  "cam_keep": "Keep",
+  "cam_done": "Photo set saved",
+  "cam_review": "Review",
+  "cam_saved": "{count} of {total} saved · {flagged} flagged",
+  "cam_step": "{angle} · {index}/{total}",
+  "cam_save_fail": "Couldn’t save the photo. Try again.",
+  "cam_manual": "Manual capture",
+  "cam_ghost": "Ghost {percent}",
+  "cam_rear": "Use rear camera",
+  "cam_front": "Use front camera",
+  "cam_low_storage": "Your phone is low on storage. New photos may not save.",
+  "cam_prev": "Last time",
+  "cam_now": "This time",
+  "cam_override": "Keep this photo with a quality warning?",
+  "cam_permission": "Use sample camera",
+  "cam_unchecked": "Check framing before you capture.",
+  "@vlt_setup_progress": {
+    "description": "vlt setup progress",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@vlt_enter": {
+    "description": "vlt enter",
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "@vlt_wrong": {
+    "description": "vlt wrong",
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "@vlt_forgot": {
+    "description": "vlt forgot",
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "@vlt_rec_body": {
+    "description": "vlt rec body",
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "@vlt_rec_confirm": {
+    "description": "vlt rec confirm",
+    "placeholders": {
+      "a": {
+        "type": "int"
+      },
+      "b": {
+        "type": "int"
+      }
+    }
+  },
+  "@vlt_created": {
+    "description": "vlt created",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@vlt_wipe_photos": {
+    "description": "vlt wipe photos",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@vlt_select_n": {
+    "description": "vlt select n",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@vlt_delete_number": {
+    "description": "vlt delete number",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@vlt_photo_desc": {
+    "description": "vlt photo desc",
+    "placeholders": {
+      "angle": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      },
+      "quality": {
+        "type": "String"
+      }
+    }
+  },
+  "@vlt_angled": {
+    "description": "vlt angled",
+    "placeholders": {
+      "angle": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@vlt_selected_angle": {
+    "description": "vlt selected angle",
+    "placeholders": {
+      "angle": {
+        "type": "String"
+      }
+    }
+  },
+  "@cmp_fraction": {
+    "description": "cmp fraction",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "@cmp_earlier": {
+    "description": "cmp earlier",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@cmp_later": {
+    "description": "cmp later",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@cam_saved": {
+    "description": "cam saved",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "flagged": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@cam_step": {
+    "description": "cam step",
+    "placeholders": {
+      "angle": {
+        "type": "String"
+      },
+      "index": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@cam_ghost": {
+    "description": "cam ghost",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  }
+}

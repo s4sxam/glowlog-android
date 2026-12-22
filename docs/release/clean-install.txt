@@ -1,0 +1,13 @@
+Boot complete
+35
+x86_64
+16384
+1
+Performing Streamed Install
+Success
+Performing Incremental Install
+Performing Streamed Install
+Success
+INSTRUMENTATION_RESULT: pageBytes=16384
+INSTRUMENTATION_RESULT: result=PASS
+INSTRUMENTATION_CODE: -1

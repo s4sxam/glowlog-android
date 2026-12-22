@@ -1,0 +1,470 @@
+{
+  "@@locale": "en",
+  "details": "Details",
+  "ghost": "Ghost",
+  "ghostFirst": "First photo for this angle. Next time you’ll see a ghost of this one.",
+  "opacityPercent": "{n}%",
+  "@opacityPercent": {
+    "description": "GlowLog component text",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "changeAngles": "Change angles",
+  "importPhotos": "Import photos",
+  "options": "Options",
+  "shutter": "Take photo",
+  "overrideLabel": "Capture anyway",
+  "capturing": "Capturing…",
+  "lastTime": "Last time",
+  "capture": "Take photos",
+  "compare": "Compare",
+  "needPair": "Take two photos from the same angle to compare.",
+  "earlier": "Earlier",
+  "later": "Later",
+  "split": "Split",
+  "moreEarlier": "Show 10% more of the earlier photo",
+  "lessEarlier": "Show 10% less of the earlier photo",
+  "slider": "Slider",
+  "sideBySide": "Side by side",
+  "ok": "OK",
+  "adjust": "Adjust",
+  "unknown": "Unknown",
+  "lighting": "Lighting",
+  "pose": "Pose",
+  "sharpness": "Sharpness",
+  "needsWork": "Needs work",
+  "asTable": "View as table",
+  "asChart": "View as chart",
+  "noData": "No observations",
+  "missing": "No rating",
+  "breakoutsLabel": "Breakouts",
+  "edit": "Edit",
+  "notNow": "Not now",
+  "veryRough": "Very rough",
+  "rough": "Rough",
+  "okay": "Okay",
+  "good": "Good",
+  "veryGood": "Very good",
+  "savedRating": "Saved · {n} {word}",
+  "@savedRating": {
+    "description": "GlowLog component text",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "word": {
+        "type": "String"
+      }
+    }
+  },
+  "sage": "Sage",
+  "dawn": "Dawn",
+  "dusk": "Dusk",
+  "neutral": "Neutral",
+  "stepIcons": "Step icon",
+  "stepTones": "Color",
+  "opacity": "Ghost opacity",
+  "glyph0": "Drop",
+  "glyph1": "Droplets",
+  "glyph2": "Jar",
+  "glyph3": "Tube",
+  "glyph4": "Dropper",
+  "glyph5": "Sun",
+  "glyph6": "Moon",
+  "glyph7": "Leaf",
+  "glyph8": "Flask",
+  "glyph9": "Spray bottle",
+  "glyph10": "Sponge",
+  "glyph11": "Towel",
+  "glyph12": "Timer",
+  "glyph13": "Clock",
+  "glyph14": "Shield",
+  "glyph15": "Heart",
+  "glyph16": "Wave",
+  "glyph17": "Cloud",
+  "glyph18": "Snowflake",
+  "glyph19": "Hand",
+  "glyph20": "Cotton pad",
+  "glyph21": "Brush",
+  "glyph22": "Circle",
+  "glyph23": "Dot grid",
+  "pinLength": "{n} digits entered",
+  "@pinLength": {
+    "description": "GlowLog component text",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "continueButton": "Continue",
+  "backspace": "Backspace",
+  "biometric": "Unlock with biometrics",
+  "verify": "Verifying…",
+  "passphrase": "Passphrase",
+  "repeatPhrase": "Repeat passphrase",
+  "reveal": "Show passphrase",
+  "hide": "Hide passphrase",
+  "mismatch": "Passphrases don’t match.",
+  "retrySeconds": "Try again in {n} s",
+  "@retrySeconds": {
+    "description": "GlowLog component text",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tryAlternative": "Try another unlock method",
+  "retryNow": "Try again",
+  "groupNumber": "Group {n}",
+  "@groupNumber": {
+    "description": "GlowLog component text",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "showCode": "Show code",
+  "hideCode": "Hide code",
+  "showAgain": "Show code again",
+  "invalidCode": "Enter four hexadecimal characters per group.",
+  "minimumLength": "At least {n} characters",
+  "@minimumLength": {
+    "description": "GlowLog component text",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "save": "Save",
+  "discard": "Discard",
+  "cancel": "Cancel",
+  "stay": "Keep editing",
+  "close": "Close",
+  "changes": "Save your changes?",
+  "wipePhotos": "Wipe photos only",
+  "wipeAll": "Wipe all data",
+  "wipeWarning": "Copies outside this phone and backups remain. Physical erasure from flash storage cannot be guaranteed.",
+  "typeWord": "Type {word} to confirm",
+  "@typeWord": {
+    "description": "GlowLog component text",
+    "placeholders": {
+      "word": {
+        "type": "String"
+      }
+    }
+  },
+  "retry": "Try again",
+  "denied": "Access is off. Check your settings.",
+  "lockedError": "Unlock to continue.",
+  "invalid": "Check your entries.",
+  "unavailable": "This feature is unavailable right now. Try again.",
+  "corrupt": "This item could not be read. It has been left unchanged.",
+  "storageFull": "Free up space on this device, then try again.",
+  "unsupported": "This device does not support this feature.",
+  "progressCount": "{count} of {total}",
+  "@progressCount": {
+    "description": "GlowLog component text",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "safetyChecklist": "Any of these right now?",
+  "@safetyChecklist": {
+    "description": "NEEDS_CLINICAL_REVIEW",
+    "placeholders": {}
+  },
+  "safetyBreathing": "Trouble breathing",
+  "@safetyBreathing": {
+    "description": "NEEDS_CLINICAL_REVIEW",
+    "placeholders": {}
+  },
+  "safetySwelling": "Swelling of the throat or tongue",
+  "@safetySwelling": {
+    "description": "NEEDS_CLINICAL_REVIEW",
+    "placeholders": {}
+  },
+  "safetyFaint": "Feeling faint",
+  "@safetyFaint": {
+    "description": "NEEDS_CLINICAL_REVIEW",
+    "placeholders": {}
+  },
+  "safetySevere": "Severe or rapidly worsening symptoms",
+  "@safetySevere": {
+    "description": "NEEDS_CLINICAL_REVIEW",
+    "placeholders": {}
+  },
+  "safetyEye": "Swelling, pain or vision change around the eyes",
+  "@safetyEye": {
+    "description": "NEEDS_CLINICAL_REVIEW",
+    "placeholders": {}
+  },
+  "safetyRash": "A rash spreading over the body",
+  "@safetyRash": {
+    "description": "NEEDS_CLINICAL_REVIEW",
+    "placeholders": {}
+  },
+  "safetyFever": "Fever",
+  "@safetyFever": {
+    "description": "NEEDS_CLINICAL_REVIEW",
+    "placeholders": {}
+  },
+  "safetyNone": "None of these",
+  "@safetyNone": {
+    "description": "NEEDS_CLINICAL_REVIEW",
+    "placeholders": {}
+  },
+  "safetyEmergency": "Get emergency help now. Call your local emergency number.",
+  "@safetyEmergency": {
+    "description": "NEEDS_CLINICAL_REVIEW",
+    "placeholders": {}
+  },
+  "safetyUrgent": "Get urgent medical care today. If it’s safe, stop using the product you think caused this. Don’t stop prescribed medicine without asking a doctor or pharmacist.",
+  "@safetyUrgent": {
+    "description": "NEEDS_CLINICAL_REVIEW",
+    "placeholders": {}
+  },
+  "safetyDialer": "Open dialer",
+  "@safetyDialer": {
+    "description": "NEEDS_CLINICAL_REVIEW",
+    "placeholders": {}
+  },
+  "safetyPhone": "Use another phone or ask someone nearby to call.",
+  "@safetyPhone": {
+    "description": "NEEDS_CLINICAL_REVIEW",
+    "placeholders": {}
+  },
+  "safetyDisclaimer": "GlowLog is a habit and progress tracker, not medical advice or diagnosis. For severe acne, rashes, or sudden changes, see a dermatologist.",
+  "@safetyDisclaimer": {
+    "description": "NEEDS_CLINICAL_REVIEW",
+    "placeholders": {}
+  },
+  "safetyEnd": "End pause",
+  "@safetyEnd": {
+    "description": "NEEDS_CLINICAL_REVIEW",
+    "placeholders": {}
+  },
+  "safetyExtend": "Extend 7 days",
+  "@safetyExtend": {
+    "description": "NEEDS_CLINICAL_REVIEW",
+    "placeholders": {}
+  },
+  "method": "How we calculate",
+  "safetyEvidence": "Based on your own data. Skin changes for many reasons, so this is a hint, not proof.",
+  "@safetyEvidence": {
+    "description": "NEEDS_CLINICAL_REVIEW",
+    "placeholders": {}
+  },
+  "front": "Front",
+  "left": "Left",
+  "right": "Right",
+  "closeUp": "Close-up",
+  "photoSet": "Today’s photo set",
+  "frontOnly": "Front only",
+  "permissionReason": "GlowLog needs the camera to take photos inside your private Vault.",
+  "qualityGood": "Good for comparison",
+  "qualityPoor": "Not ideal for comparison",
+  "pending": "Imported · Not compared yet",
+  "unablePhoto": "Can’t open this photo",
+  "loadingPhoto": "Opening photo…",
+  "selection": "Select photo",
+  "different": "Choose another photo",
+  "photoDetails": "Details",
+  "editNote": "Edit note",
+  "sameArea": "Confirm the same area",
+  "differentLight": "Different light can make skin look different.",
+  "copyWarning": "This copy won’t be encrypted by GlowLog. Other apps and cloud services may keep it.",
+  "copyFailed": "The write was interrupted. An incomplete copy may remain at the destination.",
+  "destination": "Save to…",
+  "photoDate": "Photo date",
+  "sourceCopy": "Your original stays outside the Vault.",
+  "importItem": "Photo {n} of {total}",
+  "@importItem": {
+    "description": "GlowLog component text",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "confirm": "Confirm",
+  "photoNote": "Vault note",
+  "unsaved": "Unsaved. Locking the Vault discards this draft.",
+  "newProduct": "New product",
+  "roughPatch": "Rough patch",
+  "afterSun": "After sun",
+  "poorSleep": "Poor sleep",
+  "previous": "Previous week",
+  "next": "Next week",
+  "history": "History",
+  "thisWeek": "This week so far",
+  "weeklyPhotos": "Weekly photos",
+  "unlock": "Unlock to view",
+  "setUp": "Set up the Vault",
+  "lock": "Lock",
+  "onDevice": "On this device",
+  "consistency": "Consistency",
+  "noPlan": "N/A · Nothing was planned",
+  "noEligible": "N/A · All steps excused",
+  "fractionSteps": "{count} of {total} steps done",
+  "@fractionSteps": {
+    "description": "GlowLog component text",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "excused": "{n, plural, one{1 excused step excluded} other{{n} excused steps excluded}}",
+  "@excused": {
+    "description": "GlowLog component text",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "higher": "Higher than last week",
+  "lower": "Lower than last week",
+  "same": "About the same as last week",
+  "mixed": "Mixed signals",
+  "insufficient": "Not enough data yet",
+  "firstPeriod": "No previous week to compare yet.",
+  "percentValue": "{n}%",
+  "@percentValue": {
+    "description": "GlowLog component text",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "moveUp": "Move up",
+  "moveDown": "Move down",
+  "duplicate": "Duplicate",
+  "delete": "Delete",
+  "stepPosition": "Step {step} of {total}",
+  "@stepPosition": {
+    "description": "GlowLog component text",
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "reminder": "Reminder",
+  "reminderName": "Reminder for {name}",
+  "@reminderName": {
+    "description": "GlowLog component text",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "menu": "Options for {name}",
+  "@menu": {
+    "description": "GlowLog component text",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "changeTime": "Change time",
+  "paused": "Paused",
+  "safetyDoctor": "Ask your doctor",
+  "@safetyDoctor": {
+    "description": "NEEDS_CLINICAL_REVIEW",
+    "placeholders": {}
+  },
+  "now": "Now · {time}",
+  "daylight": "daylight",
+  "nighttime": "nighttime",
+  "@now": {
+    "description": "GlowLog component text",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "schedule": "Today’s schedule",
+  "viewSchedule": "View schedule",
+  "cluster": "{n} routines",
+  "@cluster": {
+    "description": "GlowLog component text",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "viewRoutines": "View routines",
+  "streakDays": "{n, plural, one{1-day streak} other{{n}-day streak}}",
+  "@streakDays": {
+    "description": "GlowLog component text",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "freezeReady": "Freeze ready",
+  "freezeUsed": "Freeze used this week",
+  "start": "Start",
+  "pause": "Pause",
+  "resume": "Resume",
+  "addTime": "Add 30 seconds",
+  "reset": "Reset",
+  "restart": "Restart",
+  "skipTimer": "Skip timer",
+  "interrupted": "Timer was interrupted. Restart it?",
+  "timerFinished": "Timer finished",
+  "timerReady": "Timer ready",
+  "timerRunning": "Timer running",
+  "stepsPaused": "Steps paused",
+  "brand": "GlowLog",
+  "back": "Back",
+  "stageProgress": "Step {step} of {total}",
+  "@stageProgress": {
+    "description": "GlowLog component text",
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "today": "Today",
+  "routine": "Routine",
+  "vault": "Vault",
+  "reports": "Reports",
+  "more": "More",
+  "locked": "Vault, locked",
+  "unlocked": "Vault, unlocked",
+  "morning": "Morning",
+  "night": "Night"
+}

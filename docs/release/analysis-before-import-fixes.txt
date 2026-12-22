@@ -1,0 +1,6 @@
+Analyzing app...
+
+  error - test\insights_test.dart:100:39 - Undefined name 'ByteData'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+   info - lib\data\journal.dart:3:8 - The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:drift/drift.dart'. Try removing the import directive. - unnecessary_import
+
+2 issues found.

@@ -1,0 +1,59 @@
+[
+  {
+    "suite": "dev.quietlight.glowlog.AlarmPolicyTest",
+    "tests": 8,
+    "skipped": 0,
+    "errors": 0,
+    "failures": 0,
+    "names": [
+      "gapMovesToFirstUsableInstant",
+      "staleOrClaimedCallbacksCannotPost",
+      "localClockRemainsStableAcrossZoneChange",
+      "quietIsHalfOpenAndDoesNotRollIntoTomorrow",
+      "higherPrioritySlotsAndUnknownChargesReduceRemainingBudget",
+      "overlapUsesFirstOffset",
+      "bootContinuityIsExplicit",
+      "attemptsUseMasterBoundaries"
+    ]
+  },
+  {
+    "suite": "dev.quietlight.glowlog.VaultCryptoTest",
+    "tests": 8,
+    "skipped": 0,
+    "errors": 0,
+    "failures": 0,
+    "names": [
+      "credentialInputRules",
+      "documentedGenerationKeyBinding",
+      "recoveryCodeFormat",
+      "documentedArgonProfile",
+      "interruptedAttemptAndReboot",
+      "slotRoundtripAndModifiedEnvelope",
+      "fiveWrongAttemptsAndCap",
+      "mediaRoundtripAndStaleOrCorruptObject"
+    ]
+  },
+  {
+    "suite": "dev.quietlight.glowlog.VaultRetirementTest",
+    "tests": 3,
+    "skipped": 0,
+    "errors": 0,
+    "failures": 0,
+    "names": [
+      "rejectUnrecognizedNestedDirectoryBeforeRemovingAnyFiles",
+      "retiredObjectsAndSidecarsRemovedWithoutTouchingActiveOrJournal",
+      "absentHeadOrIncompleteWinnerCannotRetirePhotos"
+    ]
+  },
+  {
+    "suite": "dev.quietlight.glowlog.VaultSessionTest",
+    "tests": 2,
+    "skipped": 0,
+    "errors": 0,
+    "failures": 0,
+    "names": [
+      "delayedTimerDoesNotAllowInteractionToReviveExpiredSession",
+      "timelyInteractionExtendsDeadlineButPageAndLockRevokeOldCallbacks"
+    ]
+  }
+]

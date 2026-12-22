@@ -1,0 +1,614 @@
+{
+  "onb_welcome_title": "Small habits.\nHonest results.",
+  "onb_welcome_body": "Your photos stay on this phone unless you choose to export them.",
+  "onb_privacy_link": "How privacy works",
+  "onb_age_label": "What’s your birth year?",
+  "onb_age_helper": "Only used to confirm you’re 18+. We don’t keep it.",
+  "onb_age_hint": "YYYY",
+  "onb_age_err_format": "Enter a four-digit year.",
+  "onb_age_err_invalid": "Enter a valid year.",
+  "onb_age_confirm_title": "One quick check",
+  "onb_age_confirm_body": "Are you 18 or older?",
+  "onb_age_confirm_yes": "Yes, I’m 18 or older",
+  "onb_age_confirm_no": "No",
+  "onb_under18_title": "GlowLog is for adults right now",
+  "onb_under18_body": "Thanks for checking. If you have questions about your skin, a pharmacist or doctor is a good place to start.",
+  "onb_under18_close": "Close app",
+  "onb_wrong_year": "Entered the wrong year?",
+  "onb_skin_title": "Tell us a little about your skin",
+  "@onb_skin_title": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "onb_skin_body": "This only picks a starting routine. You can change anything.",
+  "@onb_skin_body": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "onb_type": "Skin type",
+  "onb_concerns": "What would you like help with?",
+  "onb_skin_concern_hint": "Pick up to two",
+  "@onb_skin_concern_hint": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "onb_skip": "Skip for now",
+  "onb_times_title": "When should we remind you?",
+  "onb_times_body": "Pick times you can actually keep.",
+  "onb_times_days": "Every day. You can pick days later in Routine.",
+  "onb_rem_title": "Let GlowLog remind you",
+  "onb_rem_allow": "Allow reminders",
+  "onb_rem_denied": "Reminders are off. You can still do your routines from Today, and turn reminders on in More → Reminder settings.",
+  "onb_rem_exact_body": "Android needs your OK to schedule alarms at exact times.",
+  "onb_no_rem": "Continue without reminders",
+  "onb_rem_chosen": "You chose reminders at {times}. Notifications look generic on your lock screen.",
+  "@onb_rem_chosen": {
+    "placeholders": {
+      "times": {
+        "type": "String"
+      }
+    }
+  },
+  "onb_rem_morning": "Time for your morning routine.",
+  "onb_rem_night": "Time for your night routine.",
+  "onb_ready_title": "Your routine is ready",
+  "onb_ready_vault_note": "Photos and the private Vault are set up when you take your first photo. Nothing to do now.",
+  "onb_ready_go": "Go to Today",
+  "onb_edit": "Edit routines",
+  "onb_ask": "Why share a birth year?",
+  "onb_progress": "{step} of 5",
+  "@onb_progress": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      }
+    }
+  },
+  "onb_pending": "Preview only · Clinical review pending",
+  "onb_choose": "Choose other",
+  "onb_preview": "Preview steps",
+  "onb_starter": "Your starter routine",
+  "template_oily": "Oily",
+  "@template_oily": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_dry": "Dry",
+  "@template_dry": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_combination": "Combination",
+  "@template_combination": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_sensitive": "Sensitive",
+  "@template_sensitive": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_normal": "Normal",
+  "@template_normal": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_unsure": "Not sure",
+  "@template_unsure": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_breakouts": "Breakouts",
+  "@template_breakouts": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_dryness": "Dryness",
+  "@template_dryness": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_oiliness": "Oiliness",
+  "@template_oiliness": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_tone": "Dark spots or uneven tone",
+  "@template_tone": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_redness": "Redness",
+  "@template_redness": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_simple": "Just a simple routine",
+  "@template_simple": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_basic": "Beginner",
+  "@template_basic": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_acne": "Oily / Acne-prone",
+  "@template_acne": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_gentle": "Dry / Sensitive",
+  "@template_gentle": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_cleanse": "Cleanse",
+  "@template_cleanse": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_gentle_cleanse": "Gentle cleanse",
+  "@template_gentle_cleanse": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_moisturize": "Moisturize",
+  "@template_moisturize": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_light": "Light moisturizer",
+  "@template_light": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_rich": "Rich moisturizer",
+  "@template_rich": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_sunscreen": "Sunscreen",
+  "@template_sunscreen": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_treatment": "Treatment (your own, optional)",
+  "@template_treatment": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "hb_add": "Add routine",
+  "hb_cap": "Private beta includes one custom routine.",
+  "hb_empty": "No routines yet",
+  "hb_use_template": "Use a template",
+  "hb_templates": "Templates",
+  "hb_products": "Product log",
+  "hb_duplicate": "Duplicate routine",
+  "hb_custom": "New routine",
+  "hb_copy": "{name} copy",
+  "@hb_copy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hb_archive": "Archive",
+  "hb_archive_title": "Archive {name}?",
+  "@hb_archive_title": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hb_archive_body": "This removes the routine and turns off its reminders. Past logs stay in your history.",
+  "hb_archived": "Routine archived",
+  "hb_cannot_restore": "A routine already fills this slot.",
+  "hb_edit_label": "Edit {name}",
+  "@hb_edit_label": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hb_name": "Name",
+  "hb_time": "Time",
+  "hb_days": "Days",
+  "hb_daily": "Every day",
+  "hb_snooze": "Snooze",
+  "hb_minutes": "{n} min",
+  "@hb_minutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "hb_steps": "Steps",
+  "hb_step_count": "{n, plural, =1{1 step} other{{n} steps}}",
+  "@hb_step_count": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "hb_add_step": "Add step",
+  "hb_edit_step": "Edit step",
+  "hb_rem_options": "Reminder options",
+  "hb_rem_need_step": "Add a step before turning reminders on.",
+  "hb_save_title": "Save changes?",
+  "hb_save_body": "Changes apply from now. Past days keep what you did then.",
+  "hb_in_progress": "You’re partway through today’s routine. It will finish with the current steps.",
+  "hb_invalid_name": "Enter a name up to 30 characters.",
+  "hb_invalid_day": "Choose at least one day.",
+  "hb_invalid_title": "Enter a step name up to 40 characters.",
+  "hb_step_cap": "You’ve reached 20 steps. Consider combining steps to keep things simple.",
+  "hb_new_time": "New time · {time}",
+  "@hb_new_time": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "hb_new_name": "New name · {name}",
+  "@hb_new_name": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hb_new_days": "Days · {days}",
+  "@hb_new_days": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "hb_new_steps": "Updated steps · {steps}",
+  "@hb_new_steps": {
+    "placeholders": {
+      "steps": {
+        "type": "String"
+      }
+    }
+  },
+  "hb_moved": "Moved {name}",
+  "@hb_moved": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hb_added": "Added {name}",
+  "@hb_added": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hb_removed": "Removed {name}",
+  "@hb_removed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hb_edited": "Edited {name}",
+  "@hb_edited": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hb_reminder_change": "Reminder · {state}",
+  "@hb_reminder_change": {
+    "placeholders": {
+      "state": {
+        "type": "String"
+      }
+    }
+  },
+  "hb_saved": "Routine saved",
+  "hb_stale": "This routine has changed. Reopen it to see the latest version.",
+  "hb_rem_pend": "Routine time saved. Check reminder status to see how Android will deliver it.",
+  "hb_time_saved": "Routine time saved",
+  "hb_product": "Product",
+  "hb_timer": "Timer",
+  "hb_seconds": "{n} s",
+  "@hb_seconds": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "hb_custom_timer": "Custom",
+  "hb_min_unit": "Minutes",
+  "hb_sec_unit": "Seconds",
+  "hb_duration_note": "Choose from 5 seconds to 10 minutes.",
+  "hb_type": "Step type",
+  "hb_active": "Active ingredient",
+  "@hb_active": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "hb_type_help": "Mark sunscreen steps as Sunscreen so we can count your sunscreen days.",
+  "@hb_type_help": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "hb_active_help": "Used to pause strong steps if your skin gets irritated. This isn’t medical advice.",
+  "@hb_active_help": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "hb_more": "More options",
+  "hb_notes": "Notes",
+  "hb_icon": "Icon and color",
+  "hb_remove_step": "Delete step",
+  "hb_remove_impact": "This removes {name} from your draft. Past days won’t change.",
+  "@hb_remove_impact": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hb_use_days": "Choose specific days",
+  "hb_pick": "Choose a template",
+  "hb_replace": "Replace Morning and Night steps",
+  "hb_add_as": "Add as a new routine",
+  "hb_apply": "Apply template",
+  "hb_replace_hint": "Review the steps before you replace anything.",
+  "hb_replace_diff": "{name} · {steps}",
+  "@hb_replace_diff": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "steps": {
+        "type": "String"
+      }
+    }
+  },
+  "hb_manage": "Manage routine",
+  "hb_choose_steps": "Choose steps for your new routine",
+  "hb_no_steps": "Add a step or use a template to get started.",
+  "hb_unnamed": "Untitled step",
+  "hb_override": "Use a different schedule",
+  "hb_every": "Every scheduled day",
+  "hb_reorder": "Reorder {name}",
+  "@hb_reorder": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hb_rem_enabled": "Turn on reminder for {name}",
+  "@hb_rem_enabled": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hb_rem_disabled": "Turn off reminder for {name}",
+  "@hb_rem_disabled": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hb_status": "Reminder settings",
+  "hb_remind_me": "Remind me",
+  "hb_start": "Start {name}",
+  "@hb_start": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hb_changed": "This draft has changed. Please reopen the step.",
+  "hb_remove_title": "Delete step?",
+  "template_type_cleanser": "Cleanser",
+  "@template_type_cleanser": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_type_moisturizer": "Moisturizer",
+  "@template_type_moisturizer": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_type_treatment": "Treatment",
+  "@template_type_treatment": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_type_mask": "Mask",
+  "@template_type_mask": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_type_other": "Other",
+  "@template_type_other": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_tag_retinoid": "Retinoid",
+  "@template_tag_retinoid": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_tag_aha": "AHA",
+  "@template_tag_aha": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_tag_bha": "BHA",
+  "@template_tag_bha": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_tag_peroxide": "Benzoyl peroxide",
+  "@template_tag_peroxide": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_tag_vitamin": "Vitamin C",
+  "@template_tag_vitamin": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "template_tag_other": "Other active",
+  "@template_tag_other": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "ses_leave_title": "Leave routine?",
+  "ses_leave_body": "Your progress is saved.",
+  "ses_leave": "Leave",
+  "ses_stay": "Keep going",
+  "ses_skip_title": "Skip this step?",
+  "ses_skip_routine": "Skip this routine?",
+  "ses_skip_confirm": "Skip step",
+  "ses_skip_ran_out": "I ran out of product",
+  "ses_skip_no_time": "I don’t have time",
+  "ses_skip_irritated": "My skin is irritated",
+  "@ses_skip_irritated": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "ses_skip_other": "Something else",
+  "ses_skip_irritated_note": "Won’t lower your consistency score.",
+  "@ses_skip_irritated_note": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "ses_timer_alerts_off": "Timer alerts are off. Keep this screen open.",
+  "ses_fin_title": "{name} done",
+  "@ses_fin_title": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "ses_fin_irritated": "Skipping when your skin is irritated is a good call. We didn’t count it against you.",
+  "@ses_fin_irritated": {
+    "description": "NEEDS_CLINICAL_REVIEW"
+  },
+  "ses_fin_first": "First routine done. That’s the hardest one.",
+  "ses_fin_night": "Night done. See you in the morning.",
+  "ses_freeze": "Freeze used. Your streak is safe.",
+  "ses_sunscreen": "Sunscreen done",
+  "ses_options": "See options",
+  "ses_undo": "Undo last step",
+  "ses_error": "Couldn’t save that step. Try again.",
+  "ses_step_done": "Step done",
+  "ses_step_skipped": "Step skipped",
+  "ses_routine_skipped": "Routine skipped",
+  "ses_saved": "Step restored",
+  "ses_paused": "Excused",
+  "ses_add_time": "+30 s",
+  "ses_timer_limit": "A timer can run for up to 60 minutes.",
+  "ses_timer_busy": "Another step timer is running.",
+  "ses_timer_switch": "Pause the other timer and start this one? You can resume the paused timer from its routine.",
+  "ses_timer_confirm": "Pause and start",
+  "ses_undo_expired": "That step can no longer be undone.",
+  "ses_start_timer": "Start timer",
+  "ses_mark": "Mark done",
+  "ses_return": "Back to Today",
+  "rm_time": "Alarm timing",
+  "rm_approx": "Use approximate times",
+  "rm_timing": "Change timing",
+  "rm_alarm": "Open alarm settings",
+  "rm_request": "Allow notifications?",
+  "rm_choose": "You can change this later in Android notification settings.",
+  "rm_simulation": "Open GlowLog once a week to renew your next seven days of reminders. After a restart, unlock your phone and reopen GlowLog. Android may delay or block alerts.",
+  "rm_allow": "Allow",
+  "rm_deny": "Don’t allow",
+  "rm_exact": "Exact",
+  "rm_inexact": "Approximate",
+  "rm_allowed": "Allowed",
+  "rm_blocked": "Denied",
+  "rm_post": "Weekly report reminder",
+  "rm_combined": "Combined with Photo Day in one notification.",
+  "rm_follow": "Follow-up after a missed routine",
+  "rm_follow_hint": "One reminder after 30 minutes. Dropped first if the limit is reached.",
+  "rm_budget": "Nudge budget",
+  "rm_budget_hint": "Today · {used} of {total} used. Routine alarms never count.",
+  "@rm_budget_hint": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      },
+      "used": {
+        "type": "int"
+      }
+    }
+  },
+  "rm_quiet": "Quiet hours",
+  "rm_quiet_hint": "Applies only to nudges. Your scheduled alarms stay on.",
+  "rm_week": "Week starts on",
+  "rm_week_hint": "Changes the date ranges in Reports.",
+  "rm_photo": "Photo Day",
+  "rm_photo_day": "Weekday",
+  "rm_start": "Starts at",
+  "rm_end": "Ends at",
+  "rm_nudge": "Daily nudges",
+  "rm_channel": "Reminder channel",
+  "rm_saver": "Battery saver for GlowLog",
+  "rm_dnd": "Do Not Disturb",
+  "rm_silence": "May silence reminders",
+  "rm_last": "Last checked",
+  "rm_today": "Today · {time}",
+  "@rm_today": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "rm_notice": "Android can still delay or block reminders. Check notifications, battery saver and Do Not Disturb. Force-stopping GlowLog also stops reminders until you reopen it.",
+  "rm_send": "Send a test reminder",
+  "rm_test_pending": "Testing in {n} s…",
+  "@rm_test_pending": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "rm_test_attempt": "Tried on time",
+  "rm_test_fail": "Couldn’t send a test reminder.",
+  "rm_test_note": "The test measures a post attempt. Only you can confirm whether you saw or heard a reminder.",
+  "rm_help": "Troubleshooting for your phone",
+  "rm_notifications": "Notifications",
+  "rm_problems": "Check app notifications and the Routine reminders channel. Reopen GlowLog after a force-stop.",
+  "rm_mi": "Check Autostart, then Battery saver under GlowLog’s app settings.",
+  "rm_oppo": "Check Auto launch and allow background activity in app battery settings.",
+  "rm_vivo": "Look for Autostart and High background power consumption under app management.",
+  "rm_samsung": "Check Background usage limits. Make sure GlowLog isn’t in Sleeping apps.",
+  "rm_huawei": "Check App launch under Battery. Review automatic management for GlowLog.",
+  "rm_other": "Other",
+  "rm_unavailable": "Couldn’t read Android settings.",
+  "rm_changing": "Use exact times",
+  "rm_budget_zero": "Nudges are off because the limit is zero.",
+  "rm_disabled": "No routines yet. Add one in Routine.",
+  "rm_invalid_quiet": "Choose different start and end times.",
+  "rm_test_retry": "Try a test reminder again",
+  "rm_channel_help": "A blocked channel stops routine reminders even when notifications are allowed.",
+  "rm_late": "Tried late",
+  "rm_open_system": "Open notification settings",
+  "rm_open_error": "Device settings aren’t available here.",
+  "rm_ch1": "Routine reminders",
+  "rm_ch2": "Timers",
+  "rm_ch3": "Follow-ups and nudges",
+  "rm_ch4": "Photo Day and reports",
+  "rm_budget_detail": "This limit applies to follow-ups, Photo Day, reports and patch tests.",
+  "rm_checking": "Checking Android settings…",
+  "rm_check_again": "Check test result",
+  "rm_unconfirmed": "Android has not confirmed a post attempt yet.",
+  "rm_repair": "Some reminders need attention. Reopen GlowLog to try again.",
+  "rm_force": "Battery saver and Do Not Disturb can limit reminders. After a force-stop, reopen GlowLog.",
+  "rm_approx_warning": "Reminders may arrive late or be suppressed by system settings. Turn on exact alarms in Settings.",
+  "rm_restricted": "Restricted",
+  "rm_attempt_counts": "Recent routine reminders",
+  "rm_attempt_summary": "{onTime} on time · {late} late · {missed} missed · {blocked} blocked · {unknown} unknown",
+  "@rm_attempt_summary": {
+    "placeholders": {
+      "onTime": {
+        "type": "int"
+      },
+      "late": {
+        "type": "int"
+      },
+      "missed": {
+        "type": "int"
+      },
+      "blocked": {
+        "type": "int"
+      },
+      "unknown": {
+        "type": "int"
+      }
+    }
+  },
+  "@rm_budget_detail": {
+    "description": "NEEDS_CLINICAL_REVIEW rm_budget_detail"
+  }
+}

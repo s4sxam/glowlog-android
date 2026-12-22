@@ -1,0 +1,2062 @@
+{
+  "status": "pending",
+  "packetSha256": "b11a6bcade0332397f7bd79c33fa44054aa178bf4a4f4d635afeeb81874d0f57",
+  "locale": "en",
+  "ruleVersion": 1,
+  "rulesHash": "61d972c6d1ca1ee36c089d0a3446161755167d864a7e92269343ba3e57ea2b4d",
+  "ruleHashes": {
+    "app/lib/model.dart": "565766864d50deee383dd6f6c449c72ee956e8c146fdb6d581be4bacf0f2dc3e",
+    "app/lib/today.dart": "3a5cb2ff2443debca8ad587fc4b57153c4fe955b078efdc194d04f259ee5c627",
+    "app/lib/common.dart": "98e35ab0be74892c7e21b853968576bab3eda22e7fcfb02e51dede4089603cf1",
+    "app/lib/progress.dart": "7176845c515607a80bd01f3aab864125443f96b1dfa9ad3c7786bed978202c43",
+    "app/lib/insights.dart": "befc3cb3fdf18eea7185e8d3136c4586d4adeafa7815dca61939f4d7645a77c0",
+    "app/lib/habits.dart": "df83a5892e57a8b77810a68373b49a6ef16dd5e58d2fe10f249dc7a72f880e8c",
+    "app/lib/habits_editor.dart": "97a8409ba38fe066e65cfd1240553179b145acf9691880fbadc55f0d49afb877",
+    "app/lib/habits_session.dart": "6bf09efca10ff3b4abb9732145cf4b4387bf1bea75bcad6edc447052bb5f73d1",
+    "app/lib/reminders.dart": "173bee10de485fcabdd280501e6b43cd328e91b355724d99d8386a25378074e3",
+    "glowlog_components/lib/feedback.dart": "30d8c3b0e5bb776af92bc4e8cc48228562e2f5f13b36be2c8f5426053f6ddcb5"
+  },
+  "entries": [
+    {
+      "id": "app.hb_active",
+      "text": "Active ingredient",
+      "sourceSha256": "7a68c91edaced9633b5d3a543d0a130623db4b7dc5355ead6cec4884c7cded78",
+      "placements": [
+        "app/lib/habits_editor.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.hb_active_help",
+      "text": "Used to pause strong steps if your skin gets irritated. This isn’t medical advice.",
+      "sourceSha256": "ae93217e8f2221d1417ae4008c71f0c32672e1f59ca23cb27a63537f86e70704",
+      "placements": [
+        "app/lib/habits_editor.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.hb_type_help",
+      "text": "Mark sunscreen steps as Sunscreen so we can count your sunscreen days.",
+      "sourceSha256": "6feb59d94c01678f922075a48faacff5aff66747c289458e04a06757ede3de57",
+      "placements": [
+        "app/lib/habits_editor.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.journal_test",
+      "text": "Internal test build. Use fictional entries and synthetic photos while safety and security reviews are pending.",
+      "sourceSha256": "627ca0685349ba0d2449bf6bb603a335cbe2292a500bb77081ec677deb7391c8",
+      "placements": [
+        "app/lib/habits.dart",
+        "app/lib/progress.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "app.onb_skin_body",
+      "text": "This only picks a starting routine. You can change anything.",
+      "sourceSha256": "61a47d4cf423031b23c95f4532f4b0295722f825aac58713d70ce8de08fa02e3",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.onb_skin_concern_hint",
+      "text": "Pick up to two",
+      "sourceSha256": "ce65b571b5a8b9f270a52bbb1a5c597ba78e55904ae2356c6e83a1b513f89a08",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.onb_skin_title",
+      "text": "Tell us a little about your skin",
+      "sourceSha256": "bbb367647b5b3cdffb104ef67bfb6e14c67596a9d57dc36d2a9060a33eeb62f2",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.onb_under18_body",
+      "text": "Thanks for checking. If you have questions about your skin, a pharmacist or doctor is a good place to start.",
+      "sourceSha256": "898fb15603f7529456a709268962bcce7e8d029f528922b0b6a179fc93171773",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.pref_clinical",
+      "text": "Content review status",
+      "sourceSha256": "1d98f3cb686ebda57c88da1ba8da573dd040f81192c4c972e20f571e47647e9d",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "app.pref_clinical_pending",
+      "text": "Safety and skin-care content hasn’t been reviewed by a clinician yet.",
+      "sourceSha256": "bcd5244f22b93dc6425aefdbf0b69634440d4459a8fe93fe0c36adaf1f6d7a73",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "app.pref_pregnant",
+      "text": "Pregnant, breastfeeding or trying to conceive",
+      "sourceSha256": "2fdb717f52723874f828aed6b611f3b165091affdfaaac15a4c6cfd3c76b8cf7",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.pref_pregnant_detail",
+      "text": "Shows “Ask your doctor” on retinoid steps. Stored only on this phone.",
+      "sourceSha256": "0d3295c77fe5ad27a046f5c44a6e73ce5445d018e98778744d658ce80580086b",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.pref_skin",
+      "text": "Skin profile and safety",
+      "sourceSha256": "bb719145eb27356111da9bc7303aeb8e65c2dd0073dbde53faec082d73fdd46c",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "app.pref_skin_body",
+      "text": "If your skin feels irritated, open the safety checklist from Today or during any routine. A pause always needs your confirmation.",
+      "sourceSha256": "2c90fe65078f5ebd43594446a0d41c902eb2bdb4a4a5b584b779c44ce75bd04c",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "app.pref_skin_help",
+      "text": "About the Safety Net",
+      "sourceSha256": "7d230cf4aa9c933ec788578eb9a445c36b5379ac71412cb3d4c7338659202419",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "app.prod_add",
+      "text": "Log a product change",
+      "sourceSha256": "f7a90a758dd2ddccca65681af146d869352fa79113d25dbbaa4e68deb6e7d099",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_date",
+      "text": "Date",
+      "sourceSha256": "99c40ab405926cb5ad1def9cff4d7ce624f8f8abfff4e85f655347fcb949d08e",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_empty_body",
+      "text": "Note when you start, stop or swap a product, and it will show up on your photo timeline.",
+      "sourceSha256": "4767c5d8c0286bab0a1c635794219a3be0aeb346aeb350d85f9ae3b72991051c",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_event_replace",
+      "text": "Replaced {name} with {replacement}",
+      "sourceSha256": "3927a4fe0a796d405604be05973f94e853d38ade70941197ef2bfedeb9fcb3bc",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_event_start",
+      "text": "Started · {name}",
+      "sourceSha256": "6cd7f95561a366f696e2ba1f200e26909a7ce5b56768fcdbf847e8947eb98982",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_event_stop",
+      "text": "Stopped · {name}",
+      "sourceSha256": "e7d7f266ae67626be0c789d479c6cbc415f45c2031da662b3d4a648e4958e0a2",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_log",
+      "text": "Product log",
+      "sourceSha256": "d7b8650d0d10e69ae8cf501cc47145d62cdc5d528c73a77a725db05a997f54b8",
+      "placements": [
+        "app/lib/insights.dart",
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_name",
+      "text": "Product",
+      "sourceSha256": "fb9ef894175c327470f768d95ca7bee65e19853a0eaace3805f8a7b8a12270da",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_none",
+      "text": "Nothing logged yet",
+      "sourceSha256": "a76cf7376c3b40413afacac93fbe760dedd76395187ccc66a51f92dbedf24bd2",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_old",
+      "text": "Previous product",
+      "sourceSha256": "47482a5386a9c0bb4c5e506ccfd26f01c935ed70506e3dd168bbbd4795667d9b",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_optional_note",
+      "text": "Note (optional)",
+      "sourceSha256": "f9b73e1abc37cf5b13937f56c9e8bfd59f9fcd548145f1755bf28dc62db92362",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_replaced",
+      "text": "Replaced",
+      "sourceSha256": "27386b1c065f138e428168700e9e6086653b6fce13cac696bada813cd6248ebb",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_replacement",
+      "text": "New product",
+      "sourceSha256": "44e14c8d217005243884a0e7311c78400e6fdc537e5fe6545757439c2d1885f6",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_required",
+      "text": "Enter a product name.",
+      "sourceSha256": "2a23a3d88f98cb2756acf3e4b35a9a8544851d4418a02fe2aa369190b8afc771",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_same",
+      "text": "Enter a different name for the new product.",
+      "sourceSha256": "a67d8c0e03690fc74ca251bc4eed472af5ff34f2f8ab8ce3f6af2e77f1ba98ed",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_saved",
+      "text": "Product change logged",
+      "sourceSha256": "4e11956d32946b72dfeedef23c78096227bcdf4598a35d7271bc3b5d55927eae",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_started",
+      "text": "Started",
+      "sourceSha256": "ecbc89cd37a037342e740f9e0e0633a70180a2279b0157c9a823fce729f4bd77",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_stopped",
+      "text": "Stopped",
+      "sourceSha256": "1a4f630ac1b69fd00728fa8a672ded71d0eae8516cb23e78f94529113399b79b",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_tip",
+      "text": "You started {name} {days, plural, =0{today} one{yesterday} other{{days} days ago}}. Changing one thing at a time makes results easier to read.",
+      "sourceSha256": "b5aeb0b0b6f43a86cdbb082e8f1b2d78f6728da781202f0dc967e0805b178b62",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_tip_past",
+      "text": "You started {name} on {date}. Changing one thing at a time makes results easier to read.",
+      "sourceSha256": "d377a316e392c42c1b7bfc31768a9fee654754a83e718736d879b5afc4d14084",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_undo_failed",
+      "text": "Couldn’t undo that product change. Check your product log.",
+      "sourceSha256": "27f981021635d58dc7c1c4b78b469db19e7251b2db27a462b4568bd3cabd03d6",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.prod_validate_date",
+      "text": "Choose today or an earlier date.",
+      "sourceSha256": "6c650662f1aca41c9768cecb7f7bf54c1e63bd1e8a03d6ccf8dbd7483bb917fb",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.rate_irritated_now",
+      "text": "I feel irritated now",
+      "sourceSha256": "275cb5e82a784ed63b2a4759adb3785540ba9a777474f990e64d007e4a2f5ce0",
+      "placements": [
+        "app/lib/common.dart"
+      ],
+      "context": "Check-in or session. A current irritation entry opens options. Only saved adjacent flags trigger a suggestion."
+    },
+    {
+      "id": "app.rate_irritated_past",
+      "text": "I felt irritated on {date}",
+      "sourceSha256": "2de41affa4ce6c4e3c00950fda09fd73c20b129580c07a284c9fcbb420ebf986",
+      "placements": [
+        "app/lib/common.dart",
+        "app/lib/insights.dart"
+      ],
+      "context": "Check-in or session. A current irritation entry opens options. Only saved adjacent flags trigger a suggestion."
+    },
+    {
+      "id": "app.rep_activity_days",
+      "text": "{n, plural, one{1 day} other{{n} days}}",
+      "sourceSha256": "3dc791b6d8173d8b105c52f346f47bdb33be235a11e196e754323948a5a8afc5",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_activity_legend",
+      "text": "{morning} · {night}",
+      "sourceSha256": "b8332d4f99a2ee625020a3b35e3aa39cf0788582e9ed1e7e3953e0fbbf7483b6",
+      "placements": [],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_activity_none",
+      "text": "No steps scheduled",
+      "sourceSha256": "22b3021675543fe47a87851274429d5663aee531c159590fa4a479c7c112b529",
+      "placements": [
+        "app/lib/insights.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_activity_summary",
+      "text": "Morning and night steps by day. Days without a plan are marked separately.",
+      "sourceSha256": "270332e5befa92e8d3e9aae4a450f77a6b6c6baa51299acb2a6767b51b0f2cb2",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_activity_title",
+      "text": "Steps completed",
+      "sourceSha256": "ef37d0abe92013e20c844bf8d2136ce3c59dcd5a7cca3f76bcb33c3e36285fb0",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_activity_unplanned",
+      "text": "No plan",
+      "sourceSha256": "6f9d6876e511d1a851074b9ce0ab3d30af51804af8d268d4c4b5817006ef2d13",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_all_excused",
+      "text": "All planned steps were paused this week.",
+      "sourceSha256": "ed5e6c0a7fa0b90c896b3fe222cfb4dfd100c52661811cb1235c48d252fdebad",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_averages",
+      "text": "Average rating went from {before} to {after}",
+      "sourceSha256": "69700ba6aa2916b961e0427f2ba1e6f750052d62d6ea39ca5cfe7afc39ebe68c",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_best",
+      "text": "Best streak",
+      "sourceSha256": "2441ea11cc36df901bba28b0964820802a3fd39369ad999681c7fdd98f4867cb",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_building",
+      "text": "Your first report builds as you log.",
+      "sourceSha256": "e9b073dd873ef40f94cfb491c049ac6542d017feefb27def7cf5c88361a425c0",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_calculation",
+      "text": "Consistency is completed steps divided by eligible planned steps. We count missed and skipped steps. Excused steps and unscheduled routines stay out of the calculation.",
+      "sourceSha256": "e628e09de37bdbc3add1c7c7ee97bb757ac0c75ea0837f59c29370b13bcab4d8",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_consistency_label",
+      "text": "{percent}, {done} of {eligible} steps done",
+      "sourceSha256": "bf39a648b8596b4a14741863777de5db03a6be2e8409bd62dff71f3168087d91",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_count_baseline",
+      "text": "Last week’s average was zero. This week’s average changed by {delta} per counted day.",
+      "sourceSha256": "ee22b6822e66755cc5c41d80f821fdcd43c79142184818283607cff76fbcbc43",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_count_comparison",
+      "text": "Average count per recorded day, {before} last week and {after} this week.",
+      "sourceSha256": "eacf03bba70e2ebb38aa9445683d37fb314fb49b561b355278d2c2606d4ba6e1",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_count_coverage",
+      "text": "Counted on {n} of 7 days",
+      "sourceSha256": "44cc2880fe5d44e540cdc8eced3123daaa7114e649486392144f6d0a82d3b2e0",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_count_summary",
+      "text": "A hatched bar means unknown. A baseline mark means zero.",
+      "sourceSha256": "44cd8694e09a5a8d80ec3f82298356e1057e0914bc09bc36f5d67aa917cf3836",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_counts_both",
+      "text": "Breakout counts logged on {previous} of 7 days last week and {current} of 7 this week.",
+      "sourceSha256": "c6e0739ef4f3941f44eb1c15c9dde10ccc261727522d76f623b877e8842d1711",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_date",
+      "text": "Date",
+      "sourceSha256": "99c40ab405926cb5ad1def9cff4d7ce624f8f8abfff4e85f655347fcb949d08e",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_day_hint",
+      "text": "Choose a day to edit its check-in. An open circle means no rating.",
+      "sourceSha256": "5fadbcbb0df3234c646f3c31c3ef383131e4a57a39fa0b55113dccf33c5b9f1f",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_day_semantics",
+      "text": "{date}, {status}, {rating}",
+      "sourceSha256": "d3120efe92ea1e3dac1591d8be6052e4ce9495ca7e24ca11283ec34de8ab169d",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_details_hint",
+      "text": "Skipped steps, statistics and calculations",
+      "sourceSha256": "246122421f0fe22ef8ec44f202a8a36333c8b940fcdad6cd0d875d3f408e590a",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_empty",
+      "text": "Nothing logged this week",
+      "sourceSha256": "4a2c21bfc3f21b16ac7265b172ea286c829b0de742745903eecbe1de287149ab",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_empty_body",
+      "text": "Ratings and routine steps will appear here as you log them.",
+      "sourceSha256": "c1b21e685d18cea7de00c9c4e536ea3ac9f2bd18cb47caec8138b3e16272bd50",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_excused",
+      "text": "Excused steps",
+      "sourceSha256": "1ff1265a333ebbcbad51f7eba103eec072c1a5943c7fd54a185f8a285214216e",
+      "placements": [
+        "app/lib/progress.dart",
+        "app/lib/today.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_finished",
+      "text": "You finished {n, plural, one{one step} other{{n} steps}} this week.",
+      "sourceSha256": "a8fb76b363f707835daab1372a56050afb1518ea8e98755273c0603b00a2a2c2",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_first_end",
+      "text": "Your week ends on {date}.",
+      "sourceSha256": "8367ba0cfb83b1ee7a10792e35ace6600cd84c032868601f255e5201f1aa27e9",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_freezes",
+      "text": "Freezes used",
+      "sourceSha256": "91a0927507924b48f9e901d2dab4190c41bbedbd3387d3eba7be70415e77af8d",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_future",
+      "text": "Future date",
+      "sourceSha256": "47fb6dc6619004d9f4d9de41b3331fb66487fdf1d03daea6eee702c909dd16bb",
+      "placements": [
+        "app/lib/insights.dart",
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_history_entry",
+      "text": "{percent} · {trend} · Rules v1",
+      "sourceSha256": "6fbbe0a73610b139aa6a8bdb20a029fc0e780ea7104bfba44e260055695d1ae8",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_history_na",
+      "text": "N/A",
+      "sourceSha256": "e2f79e5b60330bba4c289962231b6ba2957d0b14e7deb3110417003c79dea635",
+      "placements": [
+        "app/lib/insights.dart",
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_history_updated",
+      "text": "{summary} · {changes, plural, =1{1 edit} other{{changes} edits}}",
+      "sourceSha256": "5ed1503ea785d3930ee03397f2b88d8c15000dbdc6a8a88a7362ac39f174a806",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_logged",
+      "text": "You logged a rating on {n, plural, one{one day} other{{n} days}} this week.",
+      "sourceSha256": "a3b15883bcd8ce4cf767dd0786cf80363721331a56c9db75d3c729e885535d72",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_method_counts",
+      "text": "We compare average breakout counts only when you’ve counted on at least 5 days in both weeks. Missing counts stay unknown. If your ratings and breakout counts point in opposite directions, we show mixed signals.",
+      "sourceSha256": "64111d4fd371b2a07113c070fbb03c6ebead9a57e47aaacee50e5e80895279f3",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_method_trend",
+      "text": "We compare the average of your own ratings in two adjacent weeks with at least 5 ratings each. A change of 0.5 or more in either direction sets the trend. We round only for display.",
+      "sourceSha256": "311885ec5549b922d23933dd19e0efd14c069b51346d3049796c9bbbd1f1d71e",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_mixed",
+      "text": "Your ratings and breakout counts tell different stories.",
+      "sourceSha256": "6c9169b667b7d003d509d2fa00b912f9f60e03111f5e2e5e19c14eec5762ed56",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_next",
+      "text": "Next week, {period}",
+      "sourceSha256": "b5148d61de40fec665eb26896eba20487d5280b064af56c1efaa369b65bc03d4",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_no_history",
+      "text": "No earlier reports yet.",
+      "sourceSha256": "fad0db163b9461fabbb5ba3181d208d55535c041e80b46b480e0e46eb4acdbcc",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_no_skips",
+      "text": "No skipped steps this week.",
+      "sourceSha256": "b3b8de2e8ed48050fd401f2cc03dd0c0885bea1e65dc3cb2bec542235eef156a",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_no_work",
+      "text": "N/A · Strong steps were paused",
+      "sourceSha256": "d3a4558f6f79bd41ed7838d6c6b7752c1676f4bedc665f824b367895a1d93dcc",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_not_counted",
+      "text": "Left out of consistency",
+      "sourceSha256": "617553e72bb93ad8fb22a8e14ae37f04141c498a3a0664cab1ea3cce59543f19",
+      "placements": [
+        "app/lib/insights.dart",
+        "app/lib/progress.dart",
+        "app/lib/today.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_photo_days",
+      "text": "Photo days",
+      "sourceSha256": "fee7a454a97b5689b4332b467af1f00f3fc345f8557b898301b9e65af5c48e1b",
+      "placements": [
+        "app/lib/vault.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_previous",
+      "text": "Previous week, {period}",
+      "sourceSha256": "67ddf89e46668982d07a8983cb63c7815eb88f5119670a8fe85a46d0a47e454c",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_progress_hint",
+      "text": "Photos, daily activity and breakouts",
+      "sourceSha256": "49cccc5bb84eea514e5fd62b21872595982cc09c9de8fd969318b1ebb8523063",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_range",
+      "text": "{from} – {through}",
+      "sourceSha256": "0325fd5f31fd4ff97710808561c7b567f3c0f3c4038587fc9af19e1f9222f220",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_rated",
+      "text": "Rating recorded",
+      "sourceSha256": "53e2408f389aa2ecbd6b97f14379f3447a34b1d51714502d7ef980ab001439b3",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_rating_count",
+      "text": "{previous, plural, one{1 rating last week} other{{previous} ratings last week}} · {current} this week",
+      "sourceSha256": "360b15712f51f6f7ee46ed662c68c4a0f87628bfc96a80e1c2698c1c08c6afe9",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_rating_units",
+      "text": "Rating from 1 to 5",
+      "sourceSha256": "9de76027d456bbecfe812675557d4d10b736d23ff8bee9b4232e8836992a5db0",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_ratings_summary",
+      "text": "{n, plural, =0{No ratings this week.} one{One rating this week.} other{{n} ratings this week.}} A gap means no rating.",
+      "sourceSha256": "d1c2372c55ca5b261adf18dd4ee91a6747bdc11516261ee9fc4080bfe0bc766f",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_reason_count",
+      "text": "{reason} · {count}",
+      "sourceSha256": "48bf3d1f05112e15f3852b6d36abde2f1d8dfef4a74bc293257faeea5b021568",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_reason_other",
+      "text": "Something else",
+      "sourceSha256": "cc72843144841a6f8110b7ebe7a1768101e03c4c8c152865cb7207e8e4bf8745",
+      "placements": [
+        "app/lib/insights.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_reason_out",
+      "text": "I ran out of product",
+      "sourceSha256": "10b1180d209a499103d73411b8583313ab56bf488646d9687b2877fd46ace585",
+      "placements": [
+        "app/lib/insights.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_reason_pause",
+      "text": "Strong steps paused",
+      "sourceSha256": "86244e2279830380b92874d4e933162998563943f99b3359492a762129217222",
+      "placements": [
+        "app/lib/insights.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_reason_skip",
+      "text": "Skipped",
+      "sourceSha256": "12698ce1ea5cd4ab13ff4b7e6b1239908c41a4b2dfa0c2661cfb53fc2aa71bd0",
+      "placements": [
+        "app/lib/insights.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_reason_time",
+      "text": "I don’t have time",
+      "sourceSha256": "a478c66e337417783aa140adb5e321bc4a64fc56d8cce9870130c287c588b47f",
+      "placements": [
+        "app/lib/insights.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_revision",
+      "text": "Updated after a check-in changed on {date}. Previous calculation used rules v1.",
+      "sourceSha256": "95c2f22a406043aa4d0d722abde81b9f8048cba4645667fc309b22a1d41d6c0a",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_revisions",
+      "text": "Revisions",
+      "sourceSha256": "da80b1d5740caaef137b3e5185cd47db4398bcba72abeb6fdf79930aa01991f5",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_rules",
+      "text": "Calculated with rules v1",
+      "sourceSha256": "b0dbb2250bce14c3ce21211645da6374a39465b334745ca3f20203fa470d17f9",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_skipped",
+      "text": "Skipped steps",
+      "sourceSha256": "9bc63fdb363020a72d266cc82caa737f050152bd413a7e340af54f02d3edc2f1",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_so_far",
+      "text": "You’ve logged {n, plural, one{one rating} other{{n} ratings}} this week.",
+      "sourceSha256": "9d01e91ab680c33b96dfda5d5978eb4e2ebbaa45b0436fd5166983bd62c42101",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_some_excused",
+      "text": "Your paused steps were left out of consistency.",
+      "sourceSha256": "8d8a9ca9980a21b3ef1fda5ba355c4d4d20ffad5cbe4a18f57cff83cf4df1cd6",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_stats",
+      "text": "Also this week",
+      "sourceSha256": "b961fea6a8f1dcd93e85ceb300e03dcdfea762757076d58d43ec14c947b642f0",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_streak",
+      "text": "Streak",
+      "sourceSha256": "41db983fdf4e33582ec0160dbae578a0c42e344d28baf173f64ea9ebea3b3e10",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_sunscreen",
+      "text": "Sunscreen days",
+      "sourceSha256": "c417f690ce8d11a374723b1a82ee49b35b234cc8e12778c7ed638da827065401",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_today",
+      "text": "Go to Today",
+      "sourceSha256": "cc866d481c4a68a2c934d94505ceefa4f4fad689bcb478408c825a03aef07017",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_trend",
+      "text": "Skin trend",
+      "sourceSha256": "2f1000ee9d0335e34456adc8717488e7517a5c606e42487e078a72fdd2771b0e",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_trend_down",
+      "text": "Ratings change for many reasons. If your skin feels irritated, see options.",
+      "sourceSha256": "351d7862a8a3e638f11ec79d6d8b8f112ca6852ca6c86891621e9fce9fb47d5c",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_trend_need",
+      "text": "A trend needs 5 ratings in each of two weeks. You have {previous} and {current}.",
+      "sourceSha256": "98b1cb8fc6e6a387fc76c15297c0649a68f3ec373892b6341d40542a08da1bf0",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_unavailable",
+      "text": "That week is unavailable.",
+      "sourceSha256": "089cf949f6265c52eef237c1350631e8ccbfa58a101e6039c8860d7e7acec001",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_unscheduled",
+      "text": "Unscheduled",
+      "sourceSha256": "42eee025f92e17c7665b9b392c429a9d9dbba6fce6c73963f619fa416d80215a",
+      "placements": [
+        "app/lib/insights.dart",
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_withheld",
+      "text": "Private",
+      "sourceSha256": "c63eb6720c6e88493897548d3620d45e539d18574465f7b26fdddcbade044ee2",
+      "placements": [],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rm_budget_detail",
+      "text": "This limit applies to follow-ups, Photo Day, reports and patch tests.",
+      "sourceSha256": "d73b01ba5f950f2961a31531d1f5b414da4b4aba824c4e74126a87485466659c",
+      "placements": [
+        "app/lib/habits_reminders.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "app.saf_ask",
+      "text": "If it doesn’t settle, ask a pharmacist or doctor.",
+      "sourceSha256": "b179b49925010a7b6956da46d324046084396955350d6e5f0707546383627dfd",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "app.saf_call_local",
+      "text": "Call your local emergency number.",
+      "sourceSha256": "3b99bc28d42b988485117208fb852af169e2033ed5a58aad2764efcfb6388053",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "app.saf_days",
+      "text": "{days} days",
+      "sourceSha256": "a2246fbc2542d1ddb5c288802c6fce65eebc13133146095660431f4728077ff8",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "app.saf_emergency",
+      "text": "Get emergency help now.",
+      "sourceSha256": "c99a5d2c41e3ea35587c2d1f941635a04c860c070cc2607d6afacade27025fc5",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "app.saf_end_body",
+      "text": "Consider adding them back one at a time. If you’re unsure, ask a pharmacist or doctor.",
+      "sourceSha256": "fa2e5126885cfed90df7c64a6b19f895a1e50262d5cf075c2cfd24668430f290",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_end_cancel",
+      "text": "Keep paused",
+      "sourceSha256": "686b908d5611e2977042ca8bf3e55323e8b58ac19c9e3f4779d5d1595416c03d",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_end_choice",
+      "text": "Bring back",
+      "sourceSha256": "8295d4fa3d26167760907bf5cec79f0065296166edde5e00a59f99aa3f74962d",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_end_success",
+      "text": "Strong steps are back.",
+      "sourceSha256": "fa9e306acf4bde520bd287cafc9e9c14f61581d62ed8a25150b77af0273a59ef",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_end_title",
+      "text": "Bring strong steps back now?",
+      "sourceSha256": "8b94be851cea514828996dc8ee9d31291f93209d5c8c271bc06709a15704170e",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_gentle",
+      "text": "Switch to a gentle routine",
+      "sourceSha256": "f285a1bb9fc3bb1f23f9c60e763116f170e7705849bc5e615bc4f90a3a22df59",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_gentle_cleanser",
+      "text": "Gentle cleanser",
+      "sourceSha256": "3d7ed01910f42f4718f13cf92314a5cb70b98046d4876aa5dde6cfbf330172bf",
+      "placements": [
+        "app/lib/insights.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_gentle_moisturizer",
+      "text": "Moisturizer",
+      "sourceSha256": "ec690cf4b1b9f7c6e4c20ea2cb06b843d2f7ab88d63421cdc0da0c9554e926b0",
+      "placements": [
+        "app/lib/insights.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_gentle_note",
+      "text": "This extra routine won’t change your scheduled steps or consistency.",
+      "sourceSha256": "34feb27a64241f72371b27bf4ed84a543f81088ba5d48206fa34c1db94e8c3a1",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_gentle_start",
+      "text": "Start gentle routine",
+      "sourceSha256": "837b77ebad01fa2e54750efcbf27ffee2546f341c4957fa9d3ac9f4c76792b3f",
+      "placements": [
+        "app/lib/today.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_gentle_sunscreen",
+      "text": "Sunscreen",
+      "sourceSha256": "f07a7222a4812966f516e5e2c2216ca2d5db7ad207417a3c15c4800a22973382",
+      "placements": [
+        "app/lib/insights.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_last_action",
+      "text": "Bring steps back",
+      "sourceSha256": "778ecce3a350a4ce0a2dc9925b113bb7cda4c7142d83bc5d21cadb961836900a",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_last_day",
+      "text": "Your pause ends today.",
+      "sourceSha256": "a313a0b1598e9dd900e5197ea2abefa48babfeb409268319e4aae573a1661730",
+      "placements": [
+        "app/lib/progress.dart",
+        "app/lib/today.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_open",
+      "text": "Until I end it",
+      "sourceSha256": "c9a186c3e27c10e7fa02545b58c73df2a37a763efeec77e8a3266c0499d27555",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "app.saf_patch_budget",
+      "text": "Your daily nudge budget is zero. You can change it in reminder settings.",
+      "sourceSha256": "7193e66950c35cb16e86a088805e00538849d6fbbdb27be5eb6ceddb07733f3f",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.saf_patch_caveat",
+      "text": "A patch test can catch some reactions, but it can’t promise a product is safe for you.",
+      "sourceSha256": "39e030231aea0e93cd7597a75d599b773a21b0228d1b104057fc186c63ed3cf1",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.saf_patch_limit",
+      "text": "You’ve used tomorrow’s reminder budget. Your product change is still logged.",
+      "sourceSha256": "29d2e396caf1bf813d482f4613416e2b7f7f2e36af51740732baf8d6468d0aef",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.saf_patch_off",
+      "text": "Reminders are off. You can change this in reminder settings.",
+      "sourceSha256": "1cb0396baeda96eac356e30a72b0966e504701e7bdca63dd6ed65da85db7876e",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.saf_patch_preview",
+      "text": "We couldn’t save that reminder. Your product change is still logged.",
+      "sourceSha256": "53599087970bea9abc76c1336d7b760384a6f618f3276f07e63b31e4c3f3407c",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.saf_patch_quiet",
+      "text": "That time is in your quiet hours. Choose a different time.",
+      "sourceSha256": "20fbe5f8653578b064a7df801fee298f341ed363a954bbfeacb5eb31d8841620",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.saf_patch_remind",
+      "text": "Remind me tomorrow to check",
+      "sourceSha256": "a6bfdff5e0ff97984f55ff4640e058683409e27e966cd2fcdafc4f201e1bb086",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.saf_patch_rx",
+      "text": "Prescribed by a clinician? Follow their instructions.",
+      "sourceSha256": "908f5e132c7ce5353fe3798dde769dce2b93478b83209c4257e9f00c093bd52d",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.saf_patch_saved",
+      "text": "Reminder requested for tomorrow. Your phone settings can affect delivery.",
+      "sourceSha256": "08c534a0e3fc97af938277cb60a11ed4ac41a078b7ce108ca6711d11aa575175",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.saf_patch_skip",
+      "text": "Skip patch test",
+      "sourceSha256": "c852e6938bcae36e860de38888ff48c1ca4e9562101369283bbf9e4e985ec1a5",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.saf_patch_step1",
+      "text": "1. Put a small amount on a small area, like the inner forearm.",
+      "sourceSha256": "59fe3a5315ee56bb1a80a7fbc9d2b1ae9978fe7d6131614f24876cafe5bda3b0",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.saf_patch_step2",
+      "text": "2. Leave it for 24 hours, or as the product instructions say.",
+      "sourceSha256": "baa89872f88438dc91e9b368b2d25bfec9471ed2593bba318b6325bc40baa5be",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.saf_patch_step3",
+      "text": "3. If you see redness, itching, swelling or pain, rinse it off and don’t use the product.",
+      "sourceSha256": "04eb9323fd2974be7d4955593a741e8a6b9e6b497415b4dd30a9d9ca99ad36a5",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.saf_patch_tip",
+      "text": "Introduce one new product at a time.",
+      "sourceSha256": "c801a492529f94ee1fa24d524b3bf95600367b85bdc35186316f8b79a1ce443a",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.saf_patch_title",
+      "text": "Patch test first?",
+      "sourceSha256": "6bfd1f862e2164d58512676dd010fcc01123fa1a8606e0dd2b9d6bab9592ab1f",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "app.saf_pause_action",
+      "text": "Pause strong steps",
+      "sourceSha256": "f536edc0c451201eff3009f44e74c5aa9183ace84084c226b66677d492276cbd",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_pause_affected",
+      "text": "{routine} · {step} ({tag})",
+      "sourceSha256": "75ff7212d959881a49dd3022225fa4321f67a2514351cc5d083b6dbf8656adb8",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_pause_cta",
+      "text": "Pause strong steps and switch",
+      "sourceSha256": "fe8b276b32ba004e8807b4b4503b83d71b62b36114d1571f6a20e915f1c46164",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_pause_error",
+      "text": "Couldn’t update your pause. Try again.",
+      "sourceSha256": "72f46c7ee307b2cbdeb03c962f7fad4cf35da8c02ba4bcd469575748f17fa17d",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_pause_manual",
+      "text": "My doctor or pharmacist advised this",
+      "sourceSha256": "9acb9e9f8827ea1ace10c570adc9ad472fa7405d14ec446bd63fd4bc279d0f59",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_pause_period",
+      "text": "Pause strong steps for 7 days until {date}",
+      "sourceSha256": "df460094681d302e4ecc94561f248065a85953feb9fce86f400910adba6759e9",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_pause_title",
+      "text": "Give your skin a break",
+      "sourceSha256": "d7a98332274cd907df455fff29b2befba641290093f3efe8daf7de55559d9d38",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_pause_untagged",
+      "text": "We can only pause steps you’ve tagged as active. If you think a product is causing this, stop using it if it’s safe to, and ask a pharmacist or doctor.",
+      "sourceSha256": "0d4323e7102015b5c55f9a97ef5c68163db9e89e0b1b5b4992df79f81764e4f7",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "app.saf_question",
+      "text": "First, any of these right now?",
+      "sourceSha256": "32ba1c0a6b75560e6cbaf2141d11aa2e4f0cb9402b21338e315a834cdd93f933",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "app.saf_severe",
+      "text": "Symptoms that are severe or getting worse fast",
+      "sourceSha256": "ea57085cde7b8c7c55def97ff73f99bf011ec9febdd95b5afcb9d4fd2b247c09",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "app.saf_skip_day",
+      "text": "Not now",
+      "sourceSha256": "a0e63d7c7125d29af84d6919af5550529be77c327324940c98c4b2cb13a99c8c",
+      "placements": [
+        "app/lib/today.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "app.saf_stop_product",
+      "text": "If it’s safe, stop using the product you think caused this. Don’t stop prescribed medicine without asking a doctor or pharmacist.",
+      "sourceSha256": "ec52e9c8c0eaf6cb898f0779cd8109fa76493adbb14f0e1debd2045f21f2139f",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "app.saf_title",
+      "text": "Sorry your skin feels this way.",
+      "sourceSha256": "7bf413d67d888b13ea5cf6ecd4dbfc12607371ef86d8b3a66c46afa708f8fb65",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "app.saf_urgent",
+      "text": "Get urgent medical care today.",
+      "sourceSha256": "7c8b270fbb40b13b6b7742d53b9cd9dc2cb7d46aacbe97fdac3ff69125481f20",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "app.ses_fin_irritated",
+      "text": "Skipping when your skin is irritated is a good call. We didn’t count it against you.",
+      "sourceSha256": "0248c611a3bd945993ff2c916ec286a21119acd75ffd095694632671ce1c1c3f",
+      "placements": [
+        "app/lib/habits_session.dart"
+      ],
+      "context": "Check-in or session. A current irritation entry opens options. Only saved adjacent flags trigger a suggestion."
+    },
+    {
+      "id": "app.ses_skip_irritated",
+      "text": "My skin is irritated",
+      "sourceSha256": "bfbd0fffe3701fc1b84e2b280ecf9e1e9a9c728566b9cb8aad3838ac170a93a5",
+      "placements": [
+        "app/lib/habits_session.dart"
+      ],
+      "context": "Check-in or session. A current irritation entry opens options. Only saved adjacent flags trigger a suggestion."
+    },
+    {
+      "id": "app.ses_skip_irritated_note",
+      "text": "Won’t lower your consistency score.",
+      "sourceSha256": "200b42bc07a7369c3d0c41b32cc388cd397edd8c26d076eba92d1e4bbd1054a6",
+      "placements": [
+        "app/lib/habits_session.dart"
+      ],
+      "context": "Check-in or session. A current irritation entry opens options. Only saved adjacent flags trigger a suggestion."
+    },
+    {
+      "id": "app.template_acne",
+      "text": "Oily / Acne-prone",
+      "sourceSha256": "803217a4b4bbb1ebd13dfc35cb56e44f6f624955c608f645cd6f309523122a25",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_basic",
+      "text": "Beginner",
+      "sourceSha256": "c865ebb3052c863b4aea0f38f327e5522d9da1516fb3ac5d9d6b77e50cc74dc8",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_breakouts",
+      "text": "Breakouts",
+      "sourceSha256": "a8760c5dafc6bd86ce0ac2d1336a7a50df4d2a1517550f7b3aa4889e8473bd81",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_cleanse",
+      "text": "Cleanse",
+      "sourceSha256": "16552a8aec42fa2fc8dc3b68236f1de0ad18ebacc4006082b2cd52f4b03d6f56",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_combination",
+      "text": "Combination",
+      "sourceSha256": "51f9b3e644ea5a1c653b79e21b43ff1e8547edf3e9ad63d87a08ee77afa51387",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_dry",
+      "text": "Dry",
+      "sourceSha256": "702ec3f256e47f56915eb1b7124bf51fef15846f57f0683144168467d9e76523",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_dryness",
+      "text": "Dryness",
+      "sourceSha256": "60e9cf985e4d4b89c49d0a9b8d0b7e6b21157c84e2e0c3f8eeedb753826efa2c",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_gentle",
+      "text": "Dry / Sensitive",
+      "sourceSha256": "56e51a34f869339ced27277fd1bf5b1f5462df8f936cf01a140b34f0b5b7b033",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_gentle_cleanse",
+      "text": "Gentle cleanse",
+      "sourceSha256": "1454b5d5b6803208bded65cb05fce8d7ed48071b5f61329be0f111a536a2a3f4",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_light",
+      "text": "Light moisturizer",
+      "sourceSha256": "48fade80edc63565b88c7302b7729777832632ce738a3bf01ca1aed94d969ee4",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_moisturize",
+      "text": "Moisturize",
+      "sourceSha256": "1ef75b293e3cb64fbe02f06abd5a1bb53220c9dc2cd69242bb50d9575a663e81",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_normal",
+      "text": "Normal",
+      "sourceSha256": "a7248eeb45eb1ce247f81693283e22e8b39e8a50890cecd22d02e75025547d90",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_oiliness",
+      "text": "Oiliness",
+      "sourceSha256": "3e222fb4a63db8ab7e0da6d1c5ea1407e70426c68f03621994d4df994e2c96d6",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_oily",
+      "text": "Oily",
+      "sourceSha256": "6546a0b178b2857b7ce45cfff09490603dfd8d48a683d30a2142c33e61f6fe2f",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_redness",
+      "text": "Redness",
+      "sourceSha256": "af1e5df8c8ca8744da6082163322ff774a610114639c49e96b0eaa3a4a5eb000",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_rich",
+      "text": "Rich moisturizer",
+      "sourceSha256": "36c2468f1ee9004c7d047b2f6ca63e5f748b59448b47574bf0958614522c3387",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_sensitive",
+      "text": "Sensitive",
+      "sourceSha256": "2c64c030d49520800e7bd1180d30a9d9054f3d89cc9264cba47592683fdde267",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_simple",
+      "text": "Just a simple routine",
+      "sourceSha256": "295daf89bf0cfea56dbab9a135dfd7bb2fc76d1a0f6d3d98e97c0d98a4fdd788",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_sunscreen",
+      "text": "Sunscreen",
+      "sourceSha256": "f07a7222a4812966f516e5e2c2216ca2d5db7ad207417a3c15c4800a22973382",
+      "placements": [
+        "app/lib/habits.dart",
+        "app/lib/habits_editor.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_tag_aha",
+      "text": "AHA",
+      "sourceSha256": "422162a357438861240c90f2a30190d63591c0ff26c0f3b243dd31bc2a5dc8f6",
+      "placements": [
+        "app/lib/habits_editor.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_tag_bha",
+      "text": "BHA",
+      "sourceSha256": "cba9f3fbddea1325c59d2c1dff3173f7830f85ee1be57a5881c07272b909185e",
+      "placements": [
+        "app/lib/habits_editor.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_tag_other",
+      "text": "Other active",
+      "sourceSha256": "4300ccd86965741007b81838360ac57545b88249a94f733cb3095f7c1f9fdc4f",
+      "placements": [
+        "app/lib/habits_editor.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_tag_peroxide",
+      "text": "Benzoyl peroxide",
+      "sourceSha256": "df50afbae8bd18b1758083554c2a3dd8d722346dcb12ea8e4a2010de8c094c3a",
+      "placements": [
+        "app/lib/habits_editor.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_tag_retinoid",
+      "text": "Retinoid",
+      "sourceSha256": "899c254a4ccbdd95e0316d4ad0d740a34e3e309c48f4b23ab532513953ef19de",
+      "placements": [
+        "app/lib/habits_editor.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_tag_vitamin",
+      "text": "Vitamin C",
+      "sourceSha256": "a7e26234cbddc5210e0878b52bb43b6ac8b15c6ab2d991697f66dbff16a9ecb5",
+      "placements": [
+        "app/lib/habits_editor.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_tone",
+      "text": "Dark spots or uneven tone",
+      "sourceSha256": "a0dba6c026ea39cbbc786bdd5306ce8240e8d51aabbb0b3301c123b89ee8a8df",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_treatment",
+      "text": "Treatment (your own, optional)",
+      "sourceSha256": "82ab1d0e798087bc027954390345a6bb913d66ddfa4a75bc2b44c5cac81b5d27",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_type_cleanser",
+      "text": "Cleanser",
+      "sourceSha256": "9cd357c703a07149e772540da9f55966792190620b05b1e0b4d910b52fbb36d2",
+      "placements": [
+        "app/lib/habits_editor.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_type_mask",
+      "text": "Mask",
+      "sourceSha256": "e368929abd3614e92ad17e56175b67d1f6ba94aca92ab43b7f16f31764ff7447",
+      "placements": [
+        "app/lib/habits_editor.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_type_moisturizer",
+      "text": "Moisturizer",
+      "sourceSha256": "ec690cf4b1b9f7c6e4c20ea2cb06b843d2f7ab88d63421cdc0da0c9554e926b0",
+      "placements": [
+        "app/lib/habits_editor.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_type_other",
+      "text": "Other",
+      "sourceSha256": "f97e9da0e3b879f0a9df979ae260a5f7e1371edb127c1862d4f861981166cdc1",
+      "placements": [
+        "app/lib/habits_editor.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_type_treatment",
+      "text": "Treatment",
+      "sourceSha256": "0d331d85875437ba5d3f2faba1c5f89111dcad1017baf284f24fcb22e4d512e8",
+      "placements": [
+        "app/lib/habits_editor.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.template_unsure",
+      "text": "Not sure",
+      "sourceSha256": "dca5fa430c12f9e10ee45fc05432ffd28c8e7007d283a6638ab11c08ac77d7ca",
+      "placements": [
+        "app/lib/habits.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "app.today_gentle",
+      "text": "Gentle routine",
+      "sourceSha256": "0a952e7097a07750fabddff5bffa2ece35571dc62c918e99851b0499bd33e4d9",
+      "placements": [
+        "app/lib/habits_editor.dart",
+        "app/lib/insights.dart",
+        "app/lib/progress.dart",
+        "app/lib/today.dart"
+      ],
+      "context": "Check-in or session. A current irritation entry opens options. Only saved adjacent flags trigger a suggestion."
+    },
+    {
+      "id": "app.today_irritated",
+      "text": "My skin feels irritated",
+      "sourceSha256": "7683ac4ae6d26dba64f19b0648a60cdede1482cf4fcaae90cb902b0bccc80bbf",
+      "placements": [
+        "app/lib/common.dart",
+        "app/lib/insights.dart",
+        "app/lib/main.dart",
+        "app/lib/today.dart"
+      ],
+      "context": "Check-in or session. A current irritation entry opens options. Only saved adjacent flags trigger a suggestion."
+    },
+    {
+      "id": "app.today_irritated_short",
+      "text": "Irritated?",
+      "sourceSha256": "e0b38f007ac86e1130f2bdf08483f1217a88cac029c774abb8e1c330b223c365",
+      "placements": [
+        "app/lib/main.dart"
+      ],
+      "context": "Check-in or session. A current irritation entry opens options. Only saved adjacent flags trigger a suggestion."
+    },
+    {
+      "id": "app.today_none_steps",
+      "text": "Steps paused",
+      "sourceSha256": "3548f22be129afb54f819324e1b2931cf33f9adfddd6a97800d51187ebb32642",
+      "placements": [
+        "app/lib/habits_session.dart",
+        "app/lib/progress.dart",
+        "app/lib/today.dart"
+      ],
+      "context": "Check-in or session. A current irritation entry opens options. Only saved adjacent flags trigger a suggestion."
+    },
+    {
+      "id": "app.today_pause_ask",
+      "text": "Irritated two days in a row?",
+      "sourceSha256": "e9d474315285cf5698ed4524ffda372eb183f8f36c2caff4e1a74de7d1bcf0fa",
+      "placements": [
+        "app/lib/today.dart"
+      ],
+      "context": "Check-in or session. A current irritation entry opens options. Only saved adjacent flags trigger a suggestion."
+    },
+    {
+      "id": "app.today_pause_detail",
+      "text": "Gentle routine is on",
+      "sourceSha256": "01e98558032256531d1bea8133e8b5c88f142a1d76f5d3788a170665d43e97f5",
+      "placements": [
+        "app/lib/today.dart"
+      ],
+      "context": "Check-in or session. A current irritation entry opens options. Only saved adjacent flags trigger a suggestion."
+    },
+    {
+      "id": "app.today_pause_end",
+      "text": "End pause",
+      "sourceSha256": "cb9d4f33527ddd66a6ac3ff508ea4b560a2cd42dcdf304322d939f32a41df5c6",
+      "placements": [],
+      "context": "Check-in or session. A current irritation entry opens options. Only saved adjacent flags trigger a suggestion."
+    },
+    {
+      "id": "app.today_pause_offer",
+      "text": "Review your options",
+      "sourceSha256": "fb354d1769c46d491555f99148373c212f02609150a4a33d454441e0ce88fb49",
+      "placements": [
+        "app/lib/today.dart"
+      ],
+      "context": "Check-in or session. A current irritation entry opens options. Only saved adjacent flags trigger a suggestion."
+    },
+    {
+      "id": "app.today_pause_until",
+      "text": "Strong steps paused until {date}",
+      "sourceSha256": "cce3c79c18a4c6ce7332310a5c191903a072fdb36bfeeccc1ea4af3ba8618493",
+      "placements": [
+        "app/lib/habits_editor.dart",
+        "app/lib/progress.dart",
+        "app/lib/today.dart"
+      ],
+      "context": "Check-in or session. A current irritation entry opens options. Only saved adjacent flags trigger a suggestion."
+    },
+    {
+      "id": "app.today_paused",
+      "text": "Strong steps paused",
+      "sourceSha256": "86244e2279830380b92874d4e933162998563943f99b3359492a762129217222",
+      "placements": [
+        "app/lib/habits_editor.dart",
+        "app/lib/habits_session.dart",
+        "app/lib/progress.dart",
+        "app/lib/today.dart"
+      ],
+      "context": "Check-in or session. A current irritation entry opens options. Only saved adjacent flags trigger a suggestion."
+    },
+    {
+      "id": "components.safetyBreathing",
+      "text": "Trouble breathing",
+      "sourceSha256": "003131d090bf64cc4ad1b62e1631127b56e6fbb5e654374457bdcce7ba751975",
+      "placements": [
+        "app/lib/progress.dart",
+        "glowlog_components/lib/feedback.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "components.safetyChecklist",
+      "text": "Any of these right now?",
+      "sourceSha256": "207ce9a190e8b3f26dd982d7dd3725e4b190c00ec511a7a9b037d7989832d3fd",
+      "placements": [
+        "glowlog_components/lib/feedback.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "components.safetyDialer",
+      "text": "Open dialer",
+      "sourceSha256": "645b4d33b0b23dd4a6484ace565b548ae4527dd9daa20adbcf55fc014f25a4b8",
+      "placements": [
+        "app/lib/progress.dart",
+        "glowlog_components/lib/feedback.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "components.safetyDisclaimer",
+      "text": "GlowLog is a habit and progress tracker, not medical advice or diagnosis. For severe acne, rashes, or sudden changes, see a dermatologist.",
+      "sourceSha256": "ed74a5918a9c63fcc28958343d4796be26500fa4ede8f8cfbd19a4ae364f0e3e",
+      "placements": [
+        "app/lib/habits.dart",
+        "app/lib/progress.dart",
+        "glowlog_components/lib/feedback.dart",
+        "glowlog_components/lib/launch.dart"
+      ],
+      "context": "Welcome, Safety Net, weekly report and About. Display the complete disclaimer."
+    },
+    {
+      "id": "components.safetyDoctor",
+      "text": "Ask your doctor",
+      "sourceSha256": "f65401cb178a973272cc0f6e8aecf4f76309be4ddbd0182c05148d51fdffcff0",
+      "placements": [
+        "app/lib/habits_editor.dart",
+        "app/lib/habits_session.dart",
+        "glowlog_components/lib/rows.dart"
+      ],
+      "context": "Onboarding and routine editing. User chooses a template, active tag or profile option."
+    },
+    {
+      "id": "components.safetyEmergency",
+      "text": "Get emergency help now. Call your local emergency number.",
+      "sourceSha256": "251b66971ed5cb7ad2fac3489feaabd7a4a5252dc02ad144075c3cc61e33a34e",
+      "placements": [
+        "glowlog_components/lib/feedback.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "components.safetyEnd",
+      "text": "End pause",
+      "sourceSha256": "cb9d4f33527ddd66a6ac3ff508ea4b560a2cd42dcdf304322d939f32a41df5c6",
+      "placements": [
+        "app/lib/progress.dart",
+        "glowlog_components/lib/feedback.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "components.safetyEvidence",
+      "text": "Based on your own data. Skin changes for many reasons, so this is a hint, not proof.",
+      "sourceSha256": "7cff0479b30784fd8bdaa8c525468fd25588f8b6f984035d7f405c869c7cbd84",
+      "placements": [
+        "glowlog_components/lib/launch.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "components.safetyExtend",
+      "text": "Extend 7 days",
+      "sourceSha256": "5bd9223cea8b53bcb40610cd058b7725aeb47868acd9e5e836aab4b10fbebd95",
+      "placements": [
+        "app/lib/progress.dart",
+        "glowlog_components/lib/feedback.dart"
+      ],
+      "context": "Pause options. Explicit confirmation only. Seven local days by default. Excuse open tagged steps only."
+    },
+    {
+      "id": "components.safetyEye",
+      "text": "Swelling, pain or vision change around the eyes",
+      "sourceSha256": "28a4252e7fa55bb93b3d59eca39fa920a3e4fc5fa25fc6161454348c8141447c",
+      "placements": [
+        "app/lib/progress.dart",
+        "glowlog_components/lib/feedback.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "components.safetyFaint",
+      "text": "Feeling faint",
+      "sourceSha256": "662c377a525fa9a6375fc5652a3f74239b57c60474371515158d82d2074607d3",
+      "placements": [
+        "app/lib/progress.dart",
+        "glowlog_components/lib/feedback.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "components.safetyFever",
+      "text": "Fever",
+      "sourceSha256": "18ba4ea725fcf387fa035e33df22db81cbd30dc798ec750222962de643bf5f28",
+      "placements": [
+        "app/lib/progress.dart",
+        "glowlog_components/lib/feedback.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "components.safetyNone",
+      "text": "None of these",
+      "sourceSha256": "161f67caacbea0e80387a8a2af8b750ebcfe8ca5b61abe07f1732f9bf5d0ac94",
+      "placements": [
+        "app/lib/progress.dart",
+        "glowlog_components/lib/feedback.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "components.safetyPhone",
+      "text": "Use another phone or ask someone nearby to call.",
+      "sourceSha256": "20fccadb698f82ff8f4127e1125befd545795d533ec6fcba4748529d07b8f53e",
+      "placements": [
+        "app/lib/progress.dart",
+        "glowlog_components/lib/feedback.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "components.safetyRash",
+      "text": "A rash spreading over the body",
+      "sourceSha256": "fdec5b5c9527582689a715da4aee39c66d1e7eae67d7803e89a12f0b746863ae",
+      "placements": [
+        "app/lib/progress.dart",
+        "glowlog_components/lib/feedback.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "components.safetySevere",
+      "text": "Severe or rapidly worsening symptoms",
+      "sourceSha256": "d403a73c3ff85d7292bb75b63820a107ebbb0c126ece48cc21acf0a80dd037d2",
+      "placements": [
+        "glowlog_components/lib/feedback.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "components.safetySwelling",
+      "text": "Swelling of the throat or tongue",
+      "sourceSha256": "f7ee9db57e37e88cdab80e430fb35beff49f583262a61efcbf56d9d78fda5101",
+      "placements": [
+        "app/lib/progress.dart",
+        "glowlog_components/lib/feedback.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "components.safetyUrgent",
+      "text": "Get urgent medical care today. If it’s safe, stop using the product you think caused this. Don’t stop prescribed medicine without asking a doctor or pharmacist.",
+      "sourceSha256": "f5b734e11f64cd3cfc7b7ffb1e60834ba10ef6f95ca5dc57ee8f71b1939afdef",
+      "placements": [
+        "glowlog_components/lib/feedback.dart"
+      ],
+      "context": "Safety Net and settings. Emergency flags outrank urgent flags. The dialer opens empty only on request."
+    },
+    {
+      "id": "android.reminder_product",
+      "text": "Product reminders",
+      "sourceSha256": "c9aac9062fc1d98d8199cc25317750ab7c13e8336efb41e3175b24b02cdc8726",
+      "placements": [
+        "app/android/app/src/main/res/values/reminders.xml"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    },
+    {
+      "id": "android.notice_patch",
+      "text": "You have a product reminder.",
+      "sourceSha256": "90a68c9c4933252df262f97602c5b4179e60b412fc7480db0f825e4a1df504f8",
+      "placements": [
+        "app/android/app/src/main/res/values/reminders.xml"
+      ],
+      "context": "Product journal. Only a committed start opens the optional patch reminder. Delivery requires a separate request."
+    }
+  ]
+}

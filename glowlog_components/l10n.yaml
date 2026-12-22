@@ -1,0 +1,5 @@
+arb-dir: lib/l10n
+template-arb-file: components_en.arb
+output-localization-file: component_strings.dart
+output-class: ComponentStrings
+nullable-getter: false

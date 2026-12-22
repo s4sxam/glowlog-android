@@ -1,0 +1,17 @@
+name: glowlog_components
+publish_to: none
+environment:
+  sdk: ^3.14.0
+dependencies:
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  material_ui: 1.14.0
+  fl_chart: 1.3.2
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  generate: true
