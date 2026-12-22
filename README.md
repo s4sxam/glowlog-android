@@ -5,6 +5,10 @@
 <h1 align="center">GlowLog for Android</h1>
 
 <p align="center">
+  <a href="https://github.com/s4sxam/glowlog-android/actions/workflows/android-ci.yml"><img src="https://github.com/s4sxam/glowlog-android/actions/workflows/android-ci.yml/badge.svg?branch=main" alt="Android CI status"></a>
+</p>
+
+<p align="center">
   An offline skincare journal for morning and evening routines, daily check-ins and weekly reports.<br>
   Your journal and photos stay on your device.
 </p>
@@ -57,6 +61,10 @@ flutter run
 Keep `app/` and `glowlog_components/` side by side. The app imports the shared package through a relative path.
 
 ## Verify a checkout
+
+[Android CI](https://github.com/s4sxam/glowlog-android/actions/workflows/android-ci.yml) runs on pushes to `main`, new tags and pull requests targeting `main`. To start a manual check, open **Actions → Android CI → Run workflow**.
+
+The workflow checks both Flutter packages, builds and audits a two-architecture APK, then runs the Android unit tests. Each run creates a disposable signing key. The key and APK stay on the runner. For a reusable test build, see [local signing](#build-a-signed-test-apk).
 
 From the repository root, run the Flutter checks in both packages.
 

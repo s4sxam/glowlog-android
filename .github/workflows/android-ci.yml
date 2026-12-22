@@ -1,0 +1,78 @@
+name: Android CI
+
+on:
+  push:
+    branches: [main]
+    tags: ['**']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-ci-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Flutter tests and Android build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      FLUTTER_SUPPRESS_ANALYTICS: 'true'
+      ANDROID_BUILD_TOOLS: '36.0.0'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
+        with:
+          flutter-version: '3.50.3'
+          channel: stable
+          cache: true
+
+      - name: Prepare Android SDK
+        run: |
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install \
+            "platforms;android-36" "build-tools;$ANDROID_BUILD_TOOLS" \
+            "ndk;28.2.13676358" "cmake;3.22.1"
+          echo "$ANDROID_HOME/build-tools/$ANDROID_BUILD_TOOLS" >> "$GITHUB_PATH"
+
+      - name: Analyze and test shared widgets
+        working-directory: glowlog_components
+        run: |
+          flutter pub get --enforce-lockfile
+          flutter analyze --no-pub
+          flutter test --no-pub -j 1 --reporter expanded
+
+      - name: Check app catalog and analyze Flutter app
+        working-directory: app
+        run: |
+          flutter pub get --enforce-lockfile
+          node tool/merge.mjs --check
+          flutter analyze --no-pub
+
+      - name: Test Flutter app
+        working-directory: app
+        run: flutter test --no-pub -j 1 --reporter expanded
+
+      - name: Build and audit Android test APK
+        working-directory: app
+        run: bash tool/ci_android.sh
+
+      - name: Test Android reminders and Vault
+        working-directory: app/android
+        run: ./gradlew :app:testDebugUnitTest --max-workers=1 --console=plain
