@@ -5,11 +5,12 @@
 <h1 align="center">GlowLog for Android</h1>
 
 <p align="center">
-  An offline skincare journal for daily routines, check-ins and weekly reports.
+  An offline skincare journal for morning and evening routines, daily check-ins and weekly reports.<br>
+  Your journal and photos stay on your device.
 </p>
 
 <p align="center">
-  <strong>Android 8.0+</strong> · Flutter &amp; Kotlin · ARM64 &amp; x86-64 · <a href="docs/release/1.0.1.md">v1.0.1 internal test</a>
+  <strong>Android 8.0+</strong> · Flutter &amp; Kotlin · ARM64 &amp; x86-64 · <a href="docs/release/1.0.1.md">v1.0.1 test results</a>
 </p>
 
 <p align="center">
@@ -31,7 +32,13 @@
 - **Vault** keeps journal photos behind a separate lock. The release app stores its data on the device and requests no Internet permission.
 - **Appearance** follows the system or remembers a light or dark theme. Motion adapts to Android accessibility settings and the in-app preference.
 
-This is an internal build for evaluation with synthetic records. Independent clinical, privacy and device reviews are still pending.
+## Explore the preview
+
+Start with the [routine in progress](docs/release/renders/today.png), then [see a completed day](docs/release/renders/alldone.png) and [review the week](docs/release/renders/reports.png). You can also compare [dark mode](docs/release/renders/reports-dark.png) and the [tablet layout](docs/release/renders/tablet.png).
+
+This source preview is for testing with fictional records. Independent clinical, privacy and device reviews are still pending.
+
+If GlowLog is useful to you, **star the repository** to bookmark it. To [report a bug](https://github.com/s4sxam/glowlog-android/issues), include your Android version and steps to reproduce it with fictional data. Leave personal journal entries, photos, credentials and private logs out of public issues.
 
 ## Run locally
 
