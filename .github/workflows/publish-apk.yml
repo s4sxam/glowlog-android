@@ -1,0 +1,90 @@
+name: Publish release APK to GitHub Packages
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Existing Android test release version without v (e.g. 1.0.1)'
+        required: true
+        type: string
+      sha256:
+        description: 'Expected SHA-256 of the signed release APK'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  packages: write
+
+concurrency:
+  group: glowlog-android-packages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 's4sxam/glowlog-android' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      VERSION: ${{ inputs.version }}
+      SHA256: ${{ inputs.sha256 }}
+      REGISTRY: https://maven.pkg.github.com/s4sxam/glowlog-android
+    steps:
+      - name: Verify the existing signed release asset
+        shell: bash
+        run: |
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          [[ "$SHA256" =~ ^[a-f0-9]{64}$ ]]
+          asset="GlowLog-$VERSION-Android-Test.apk"
+          curl --fail --silent --show-error --location --retry 3 \
+            "https://github.com/$GITHUB_REPOSITORY/releases/download/v$VERSION/$asset" \
+            --output release.apk
+          echo "$SHA256  release.apk" | sha256sum --check -
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify release.apk
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '17'
+          server-id: github
+
+      - name: Publish the APK and Maven metadata
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cat > glowlog.pom <<EOF
+          <project xmlns="http://maven.apache.org/POM/4.0.0">
+            <modelVersion>4.0.0</modelVersion>
+            <groupId>dev.quietlight</groupId>
+            <artifactId>glowlog-android</artifactId>
+            <version>$VERSION</version>
+            <packaging>apk</packaging>
+            <name>GlowLog for Android</name>
+            <description>Signed Android test APK for an offline skincare journal. For adult testers using fictional entries only. Clinical and security reviews are pending.</description>
+            <url>https://github.com/$GITHUB_REPOSITORY/releases/tag/v$VERSION</url>
+            <distributionManagement>
+              <repository>
+                <id>github</id>
+                <url>$REGISTRY</url>
+              </repository>
+            </distributionManagement>
+          </project>
+          EOF
+          mvn --batch-mode --no-transfer-progress \
+            org.apache.maven.plugins:maven-deploy-plugin:3.1.4:deploy-file \
+            -DrepositoryId=github -Durl="$REGISTRY" -Dfile=release.apk \
+            -DpomFile=glowlog.pom -Dpackaging=apk -Dextension=apk
+
+      - name: Verify the published package matches the release
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          curl --fail --silent --show-error --location --retry 4 --retry-all-errors \
+            --user "$GITHUB_ACTOR:$GITHUB_TOKEN" \
+            "$REGISTRY/dev/quietlight/glowlog-android/$VERSION/glowlog-android-$VERSION.apk" \
+            --output package.apk
+          echo "$SHA256  package.apk" | sha256sum --check -
+          cmp release.apk package.apk
+          echo "Verified dev.quietlight:glowlog-android:apk:$VERSION against release v$VERSION." >> "$GITHUB_STEP_SUMMARY"
