@@ -61,7 +61,7 @@ public final class ReleaseSmoke extends Instrumentation {
             Context app = getTargetContext();
             String id = app.getPackageName();
             stage = "release-policy";
-            require("dev.quietlight.glowlog".equals(id));
+            require("dev.quietlight.glowlog.preview".equals(id));
             int flags = app.getApplicationInfo().flags;
             require((flags & (ApplicationInfo.FLAG_ALLOW_BACKUP | ApplicationInfo.FLAG_DEBUGGABLE)) == 0);
             require(app.checkSelfPermission("android.permission.INTERNET") == PackageManager.PERMISSION_GRANTED);

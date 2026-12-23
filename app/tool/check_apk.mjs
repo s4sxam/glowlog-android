@@ -17,7 +17,7 @@ const allowed = new Set([
   'android.permission.USE_BIOMETRIC', 'android.permission.USE_FINGERPRINT',
   'android.permission.HIDE_OVERLAY_WINDOWS', 'android.permission.WAKE_LOCK',
   'android.permission.FOREGROUND_SERVICE',
-  'dev.quietlight.glowlog.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION',
+  'dev.quietlight.glowlog.preview.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION',
 ]);
 const found = [...permissions.matchAll(/uses-permission[^:]*: name='([^']+)'/g)].map(m=>m[1]).sort();
 for (const permission of ['INTERNET', 'REQUEST_INSTALL_PACKAGES'])

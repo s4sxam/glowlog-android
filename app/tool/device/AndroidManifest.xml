@@ -3,5 +3,5 @@
     <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
     <application android:allowBackup="false" android:label="GlowLog release checks"/>
     <instrumentation android:name=".ReleaseSmoke"
-        android:targetPackage="dev.quietlight.glowlog"/>
+        android:targetPackage="dev.quietlight.glowlog.preview"/>
 </manifest>

@@ -2259,7 +2259,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get pref_wipe_result => 'Preview photos removed.';
 
   @override
-  String get pref_version => 'Version 1.0.4 · Build 4';
+  String get pref_version => 'Version 1.0.5 · Build 5';
 
   @override
   String get pref_licenses => 'Open-source licenses';
@@ -2308,7 +2308,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get pref_diag_preview => 'Preview';
 
   @override
-  String get pref_diag_device => 'GlowLog 1.0.4 (4) · Android internal test';
+  String get pref_diag_device => 'GlowLog Preview 1.0.5 (5) · Android internal test';
 
   @override
   String pref_diag_permission_line(String mode) {

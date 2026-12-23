@@ -4042,7 +4042,7 @@ abstract class AppLocalizations {
   /// pref version
   ///
   /// In en, this message translates to:
-  /// **'Version 1.0.4 · Build 4'**
+  /// **'Version 1.0.5 · Build 5'**
   String get pref_version;
 
   /// pref licenses
@@ -4132,7 +4132,7 @@ abstract class AppLocalizations {
   /// pref diag device
   ///
   /// In en, this message translates to:
-  /// **'GlowLog 1.0.4 (4) · Android internal test'**
+  /// **'GlowLog Preview 1.0.5 (5) · Android internal test'**
   String get pref_diag_device;
 
   /// pref diag permission line
