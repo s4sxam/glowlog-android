@@ -51,6 +51,44 @@ class _RecoveryStore implements JournalStore {
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   final monday = DateTime(2026, 12, 14);
+  test('Update settings and deferral survive an upgrade without changing routines', () async {
+    final store = _RecoveryStore();
+    final old = Log(at: monday);
+    _start(old);
+    final frame = old.capture();
+    final header = jsonDecode(frame.header) as Map<String, dynamic>..remove('autoUpdates');
+    store.last = JournalFrame(
+      jsonEncode(header),
+      frame.plans,
+      frame.days,
+      frame.checks,
+      frame.products,
+    );
+    old.dispose();
+    final log = Log(at: monday);
+    await log.attach(store);
+    expect(log.autoUpdates, isTrue);
+    log.save(() {
+      log.autoUpdates = false;
+      log.deferredUpdate = '1.0.3';
+      log.updateDeferredAt = monday;
+    });
+    expect(await log.committed(), isTrue);
+    log.dispose();
+    final reopened = Log(at: monday);
+    await reopened.attach(store);
+    expect(reopened.autoUpdates, isFalse);
+    expect(reopened.deferredUpdate, '1.0.3');
+    expect(reopened.updateDeferredAt!.isAtSameMomentAs(monday), isTrue);
+    expect(reopened.plans.single.name, 'Morning');
+    reopened.reset();
+    expect(reopened.autoUpdates, isTrue);
+    expect(reopened.deferredUpdate, isNull);
+    expect(reopened.updateDeferredAt, isNull);
+    await reopened.committed();
+    reopened.dispose();
+  });
+
   test('Appearance survives a journal reopen, reset and a failed commit retry', () async {
     final store = _RecoveryStore();
     final log = Log(at: monday);

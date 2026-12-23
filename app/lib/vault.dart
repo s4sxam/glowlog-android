@@ -622,6 +622,36 @@ class _VaultGate extends StatelessWidget {
   }
 }
 
+// Keep disclosure state local so opening help preserves every active field.
+// Only instructions and one-based group positions enter this widget.
+class _VaultCodeHelp extends StatefulWidget {
+  const _VaultCodeHelp(this.explanation);
+  final String explanation;
+
+  @override
+  State<_VaultCodeHelp> createState() => _VaultCodeHelpState();
+}
+
+class _VaultCodeHelpState extends State<_VaultCodeHelp> {
+  bool expanded = false;
+
+  @override
+  Widget build(BuildContext c) => _vColumn([
+    MergeSemantics(
+      child: Semantics(
+        expanded: expanded,
+        child: GlowButton(
+          variant: ButtonVariant.text,
+          icon: GlowGlyph.info,
+          label: c.l.vlt_code_help,
+          onPressed: () => setState(() => expanded = !expanded),
+        ),
+      ),
+    ),
+    if (expanded) Semantics(liveRegion: true, child: Text(widget.explanation)),
+  ], gap: GlowSpace.s4);
+}
+
 class _VAuth extends StatefulWidget {
   const _VAuth({
     required this.lease,
@@ -762,6 +792,7 @@ class _VAuthState extends State<_VAuth> {
         LockoutCountdown(remaining: _v.remaining, method: method)
       else ...[
         if (_v.attempt >= 3) _vHint(c, l.vlt_attempts),
+        _VaultCodeHelp(l.vlt_lock_help(method)),
         if (_v.pass)
           AbsorbPointer(
             absorbing: checking,
@@ -1005,10 +1036,10 @@ class _LockJourneyState extends State<_LockJourney> {
     final title = switch (step) {
       0 => l.vlt_try_rec,
       1 =>
-        recovering
-            ? l.vlt_enter_new
-            : !pass && first != null
+        !pass && first != null
             ? l.vlt_repeat
+            : recovering
+            ? l.vlt_enter_new
             : l.vlt_setup_lock,
       2 => l.vlt_rec_title,
       _ => l.vlt_setup_confirm,
@@ -1043,6 +1074,7 @@ class _LockJourneyState extends State<_LockJourney> {
           ] else if (step == 0) ...[
             Text(l.vlt_rec_enter),
             _vHint(c, l.vlt_rec_replace),
+            _VaultCodeHelp(l.vlt_recovery_help),
             RecoveryEntry(
               mode: RecoveryMode.recover,
               indices: const [1, 2, 3, 4, 5, 6, 7, 8],
@@ -1050,6 +1082,7 @@ class _LockJourneyState extends State<_LockJourney> {
             ),
           ] else if (step == 1) ...[
             if (!pass) _vHint(c, l.vlt_digits) else _vHint(c, l.vlt_preview),
+            _VaultCodeHelp(l.vlt_choose_help(pass ? l.vlt_pass : l.vlt_pin)),
             if (pass)
               PassphraseField(
                 draft: SecretDraft(),
@@ -1108,6 +1141,7 @@ class _LockJourneyState extends State<_LockJourney> {
             ),
           ] else ...[
             Text(l.vlt_rec_confirm(indices[0], indices[1])),
+            _VaultCodeHelp(l.vlt_confirm_help(indices[0], indices[1])),
             RecoveryEntry(
               mode: RecoveryMode.confirm,
               indices: indices,

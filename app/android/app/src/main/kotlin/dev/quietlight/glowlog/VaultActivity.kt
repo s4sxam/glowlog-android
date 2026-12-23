@@ -424,6 +424,33 @@ class VaultActivity : FragmentActivity() {
             setPadding(dp(14), dp(12), dp(14), dp(12))
         })
 
+    // Another window takes focus and revokes this session. Expand help in place
+    // without recreating the fields or reading any credential from them.
+    private fun codeHelp(explanation: String) {
+        lateinit var toggle: Button
+        lateinit var answer: TextView
+        toggle = button("Which code do I enter?") {
+            val expand = answer.visibility != View.VISIBLE
+            answer.visibility = if (expand) View.VISIBLE else View.GONE
+            ViewCompat.setStateDescription(toggle, if (expand) "Expanded" else "Collapsed")
+        }.apply {
+            val icon = getDrawable(R.drawable.ic_vault_info)?.mutate()?.apply { setTint(accent) }
+            setCompoundDrawablesRelativeWithIntrinsicBounds(icon, null, null, null)
+            compoundDrawablePadding = dp(12)
+            gravity = Gravity.START or Gravity.CENTER_VERTICAL
+            ViewCompat.setStateDescription(this, "Collapsed")
+        }
+        answer = line(explanation, 16, ink).apply {
+            visibility = View.GONE
+            accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
+            setPadding(dp(16), dp(12), dp(16), dp(12))
+            background = GradientDrawable().apply {
+                setColor(tone("#DCEEE3", "#1F3B2D"))
+                cornerRadius = dp(12).toFloat()
+            }
+        }
+    }
+
     private fun enter(note: String = "") {
         atGate = false
         work(operation = { store.status() }) { state ->
@@ -473,6 +500,9 @@ class VaultActivity : FragmentActivity() {
             "Enter your $method. Five failed attempts start a wait before trying again.")
         if (period != null) line("$period  –  ${period!!.plusDays(6)}", 15, accent)
         if (hint.isNotBlank()) line(hint, 16, danger)
+        codeHelp(if (recoveryMode)
+            "Use the latest recovery code you saved for this Vault. Enter all eight groups in order, with four characters in each. The code uses digits 0–9 and letters A–F."
+        else "Use the $method you chose for this Vault. Your phone lock and recovery code are separate.")
         val entry = field("Your $method", if (recoveryMode) 48 else if (phrase) 256 else 12, !phrase && !recoveryMode)
         val warn = line("", 14, danger)
         button(if (recoveryMode) "Recover" else if (atGate) "Unlock" else "Confirm", primary = true) {
@@ -508,6 +538,7 @@ class VaultActivity : FragmentActivity() {
         val name = if (phrase) "passphrase" else "PIN"
         page("Choose a $name", if (phrase) "Use 10–128 characters and several unrelated words."
             else "Use 6–12 digits. Avoid repeated numbers and sequences.")
+        codeHelp("Choose a $name just for your Vault. Enter it twice to confirm it. GlowLog provides a separate recovery code.")
         val a = field("New $name", if (phrase) 256 else 12, !phrase)
         val b = field("Repeat your $name", if (phrase) 256 else 12, !phrase)
         val error = line("", 15, danger)
@@ -537,17 +568,29 @@ class VaultActivity : FragmentActivity() {
         page("Write down your recovery code",
             "Keep it on paper away from this phone. It only works with the existing Vault on this device. It can’t restore photos after you uninstall GlowLog or wipe your data.")
         val code = VaultCrypto.encodeCode(secret).split(" ")
-        for (row in code.chunked(2)) line(row.joinToString("   "), 21, ink, true).apply {
+        for ((index, group) in code.withIndex()) line("Group ${index + 1}   $group", 18, ink, true).apply {
             typeface = Typeface.MONOSPACE
             gravity = Gravity.CENTER
+            textDirection = View.TEXT_DIRECTION_LTR
         }
-        line("You’ll only see this once. You’ll need two groups to continue.")
+        line("Write down each group in order. You’ll only see this code once. You’ll need two groups to continue.")
         button("I’ve written it down", primary = true) {
             val first = VaultCrypto.random.nextInt(8)
             val second = (first + 1 + VaultCrypto.random.nextInt(7)) % 8
-            page("Confirm your code", "Check your paper copy and enter these two groups.")
-            val one = field("Group ${first + 1}", 4)
-            val two = field("Group ${second + 1}", 4)
+            page("Confirm your code", "Enter only the two requested groups from your recovery code.")
+            codeHelp("Use the recovery code you just wrote down. Copy the four characters from group ${first + 1} into the first field and group ${second + 1} into the second. Leave out the group numbers. Your Vault PIN or passphrase is separate.")
+            fun groupField(index: Int): EditText {
+                val label = "Group ${index + 1}"
+                val title = line(label, 16, ink, true)
+                return field(label, 4).apply {
+                    id = View.generateViewId()
+                    title.labelFor = id
+                    hint = "4 characters"
+                    textDirection = View.TEXT_DIRECTION_LTR
+                }
+            }
+            val one = groupField(first)
+            val two = groupField(second)
             val warning = line("", 14, danger)
             button("Confirm code", primary = true) {
                 val correct = one.text.toString().equals(code[first], true) && two.text.toString().equals(code[second], true)

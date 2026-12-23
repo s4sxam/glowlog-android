@@ -1,5 +1,12 @@
 # Change log
 
+## 1.0.2+3 · Test updates, Vault help and first-launch theme
+
+- Added a foreground check for new GitHub release APKs and a manual check in More → About. Android asks before replacing the installed app. The updater requires a matching signature and a higher build number.
+- Added inline Vault help and numbered recovery groups. Guidance stays inside the protected screen.
+- Added a one-time System default, Light or Dark chooser. Existing explicit Light and Dark choices carry over.
+- Updated privacy disclosures for GitHub checks and downloads. The journal, reminders and Vault remain usable offline.
+
 ## 1.0.1+2 · Android redesign
 
 - Replaced the launcher and splash artwork with the leaf and horizon mark. The first ready screen reveals it once.

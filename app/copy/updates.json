@@ -1,0 +1,49 @@
+{
+  "upd_title": "App updates",
+  "upd_auto": "Check automatically",
+  "upd_privacy": "GlowLog checks GitHub for new versions when you use Today. GitHub receives a network request, including your IP address. Your journal, photos and codes stay on this device. You can turn checks off in More → About.",
+  "upd_note": "Checks use GitHub. Downloads start only when you choose Update. Your journal and photos stay on this phone.",
+  "upd_check": "Check for updates",
+  "upd_checking": "Checking for updates…",
+  "upd_current": "You’re up to date.",
+  "upd_network": "Couldn’t reach GitHub. Check your connection and try again later. You can keep using GlowLog offline.",
+  "upd_invalid": "GlowLog couldn’t verify this update. Your current app and data are unchanged.",
+  "upd_available": "Update available",
+  "upd_preview": "Test update available",
+  "upd_version": "GlowLog {version} · {size} MB",
+  "@upd_version": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "upd_label": "Version {name} · Build {code}",
+  "@upd_label": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "code": {
+        "type": "int"
+      }
+    }
+  },
+  "upd_impact": "Download from GitHub and confirm the update in Android. Your saved journal, routines and Vault stay in place.",
+  "upd_later": "Later",
+  "upd_action": "Update",
+  "upd_settings": "Open settings",
+  "upd_allow": "Android needs permission to install this update. If you trust this build, allow installs from GlowLog in Settings, return here and tap Update. Android will ask you to confirm.",
+  "upd_working": "Downloading and checking the update…",
+  "upd_cancelled": "Update cancelled. You can try again when you’re ready.",
+  "upd_failed": "Android couldn’t finish the update. Keep your current app installed and try again later.",
+  "upd_busy": "Another update is already in progress.",
+  "upd_full": "There isn’t enough free space to update. Free up space and try again.",
+  "upd_unsaved": "Wait until your changes are saved before updating.",
+  "upd_done": "Update installed.",
+  "upd_cancel": "Cancel update",
+  "upd_close": "Close"
+}

@@ -11,6 +11,7 @@ const bytes = readFileSync(apk);
 const run = (command, args) => execFileSync(command, args, {encoding: 'utf8', windowsHide: true});
 const permissions = run('aapt', ['dump','permissions',apk]);
 const allowed = new Set([
+  'android.permission.INTERNET', 'android.permission.REQUEST_INSTALL_PACKAGES',
   'android.permission.POST_NOTIFICATIONS', 'android.permission.CAMERA',
   'android.permission.SCHEDULE_EXACT_ALARM', 'android.permission.RECEIVE_BOOT_COMPLETED',
   'android.permission.USE_BIOMETRIC', 'android.permission.USE_FINGERPRINT',
@@ -19,10 +20,12 @@ const allowed = new Set([
   'dev.quietlight.glowlog.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION',
 ]);
 const found = [...permissions.matchAll(/uses-permission[^:]*: name='([^']+)'/g)].map(m=>m[1]).sort();
-assert(!permissions.includes('android.permission.INTERNET'), 'AC-L1 Internet permission');
+for (const permission of ['INTERNET', 'REQUEST_INSTALL_PACKAGES'])
+  assert(found.includes('android.permission.'+permission), 'Missing updater permission '+permission);
 assert(found.includes('android.permission.CAMERA'), 'Missing permission inventory');
 for(const name of found) assert(allowed.has(name), 'Unreviewed permission '+name);
 const manifest = run('aapt', ['dump','xmltree',apk,'AndroidManifest.xml']);
+assert(/android:usesCleartextTraffic[^\n]*0x0\b/.test(manifest), 'HTTPS only');
 assert(!/android:debuggable.*0xffffffff/.test(manifest));
 assert(/android:allowBackup[^\n]*0x0\b/.test(manifest), 'Backup policy');
 assert(!/firebase|com.google.android.gms.analytics|com.android.billingclient/i.test(manifest));

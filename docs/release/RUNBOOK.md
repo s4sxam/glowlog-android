@@ -1,6 +1,6 @@
 # Rebuild GlowLog for internal QA
 
-Keep `app/` and `glowlog_components/` together at the repository root. Use synthetic records on a clean test target. See [v1.0.1 verification](1.0.1.md), [screen previews](renders) and the [original acceptance mapping](TRACEABILITY.md).
+Keep `app/` and `glowlog_components/` together at the repository root. Use synthetic records on a clean test target. See [v1.0.2 update requirements](UPDATES.md), [v1.0.1 verification](1.0.1.md), [screen previews](renders) and the [original acceptance mapping](TRACEABILITY.md).
 
 ## Toolchain
 

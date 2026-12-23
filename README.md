@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <strong>Android 8.0+</strong> · Flutter &amp; Kotlin · ARM64 &amp; x86-64 · <a href="docs/release/1.0.1.md">v1.0.1 test results</a>
+  <strong>Android 8.0+</strong> · Flutter &amp; Kotlin · ARM64 &amp; x86-64 · <a href="docs/release/UPDATES.md">v1.0.2 test updates</a>
 </p>
 
 <p align="center">
@@ -33,14 +33,15 @@
 
 - **Today** puts the next routine, its remaining steps and the day's schedule together. Resume a session, pause a routine or record a quick check-in.
 - **Reports** shows completion against eligible steps. Select a day to inspect activity, ratings and breakouts, or open a data table. Missing observations stay distinct from recorded zeros.
-- **Vault** keeps journal photos behind a separate lock. The release app stores its data on the device and requests no Internet permission.
-- **Appearance** follows the system or remembers a light or dark theme. Motion adapts to Android accessibility settings and the in-app preference.
+- **Vault** keeps photos behind a separate lock. Tap the information icon to see which code or recovery groups a prompt expects. The explanation keeps the entry masked.
+- **Appearance** offers System default, Light and Dark at first launch. You can change the saved choice in **More → Appearance and accessibility**.
+- **App updates** checks the public GitHub release feed from Today. **More → About** offers a manual check and a switch for automatic checks. The journal works offline. GitHub receives ordinary network metadata, including your IP address. The updater sends no journal entries, credentials or photos.
 
 ## Explore the preview
 
 Start with the [routine in progress](docs/release/renders/today.png), then [see a completed day](docs/release/renders/alldone.png) and [review the week](docs/release/renders/reports.png). You can also compare [dark mode](docs/release/renders/reports-dark.png) and the [tablet layout](docs/release/renders/tablet.png).
 
-This source preview is for testing with fictional records. Independent clinical, privacy and device reviews are still pending.
+This preview is for adult testers using fictional records. Independent clinical, privacy and device reviews are still pending. The [update guide](docs/release/UPDATES.md) explains the one-time upgrade from 1.0.1 and how future signed updates work.
 
 If GlowLog is useful to you, **star the repository** to bookmark it. To [report a bug](https://github.com/s4sxam/glowlog-android/issues), include your Android version and steps to reproduce it with fictional data. Leave personal journal entries, photos, credentials and private logs out of public issues.
 

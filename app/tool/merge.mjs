@@ -11,7 +11,7 @@ for(const file of readdirSync('copy').filter(f=>f.endsWith('.json')).sort()){
 for(const [key,text] of Object.entries(messages)){
   if(key.startsWith('@'))continue;
   if(typeof text !== 'string' || !text.length)throw new Error('Empty '+key);
-  if(/irritat|patch test|emergency|pregnan|breastfeed|retinoid|strong steps|gentle routine|clinician|dialer|pharmacist/i.test(text)||/^(saf_|safety_|template_)/.test(key)){
+  if(/irritat|patch test|emergency|pregnan|breastfeed|retinoid|strong steps|gentle routine|clinician|dialer|pharmacist/i.test(text)||/^(saf_|safety_|template_|rep_)/.test(key)){
     const meta=messages['@'+key]??={};
     if(!meta.description?.includes('NEEDS_CLINICAL_REVIEW')) meta.description='NEEDS_CLINICAL_REVIEW '+(meta.description??key);
   }

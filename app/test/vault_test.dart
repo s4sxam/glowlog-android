@@ -67,6 +67,51 @@ void main() {
     await _leave(t);
   });
 
+  testWidgets('Vault help distinguishes daily unlock from full recovery', (t) async {
+    await _mount(t);
+    const label = 'Which code do I enter?';
+    await _tap(t, label);
+    expect(find.textContaining('Use the PIN you chose for this Vault'), findsOneWidget);
+    expect(find.textContaining('482716'), findsNothing);
+    await _tap(t, 'Forgot your PIN?');
+    await _tap(t, 'Use recovery code');
+    expect(t.widget<RecoveryEntry>(find.byType(RecoveryEntry)).indices, hasLength(8));
+    await _tap(t, label);
+    expect(find.textContaining('Enter all eight groups in order, with four'), findsOneWidget);
+    expect(find.textContaining('34DE'), findsNothing);
+    expect(vaultUnlocked, isFalse);
+    await _leave(t);
+  });
+
+  testWidgets('Confirm code help uses only group numbers and keeps partial input', (t) async {
+    vaultEnterPreview();
+    addTearDown(vaultExitPreview);
+    await _mount(t, configured: false);
+    await _tap(t, 'Set up for photos');
+    const label = 'Which code do I enter?';
+    await _tap(t, label);
+    expect(find.textContaining('Choose a PIN just for your Vault'), findsOneWidget);
+    await _submit(t);
+    await _submit(t);
+    await _tap(t, 'Show code');
+    await _tap(t, 'I’ve written it down');
+    await _tap(t, 'Continue');
+    final groups = t.widget<RecoveryEntry>(find.byType(RecoveryEntry)).indices;
+    expect(groups, hasLength(2));
+    final first = find.byType(TextField).first;
+    await t.ensureVisible(first);
+    await t.enterText(first, '7A');
+    await _tap(t, label);
+    expect(find.textContaining('group ${groups.first} into the first field'), findsOneWidget);
+    expect(find.textContaining('group ${groups.last} into the second'), findsOneWidget);
+    expect(find.byType(RecoveryCodeGrid), findsNothing);
+    await _tap(t, label);
+    expect(find.textContaining('Use the recovery code you just wrote down'), findsNothing);
+    expect(t.widget<TextField>(first).controller!.text, '7A');
+    expect(t.widget<TextField>(first).obscureText, isTrue);
+    expect(vaultConfigured, isFalse);
+    await _leave(t);
+  });
 
   testWidgets('AC-V6 | unacknowledged secure window blocks even credentials', (t) async {
     await _mount(t, protected: false);

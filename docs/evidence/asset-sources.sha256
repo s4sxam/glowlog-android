@@ -7,7 +7,6 @@
 16bc4c5feab89e1d2c01d086f564b4a4a92c00726a9a977d5409649848f666c3  app/android/app/src/main/res/values-night/styles.xml
 1e329578d665829479aeb35959734c930fd875c13a27c078ed8768ae290ad5b1  app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
 1e329578d665829479aeb35959734c930fd875c13a27c078ed8768ae290ad5b1  app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
-1eac7ec801b15e425379dcd39e912fe4d9296d541cae0994504b8931a0769d45  app/lib/l10n/app_en.arb
 243642e92fbaeaf1fcc67aa10d521c7d8b8ebd447d45c73d860ea9fc53b31889  glowlog_components/lib/camera.dart
 3256c1e0c4fca0ad6c0f547fb50a8500e305212d10dc5476dfe97fedf012d650  app/android/app/src/main/res/mipmap-mdpi/ic_launcher.png
 3928c9e8bb5caea5096d7d581d47c67862a4907d533714996f2a1fe2091b7e98  app/android/app/src/main/res/mipmap-mdpi/ic_launcher_round.png
@@ -15,6 +14,7 @@
 39db682b68b5895aa4412cd53f6ca622f7874b8af25957f2eeb2cbbca30a094d  app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
 3ed65f42a5d72311af203112ffe99b74b90db93276f3f94b9391020e387340a2  app/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png
 3fd7cbcd30685d05a764b5d2b0f054f7db5000733715a7cbc808725455193bef  glowlog_components/lib/charts.dart
+606cf9a7c28fd8c5591a5e16a53be59a85f560eab0489b0f3a9aa8b72291c35b  app/lib/l10n/app_en.arb
 670b02610c60e7a05c8b2167c784e0a9733bd5a93fbaedf7549374d0ea689e33  app/android/app/src/main/res/values-night-v31/styles.xml
 7cbf92563137658b3d382ff93ca69fa36aebe1972fec57987d0147a37a23f1f2  app/android/app/src/main/res/values/styles.xml
 940e10662f65395f9d023f78ac0223f779366ca43fd0079dc29020534ff9c297  app/android/app/src/main/res/values/reminders.xml
@@ -32,6 +32,7 @@ cbe9cbf14525388dbe389fd4dcd65fb641600d1b2ec1cd4d25adc6f529a5b6d7  app/android/ap
 ce7c85aa8805488bd1633706fbb29a95443c7cea64a2fde06966033c1008a356  glowlog_components/lib/math.dart
 d19c3331a2f834da800397738109fab8a64c8fb8940687d81cd09e5ab56002cb  app/android/app/src/main/res/values/strings.xml
 d2a499ae9633d815d79d50499c32054cc0a6a2c857bf9606b7bf984f81660e2f  app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png
+e999c6660fd3b80f4b9be066509824b88f727e6a22f83c53b808034293a06319  app/android/app/src/main/res/drawable/ic_vault_info.xml
 f117d271ea31f351e1d1aeb2c60f6bda41223584c3606e02540ef2abe53bfab3  app/android/app/src/main/res/drawable/ic_notification.xml
 f872f3865a5b859634f4b46660dc7b72e1718774440273697d7b3daac9666e97  app/android/app/src/main/res/drawable/ic_foreground.xml
 f872f3865a5b859634f4b46660dc7b72e1718774440273697d7b3daac9666e97  app/android/app/src/main/res/drawable/ic_monochrome.xml

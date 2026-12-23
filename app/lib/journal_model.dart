@@ -133,7 +133,12 @@ extension JournalBinding on Log {
       'haptics': haptics,
       'autoStart': autoStart,
       'motion': motionMode,
+      'autoUpdates': autoUpdates,
+      if (deferredUpdate != null) 'deferredUpdate': deferredUpdate,
+      if (updateDeferredAt != null)
+        'updateDeferredAt': updateDeferredAt!.toUtc().toIso8601String(),
       'appearanceTheme': appearanceTheme.name,
+      'themeChosen': _themeChosen,
       'weekStart': weekStart,
       'photoDay': photoDay,
       'photoMinute': photoMinute,
@@ -191,11 +196,19 @@ extension JournalBinding on Log {
     haptics = h['haptics'];
     autoStart = h['autoStart'];
     motionMode = h['motion'];
-    appearanceTheme = switch (h['appearanceTheme']) {
+    autoUpdates = h['autoUpdates'] != false;
+    deferredUpdate = h['deferredUpdate'] is String ? h['deferredUpdate'] : null;
+    updateDeferredAt = DateTime.tryParse(h['updateDeferredAt']?.toString() ?? '');
+    _appearanceTheme = switch (h['appearanceTheme']) {
       'light' => ThemeMode.light,
       'dark' => ThemeMode.dark,
       _ => ThemeMode.system,
     };
+    // Earlier builds wrote "system" even if Appearance had never been opened.
+    // Keep explicit light/dark choices and remember a confirmed default too.
+    _themeChosen =
+        _appearanceTheme != ThemeMode.system ||
+        (h['appearanceTheme'] == 'system' && h['themeChosen'] == true);
     weekStart = h['weekStart'];
     photoDay = h['photoDay'];
     photoMinute = h['photoMinute'];

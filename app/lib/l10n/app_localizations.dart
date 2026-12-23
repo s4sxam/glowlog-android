@@ -283,12 +283,6 @@ abstract class AppLocalizations {
   /// **'Updating your data…'**
   String get launch_update;
 
-  /// No description provided for @launch_opening.
-  ///
-  /// In en, this message translates to:
-  /// **'Opening your journal…'**
-  String get launch_opening;
-
   /// No description provided for @launch_diagnostics.
   ///
   /// In en, this message translates to:
@@ -354,60 +348,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'All routines complete'**
   String get today_all_done;
-
-  /// No description provided for @today_heading.
-  ///
-  /// In en, this message translates to:
-  /// **'Next routine'**
-  String get today_heading;
-
-  /// No description provided for @today_day.
-  ///
-  /// In en, this message translates to:
-  /// **'Your day'**
-  String get today_day;
-
-  /// No description provided for @today_upcoming.
-  ///
-  /// In en, this message translates to:
-  /// **'Upcoming'**
-  String get today_upcoming;
-
-  /// No description provided for @today_ready.
-  ///
-  /// In en, this message translates to:
-  /// **'Ready'**
-  String get today_ready;
-
-  /// No description provided for @today_evening.
-  ///
-  /// In en, this message translates to:
-  /// **'Evening'**
-  String get today_evening;
-
-  /// No description provided for @today_manage.
-  ///
-  /// In en, this message translates to:
-  /// **'Manage routines'**
-  String get today_manage;
-
-  /// No description provided for @today_scheduled.
-  ///
-  /// In en, this message translates to:
-  /// **'Scheduled'**
-  String get today_scheduled;
-
-  /// No description provided for @today_count.
-  ///
-  /// In en, this message translates to:
-  /// **'Breakouts · {count}'**
-  String today_count(Object count);
-
-  /// No description provided for @today_completed.
-  ///
-  /// In en, this message translates to:
-  /// **'{done} of {total} steps complete'**
-  String today_completed(Object done, Object total);
 
   /// No description provided for @today_next_at.
   ///
@@ -924,6 +864,84 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Internal test build. Use fictional entries and synthetic photos while safety and security reviews are pending.'**
   String get journal_test;
+
+  /// No description provided for @launch_opening.
+  ///
+  /// In en, this message translates to:
+  /// **'Opening your journal…'**
+  String get launch_opening;
+
+  /// No description provided for @today_heading.
+  ///
+  /// In en, this message translates to:
+  /// **'Next routine'**
+  String get today_heading;
+
+  /// No description provided for @today_day.
+  ///
+  /// In en, this message translates to:
+  /// **'Your day'**
+  String get today_day;
+
+  /// No description provided for @today_upcoming.
+  ///
+  /// In en, this message translates to:
+  /// **'Upcoming'**
+  String get today_upcoming;
+
+  /// No description provided for @today_ready.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready'**
+  String get today_ready;
+
+  /// No description provided for @today_evening.
+  ///
+  /// In en, this message translates to:
+  /// **'Evening'**
+  String get today_evening;
+
+  /// No description provided for @today_manage.
+  ///
+  /// In en, this message translates to:
+  /// **'Manage routines'**
+  String get today_manage;
+
+  /// No description provided for @today_scheduled.
+  ///
+  /// In en, this message translates to:
+  /// **'Scheduled'**
+  String get today_scheduled;
+
+  /// No description provided for @today_count.
+  ///
+  /// In en, this message translates to:
+  /// **'Breakouts · {count}'**
+  String today_count(Object count);
+
+  /// No description provided for @today_completed.
+  ///
+  /// In en, this message translates to:
+  /// **'{done} of {total} steps complete'**
+  String today_completed(Object done, Object total);
+
+  /// No description provided for @first_theme_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a theme'**
+  String get first_theme_title;
+
+  /// No description provided for @first_theme_hint.
+  ///
+  /// In en, this message translates to:
+  /// **'You can change this later in Appearance.'**
+  String get first_theme_hint;
+
+  /// No description provided for @first_theme_default.
+  ///
+  /// In en, this message translates to:
+  /// **'System default'**
+  String get first_theme_default;
 
   /// No description provided for @onb_welcome_title.
   ///
@@ -2917,6 +2935,36 @@ abstract class AppLocalizations {
   /// **'To check it, enter groups {a} and {b}.'**
   String vlt_rec_confirm(int a, int b);
 
+  /// No description provided for @vlt_code_help.
+  ///
+  /// In en, this message translates to:
+  /// **'Which code do I enter?'**
+  String get vlt_code_help;
+
+  /// No description provided for @vlt_lock_help.
+  ///
+  /// In en, this message translates to:
+  /// **'Use the {method} you chose for this Vault. Your phone lock and recovery code are separate.'**
+  String vlt_lock_help(Object method);
+
+  /// No description provided for @vlt_choose_help.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a {method} just for your Vault. Enter it twice to confirm it. GlowLog provides a separate recovery code.'**
+  String vlt_choose_help(Object method);
+
+  /// No description provided for @vlt_confirm_help.
+  ///
+  /// In en, this message translates to:
+  /// **'Use the recovery code you just wrote down. Copy the four characters from group {a} into the first field and group {b} into the second. Leave out the group numbers. Your Vault PIN or passphrase is separate.'**
+  String vlt_confirm_help(Object a, Object b);
+
+  /// No description provided for @vlt_recovery_help.
+  ///
+  /// In en, this message translates to:
+  /// **'Use the latest recovery code you saved for this Vault. Enter all eight groups in order, with four characters in each. The code uses digits 0–9 and letters A–F.'**
+  String get vlt_recovery_help;
+
   /// No description provided for @vlt_rec_wrong.
   ///
   /// In en, this message translates to:
@@ -3853,18 +3901,6 @@ abstract class AppLocalizations {
   /// **'System'**
   String get pref_system;
 
-  /// No description provided for @pref_light.
-  ///
-  /// In en, this message translates to:
-  /// **'Light'**
-  String get pref_light;
-
-  /// No description provided for @pref_dark.
-  ///
-  /// In en, this message translates to:
-  /// **'Dark'**
-  String get pref_dark;
-
   /// pref motion
   ///
   /// In en, this message translates to:
@@ -4006,7 +4042,7 @@ abstract class AppLocalizations {
   /// pref version
   ///
   /// In en, this message translates to:
-  /// **'Version 1.0.0 · Build 1'**
+  /// **'Version 1.0.2 · Build 3'**
   String get pref_version;
 
   /// pref licenses
@@ -4036,7 +4072,7 @@ abstract class AppLocalizations {
   /// pref local body
   ///
   /// In en, this message translates to:
-  /// **'Your journal stays on this device. GlowLog works offline, without accounts, ads or analytics.'**
+  /// **'Your journal works offline on this device. GlowLog uses the internet for GitHub update checks and downloads. No accounts, ads or analytics.'**
   String get pref_local_body;
 
   /// pref feedback
@@ -4096,7 +4132,7 @@ abstract class AppLocalizations {
   /// pref diag device
   ///
   /// In en, this message translates to:
-  /// **'GlowLog 1.0.0 (1) · Android internal test'**
+  /// **'GlowLog 1.0.2 (3) · Android internal test'**
   String get pref_diag_device;
 
   /// pref diag permission line
@@ -4579,90 +4615,6 @@ abstract class AppLocalizations {
   /// **'Next week, {period}'**
   String rep_next(String period);
 
-  /// No description provided for @rep_completion.
-  ///
-  /// In en, this message translates to:
-  /// **'Routine completion'**
-  String get rep_completion;
-
-  /// No description provided for @rep_activity.
-  ///
-  /// In en, this message translates to:
-  /// **'Routine activity'**
-  String get rep_activity;
-
-  /// No description provided for @rep_checkins.
-  ///
-  /// In en, this message translates to:
-  /// **'Skin check-ins'**
-  String get rep_checkins;
-
-  /// No description provided for @rep_show_data.
-  ///
-  /// In en, this message translates to:
-  /// **'View data'**
-  String get rep_show_data;
-
-  /// No description provided for @rep_evening.
-  ///
-  /// In en, this message translates to:
-  /// **'Evening'**
-  String get rep_evening;
-
-  /// No description provided for @rep_both.
-  ///
-  /// In en, this message translates to:
-  /// **'Both'**
-  String get rep_both;
-
-  /// No description provided for @rep_all_steps.
-  ///
-  /// In en, this message translates to:
-  /// **'Completed steps'**
-  String get rep_all_steps;
-
-  /// No description provided for @rep_details.
-  ///
-  /// In en, this message translates to:
-  /// **'Report details and method'**
-  String get rep_details;
-
-  /// No description provided for @rep_none.
-  ///
-  /// In en, this message translates to:
-  /// **'No ratings recorded this week.'**
-  String get rep_none;
-
-  /// No description provided for @rep_no_counts.
-  ///
-  /// In en, this message translates to:
-  /// **'No counts recorded this week.'**
-  String get rep_no_counts;
-
-  /// No description provided for @rep_legend.
-  ///
-  /// In en, this message translates to:
-  /// **'Hatching means no plan. A baseline mark means zero.'**
-  String get rep_legend;
-
-  /// No description provided for @rep_day_details.
-  ///
-  /// In en, this message translates to:
-  /// **'Day details'**
-  String get rep_day_details;
-
-  /// No description provided for @rep_no_series.
-  ///
-  /// In en, this message translates to:
-  /// **'No morning or evening steps this week.'**
-  String get rep_no_series;
-
-  /// No description provided for @rep_eligible.
-  ///
-  /// In en, this message translates to:
-  /// **'{done} of {eligible} eligible steps'**
-  String rep_eligible(int done, int eligible);
-
   /// NEEDS_CLINICAL_REVIEW | rep unavailable
   ///
   /// In en, this message translates to:
@@ -5058,6 +5010,264 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'No earlier reports yet.'**
   String get rep_no_history;
+
+  /// No description provided for @pref_light.
+  ///
+  /// In en, this message translates to:
+  /// **'Light'**
+  String get pref_light;
+
+  /// No description provided for @pref_dark.
+  ///
+  /// In en, this message translates to:
+  /// **'Dark'**
+  String get pref_dark;
+
+  /// NEEDS_CLINICAL_REVIEW rep_completion
+  ///
+  /// In en, this message translates to:
+  /// **'Routine completion'**
+  String get rep_completion;
+
+  /// NEEDS_CLINICAL_REVIEW rep_activity
+  ///
+  /// In en, this message translates to:
+  /// **'Routine activity'**
+  String get rep_activity;
+
+  /// NEEDS_CLINICAL_REVIEW rep_checkins
+  ///
+  /// In en, this message translates to:
+  /// **'Skin check-ins'**
+  String get rep_checkins;
+
+  /// NEEDS_CLINICAL_REVIEW rep_show_data
+  ///
+  /// In en, this message translates to:
+  /// **'View data'**
+  String get rep_show_data;
+
+  /// NEEDS_CLINICAL_REVIEW rep_evening
+  ///
+  /// In en, this message translates to:
+  /// **'Evening'**
+  String get rep_evening;
+
+  /// NEEDS_CLINICAL_REVIEW rep_both
+  ///
+  /// In en, this message translates to:
+  /// **'Both'**
+  String get rep_both;
+
+  /// NEEDS_CLINICAL_REVIEW rep_all_steps
+  ///
+  /// In en, this message translates to:
+  /// **'Completed steps'**
+  String get rep_all_steps;
+
+  /// NEEDS_CLINICAL_REVIEW rep_details
+  ///
+  /// In en, this message translates to:
+  /// **'Report details and method'**
+  String get rep_details;
+
+  /// NEEDS_CLINICAL_REVIEW rep_none
+  ///
+  /// In en, this message translates to:
+  /// **'No ratings recorded this week.'**
+  String get rep_none;
+
+  /// NEEDS_CLINICAL_REVIEW rep_no_counts
+  ///
+  /// In en, this message translates to:
+  /// **'No counts recorded this week.'**
+  String get rep_no_counts;
+
+  /// NEEDS_CLINICAL_REVIEW rep_legend
+  ///
+  /// In en, this message translates to:
+  /// **'Hatching means no plan. A baseline mark means zero.'**
+  String get rep_legend;
+
+  /// NEEDS_CLINICAL_REVIEW rep_day_details
+  ///
+  /// In en, this message translates to:
+  /// **'Day details'**
+  String get rep_day_details;
+
+  /// NEEDS_CLINICAL_REVIEW rep_no_series
+  ///
+  /// In en, this message translates to:
+  /// **'No morning or evening steps this week.'**
+  String get rep_no_series;
+
+  /// NEEDS_CLINICAL_REVIEW rep_eligible
+  ///
+  /// In en, this message translates to:
+  /// **'{done} of {eligible} eligible steps'**
+  String rep_eligible(int done, int eligible);
+
+  /// No description provided for @upd_title.
+  ///
+  /// In en, this message translates to:
+  /// **'App updates'**
+  String get upd_title;
+
+  /// No description provided for @upd_auto.
+  ///
+  /// In en, this message translates to:
+  /// **'Check automatically'**
+  String get upd_auto;
+
+  /// No description provided for @upd_privacy.
+  ///
+  /// In en, this message translates to:
+  /// **'GlowLog checks GitHub for new versions when you use Today. GitHub receives a network request, including your IP address. Your journal, photos and codes stay on this device. You can turn checks off in More → About.'**
+  String get upd_privacy;
+
+  /// No description provided for @upd_note.
+  ///
+  /// In en, this message translates to:
+  /// **'Checks use GitHub. Downloads start only when you choose Update. Your journal and photos stay on this phone.'**
+  String get upd_note;
+
+  /// No description provided for @upd_check.
+  ///
+  /// In en, this message translates to:
+  /// **'Check for updates'**
+  String get upd_check;
+
+  /// No description provided for @upd_checking.
+  ///
+  /// In en, this message translates to:
+  /// **'Checking for updates…'**
+  String get upd_checking;
+
+  /// No description provided for @upd_current.
+  ///
+  /// In en, this message translates to:
+  /// **'You’re up to date.'**
+  String get upd_current;
+
+  /// No description provided for @upd_network.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn’t reach GitHub. Check your connection and try again later. You can keep using GlowLog offline.'**
+  String get upd_network;
+
+  /// No description provided for @upd_invalid.
+  ///
+  /// In en, this message translates to:
+  /// **'GlowLog couldn’t verify this update. Your current app and data are unchanged.'**
+  String get upd_invalid;
+
+  /// No description provided for @upd_available.
+  ///
+  /// In en, this message translates to:
+  /// **'Update available'**
+  String get upd_available;
+
+  /// No description provided for @upd_preview.
+  ///
+  /// In en, this message translates to:
+  /// **'Test update available'**
+  String get upd_preview;
+
+  /// No description provided for @upd_version.
+  ///
+  /// In en, this message translates to:
+  /// **'GlowLog {version} · {size} MB'**
+  String upd_version(String version, String size);
+
+  /// No description provided for @upd_label.
+  ///
+  /// In en, this message translates to:
+  /// **'Version {name} · Build {code}'**
+  String upd_label(String name, int code);
+
+  /// No description provided for @upd_impact.
+  ///
+  /// In en, this message translates to:
+  /// **'Download from GitHub and confirm the update in Android. Your saved journal, routines and Vault stay in place.'**
+  String get upd_impact;
+
+  /// No description provided for @upd_later.
+  ///
+  /// In en, this message translates to:
+  /// **'Later'**
+  String get upd_later;
+
+  /// No description provided for @upd_action.
+  ///
+  /// In en, this message translates to:
+  /// **'Update'**
+  String get upd_action;
+
+  /// No description provided for @upd_settings.
+  ///
+  /// In en, this message translates to:
+  /// **'Open settings'**
+  String get upd_settings;
+
+  /// No description provided for @upd_allow.
+  ///
+  /// In en, this message translates to:
+  /// **'Android needs permission to install this update. If you trust this build, allow installs from GlowLog in Settings, return here and tap Update. Android will ask you to confirm.'**
+  String get upd_allow;
+
+  /// No description provided for @upd_working.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloading and checking the update…'**
+  String get upd_working;
+
+  /// No description provided for @upd_cancelled.
+  ///
+  /// In en, this message translates to:
+  /// **'Update cancelled. You can try again when you’re ready.'**
+  String get upd_cancelled;
+
+  /// No description provided for @upd_failed.
+  ///
+  /// In en, this message translates to:
+  /// **'Android couldn’t finish the update. Keep your current app installed and try again later.'**
+  String get upd_failed;
+
+  /// No description provided for @upd_busy.
+  ///
+  /// In en, this message translates to:
+  /// **'Another update is already in progress.'**
+  String get upd_busy;
+
+  /// No description provided for @upd_full.
+  ///
+  /// In en, this message translates to:
+  /// **'There isn’t enough free space to update. Free up space and try again.'**
+  String get upd_full;
+
+  /// No description provided for @upd_unsaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Wait until your changes are saved before updating.'**
+  String get upd_unsaved;
+
+  /// No description provided for @upd_done.
+  ///
+  /// In en, this message translates to:
+  /// **'Update installed.'**
+  String get upd_done;
+
+  /// No description provided for @upd_cancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel update'**
+  String get upd_cancel;
+
+  /// No description provided for @upd_close.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get upd_close;
 }
 
 class _AppLocalizationsDelegate

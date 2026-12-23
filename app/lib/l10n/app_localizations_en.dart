@@ -115,9 +115,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get launch_update => 'Updating your data…';
 
   @override
-  String get launch_opening => 'Opening your journal…';
-
-  @override
   String get launch_diagnostics => 'View diagnostics';
 
   @override
@@ -151,37 +148,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get today_all_done => 'All routines complete';
-
-  @override
-  String get today_heading => 'Next routine';
-
-  @override
-  String get today_day => 'Your day';
-
-  @override
-  String get today_upcoming => 'Upcoming';
-
-  @override
-  String get today_ready => 'Ready';
-
-  @override
-  String get today_evening => 'Evening';
-
-  @override
-  String get today_manage => 'Manage routines';
-
-  @override
-  String get today_scheduled => 'Scheduled';
-
-  @override
-  String today_count(Object count) {
-    return 'Breakouts · $count';
-  }
-
-  @override
-  String today_completed(Object done, Object total) {
-    return '$done of $total steps complete';
-  }
 
   @override
   String today_next_at(Object routine, Object time) {
@@ -483,6 +449,49 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get journal_test =>
       'Internal test build. Use fictional entries and synthetic photos while safety and security reviews are pending.';
+
+  @override
+  String get launch_opening => 'Opening your journal…';
+
+  @override
+  String get today_heading => 'Next routine';
+
+  @override
+  String get today_day => 'Your day';
+
+  @override
+  String get today_upcoming => 'Upcoming';
+
+  @override
+  String get today_ready => 'Ready';
+
+  @override
+  String get today_evening => 'Evening';
+
+  @override
+  String get today_manage => 'Manage routines';
+
+  @override
+  String get today_scheduled => 'Scheduled';
+
+  @override
+  String today_count(Object count) {
+    return 'Breakouts · $count';
+  }
+
+  @override
+  String today_completed(Object done, Object total) {
+    return '$done of $total steps complete';
+  }
+
+  @override
+  String get first_theme_title => 'Choose a theme';
+
+  @override
+  String get first_theme_hint => 'You can change this later in Appearance.';
+
+  @override
+  String get first_theme_default => 'System default';
 
   @override
   String get onb_welcome_title => 'Small habits.\nHonest results.';
@@ -1615,6 +1624,28 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get vlt_code_help => 'Which code do I enter?';
+
+  @override
+  String vlt_lock_help(Object method) {
+    return 'Use the $method you chose for this Vault. Your phone lock and recovery code are separate.';
+  }
+
+  @override
+  String vlt_choose_help(Object method) {
+    return 'Choose a $method just for your Vault. Enter it twice to confirm it. GlowLog provides a separate recovery code.';
+  }
+
+  @override
+  String vlt_confirm_help(Object a, Object b) {
+    return 'Use the recovery code you just wrote down. Copy the four characters from group $a into the first field and group $b into the second. Leave out the group numbers. Your Vault PIN or passphrase is separate.';
+  }
+
+  @override
+  String get vlt_recovery_help =>
+      'Use the latest recovery code you saved for this Vault. Enter all eight groups in order, with four characters in each. The code uses digits 0–9 and letters A–F.';
+
+  @override
   String get vlt_rec_wrong => 'That doesn’t match. Check your paper copy.';
 
   @override
@@ -2148,12 +2179,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get pref_system => 'System';
 
   @override
-  String get pref_light => 'Light';
-
-  @override
-  String get pref_dark => 'Dark';
-
-  @override
   String get pref_motion => 'Reduce motion';
 
   @override
@@ -2234,7 +2259,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get pref_wipe_result => 'Preview photos removed.';
 
   @override
-  String get pref_version => 'Version 1.0.0 · Build 1';
+  String get pref_version => 'Version 1.0.2 · Build 3';
 
   @override
   String get pref_licenses => 'Open-source licenses';
@@ -2251,7 +2276,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get pref_local_body =>
-      'Your journal stays on this device. GlowLog works offline, without accounts, ads or analytics.';
+      'Your journal works offline on this device. GlowLog uses the internet for GitHub update checks and downloads. No accounts, ads or analytics.';
 
   @override
   String get pref_feedback => 'Send feedback';
@@ -2283,7 +2308,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get pref_diag_preview => 'Preview';
 
   @override
-  String get pref_diag_device => 'GlowLog 1.0.0 (1) · Android internal test';
+  String get pref_diag_device => 'GlowLog 1.0.2 (3) · Android internal test';
 
   @override
   String pref_diag_permission_line(String mode) {
@@ -2574,51 +2599,6 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get rep_completion => 'Routine completion';
-
-  @override
-  String get rep_activity => 'Routine activity';
-
-  @override
-  String get rep_checkins => 'Skin check-ins';
-
-  @override
-  String get rep_show_data => 'View data';
-
-  @override
-  String get rep_evening => 'Evening';
-
-  @override
-  String get rep_both => 'Both';
-
-  @override
-  String get rep_all_steps => 'Completed steps';
-
-  @override
-  String get rep_details => 'Report details and method';
-
-  @override
-  String get rep_none => 'No ratings recorded this week.';
-
-  @override
-  String get rep_no_counts => 'No counts recorded this week.';
-
-  @override
-  String get rep_legend =>
-      'Hatching means no plan. A baseline mark means zero.';
-
-  @override
-  String get rep_day_details => 'Day details';
-
-  @override
-  String get rep_no_series => 'No morning or evening steps this week.';
-
-  @override
-  String rep_eligible(int done, int eligible) {
-    return '$done of $eligible eligible steps';
-  }
-
-  @override
   String get rep_unavailable => 'That week is unavailable.';
 
   @override
@@ -2906,4 +2886,150 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get rep_no_history => 'No earlier reports yet.';
+
+  @override
+  String get pref_light => 'Light';
+
+  @override
+  String get pref_dark => 'Dark';
+
+  @override
+  String get rep_completion => 'Routine completion';
+
+  @override
+  String get rep_activity => 'Routine activity';
+
+  @override
+  String get rep_checkins => 'Skin check-ins';
+
+  @override
+  String get rep_show_data => 'View data';
+
+  @override
+  String get rep_evening => 'Evening';
+
+  @override
+  String get rep_both => 'Both';
+
+  @override
+  String get rep_all_steps => 'Completed steps';
+
+  @override
+  String get rep_details => 'Report details and method';
+
+  @override
+  String get rep_none => 'No ratings recorded this week.';
+
+  @override
+  String get rep_no_counts => 'No counts recorded this week.';
+
+  @override
+  String get rep_legend =>
+      'Hatching means no plan. A baseline mark means zero.';
+
+  @override
+  String get rep_day_details => 'Day details';
+
+  @override
+  String get rep_no_series => 'No morning or evening steps this week.';
+
+  @override
+  String rep_eligible(int done, int eligible) {
+    return '$done of $eligible eligible steps';
+  }
+
+  @override
+  String get upd_title => 'App updates';
+
+  @override
+  String get upd_auto => 'Check automatically';
+
+  @override
+  String get upd_privacy =>
+      'GlowLog checks GitHub for new versions when you use Today. GitHub receives a network request, including your IP address. Your journal, photos and codes stay on this device. You can turn checks off in More → About.';
+
+  @override
+  String get upd_note =>
+      'Checks use GitHub. Downloads start only when you choose Update. Your journal and photos stay on this phone.';
+
+  @override
+  String get upd_check => 'Check for updates';
+
+  @override
+  String get upd_checking => 'Checking for updates…';
+
+  @override
+  String get upd_current => 'You’re up to date.';
+
+  @override
+  String get upd_network =>
+      'Couldn’t reach GitHub. Check your connection and try again later. You can keep using GlowLog offline.';
+
+  @override
+  String get upd_invalid =>
+      'GlowLog couldn’t verify this update. Your current app and data are unchanged.';
+
+  @override
+  String get upd_available => 'Update available';
+
+  @override
+  String get upd_preview => 'Test update available';
+
+  @override
+  String upd_version(String version, String size) {
+    return 'GlowLog $version · $size MB';
+  }
+
+  @override
+  String upd_label(String name, int code) {
+    return 'Version $name · Build $code';
+  }
+
+  @override
+  String get upd_impact =>
+      'Download from GitHub and confirm the update in Android. Your saved journal, routines and Vault stay in place.';
+
+  @override
+  String get upd_later => 'Later';
+
+  @override
+  String get upd_action => 'Update';
+
+  @override
+  String get upd_settings => 'Open settings';
+
+  @override
+  String get upd_allow =>
+      'Android needs permission to install this update. If you trust this build, allow installs from GlowLog in Settings, return here and tap Update. Android will ask you to confirm.';
+
+  @override
+  String get upd_working => 'Downloading and checking the update…';
+
+  @override
+  String get upd_cancelled =>
+      'Update cancelled. You can try again when you’re ready.';
+
+  @override
+  String get upd_failed =>
+      'Android couldn’t finish the update. Keep your current app installed and try again later.';
+
+  @override
+  String get upd_busy => 'Another update is already in progress.';
+
+  @override
+  String get upd_full =>
+      'There isn’t enough free space to update. Free up space and try again.';
+
+  @override
+  String get upd_unsaved =>
+      'Wait until your changes are saved before updating.';
+
+  @override
+  String get upd_done => 'Update installed.';
+
+  @override
+  String get upd_cancel => 'Cancel update';
+
+  @override
+  String get upd_close => 'Close';
 }

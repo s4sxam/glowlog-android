@@ -1,20 +1,20 @@
 {
   "status": "pending",
-  "packetSha256": "b11a6bcade0332397f7bd79c33fa44054aa178bf4a4f4d635afeeb81874d0f57",
+  "packetSha256": "7681c136844145046a7fe15affbfef1bc3798cef3fc73befa299aeb10321d773",
   "locale": "en",
   "ruleVersion": 1,
-  "rulesHash": "61d972c6d1ca1ee36c089d0a3446161755167d864a7e92269343ba3e57ea2b4d",
+  "rulesHash": "3a7e20c4560d8897902566b3be085f1e19011cd61e781ee4de08c9e35058eba3",
   "ruleHashes": {
-    "app/lib/model.dart": "565766864d50deee383dd6f6c449c72ee956e8c146fdb6d581be4bacf0f2dc3e",
-    "app/lib/today.dart": "3a5cb2ff2443debca8ad587fc4b57153c4fe955b078efdc194d04f259ee5c627",
-    "app/lib/common.dart": "98e35ab0be74892c7e21b853968576bab3eda22e7fcfb02e51dede4089603cf1",
-    "app/lib/progress.dart": "7176845c515607a80bd01f3aab864125443f96b1dfa9ad3c7786bed978202c43",
+    "app/lib/model.dart": "68323d4d95c9a9c56ec40cc7a093db1e88906dc3e26ed74eea86fff5dd79e5d8",
+    "app/lib/today.dart": "76888f28bd23827c0dc351b151b55455eb9d0e65199756b6ab9d26429815c76d",
+    "app/lib/common.dart": "f85e2b0b3e221dc076f5380e91c07fadb732bf34fcc0d7e32e24d280e49a7bb5",
+    "app/lib/progress.dart": "f1a1fc9c4d27630f9ffe622ecf89e901f8396018cc02e334de5c3fc3ece9d38a",
     "app/lib/insights.dart": "befc3cb3fdf18eea7185e8d3136c4586d4adeafa7815dca61939f4d7645a77c0",
-    "app/lib/habits.dart": "df83a5892e57a8b77810a68373b49a6ef16dd5e58d2fe10f249dc7a72f880e8c",
-    "app/lib/habits_editor.dart": "97a8409ba38fe066e65cfd1240553179b145acf9691880fbadc55f0d49afb877",
-    "app/lib/habits_session.dart": "6bf09efca10ff3b4abb9732145cf4b4387bf1bea75bcad6edc447052bb5f73d1",
+    "app/lib/habits.dart": "6cf94d049eb085041636006a13ccd8545f822ffad2657f71cc8826443c8ca5e5",
+    "app/lib/habits_editor.dart": "0c6250d8f31152b19df3e7a3789880c582266f810b592ccf1ba241e5fb265256",
+    "app/lib/habits_session.dart": "9a341868f5ec0193d2f8d7beb529774012066c36c86bd845930dc637d6f566f2",
     "app/lib/reminders.dart": "173bee10de485fcabdd280501e6b43cd328e91b355724d99d8386a25378074e3",
-    "glowlog_components/lib/feedback.dart": "30d8c3b0e5bb776af92bc4e8cc48228562e2f5f13b36be2c8f5426053f6ddcb5"
+    "glowlog_components/lib/feedback.dart": "90e7bfadcb26846c1d56497b52d82d758e86f1c836657a50c15e270fd42dbe79"
   },
   "entries": [
     {
@@ -372,6 +372,15 @@
       "context": "Check-in or session. A current irritation entry opens options. Only saved adjacent flags trigger a suggestion."
     },
     {
+      "id": "app.rep_activity",
+      "text": "Routine activity",
+      "sourceSha256": "bf342d3dcca5ef5eb2300ba2e8cce5d7a09827f429c8b51faf16ce3680f01017",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
       "id": "app.rep_activity_days",
       "text": "{n, plural, one{1 day} other{{n} days}}",
       "sourceSha256": "3dc791b6d8173d8b105c52f346f47bdb33be235a11e196e754323948a5a8afc5",
@@ -400,18 +409,14 @@
       "id": "app.rep_activity_summary",
       "text": "Morning and night steps by day. Days without a plan are marked separately.",
       "sourceSha256": "270332e5befa92e8d3e9aae4a450f77a6b6c6baa51299acb2a6767b51b0f2cb2",
-      "placements": [
-        "app/lib/progress.dart"
-      ],
+      "placements": [],
       "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
     },
     {
       "id": "app.rep_activity_title",
       "text": "Steps completed",
       "sourceSha256": "ef37d0abe92013e20c844bf8d2136ce3c59dcd5a7cca3f76bcb33c3e36285fb0",
-      "placements": [
-        "app/lib/progress.dart"
-      ],
+      "placements": [],
       "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
     },
     {
@@ -433,6 +438,13 @@
       "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
     },
     {
+      "id": "app.rep_all_steps",
+      "text": "Completed steps",
+      "sourceSha256": "e14a09ab0746c31a9fb925d57b7f1d16c3d22bcd437f918f2152ea847a384aec",
+      "placements": [],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
       "id": "app.rep_averages",
       "text": "Average rating went from {before} to {after}",
       "sourceSha256": "69700ba6aa2916b961e0427f2ba1e6f750052d62d6ea39ca5cfe7afc39ebe68c",
@@ -451,6 +463,15 @@
       "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
     },
     {
+      "id": "app.rep_both",
+      "text": "Both",
+      "sourceSha256": "b6c1d862f9f75ec31eb9829b6a5968eb291dc8785e7fb59d4bc6ef00f292d3f7",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
       "id": "app.rep_building",
       "text": "Your first report builds as you log.",
       "sourceSha256": "e9b073dd873ef40f94cfb491c049ac6542d017feefb27def7cf5c88361a425c0",
@@ -463,6 +484,24 @@
       "id": "app.rep_calculation",
       "text": "Consistency is completed steps divided by eligible planned steps. We count missed and skipped steps. Excused steps and unscheduled routines stay out of the calculation.",
       "sourceSha256": "e628e09de37bdbc3add1c7c7ee97bb757ac0c75ea0837f59c29370b13bcab4d8",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_checkins",
+      "text": "Skin check-ins",
+      "sourceSha256": "85da599b97708f715e4e3bf32a4e3f6db1ecda2e289ac0520743fc997707306b",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_completion",
+      "text": "Routine completion",
+      "sourceSha256": "fbfb99babc44c2926cb06240bd510873614a7d948160f3ce180f4e01ff886e60",
       "placements": [
         "app/lib/progress.dart"
       ],
@@ -532,12 +571,17 @@
       "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
     },
     {
+      "id": "app.rep_day_details",
+      "text": "Day details",
+      "sourceSha256": "04f5e6c34707385b7d8253db045ccebe0883750cbf62115c9a1ba4ed8f2a1cbd",
+      "placements": [],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
       "id": "app.rep_day_hint",
       "text": "Choose a day to edit its check-in. An open circle means no rating.",
       "sourceSha256": "5fadbcbb0df3234c646f3c31c3ef383131e4a57a39fa0b55113dccf33c5b9f1f",
-      "placements": [
-        "app/lib/progress.dart"
-      ],
+      "placements": [],
       "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
     },
     {
@@ -550,9 +594,25 @@
       "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
     },
     {
+      "id": "app.rep_details",
+      "text": "Report details and method",
+      "sourceSha256": "8fc40b3e863bd57f24852579d17a112d4d61824a96a2e54231b0107422336964",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
       "id": "app.rep_details_hint",
       "text": "Skipped steps, statistics and calculations",
       "sourceSha256": "246122421f0fe22ef8ec44f202a8a36333c8b940fcdad6cd0d875d3f408e590a",
+      "placements": [],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_eligible",
+      "text": "{done} of {eligible} eligible steps",
+      "sourceSha256": "51959f3031a8b0c2aa0fc3ec2b32c99854803b357ca2a0be3973367d596fd531",
       "placements": [
         "app/lib/progress.dart"
       ],
@@ -571,6 +631,13 @@
       "id": "app.rep_empty_body",
       "text": "Ratings and routine steps will appear here as you log them.",
       "sourceSha256": "c1b21e685d18cea7de00c9c4e536ea3ac9f2bd18cb47caec8138b3e16272bd50",
+      "placements": [],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_evening",
+      "text": "Evening",
+      "sourceSha256": "458c1fed574354042397e664d6dabe58415c8ab629f052db5723fb42b490d280",
       "placements": [
         "app/lib/progress.dart"
       ],
@@ -590,18 +657,14 @@
       "id": "app.rep_finished",
       "text": "You finished {n, plural, one{one step} other{{n} steps}} this week.",
       "sourceSha256": "a8fb76b363f707835daab1372a56050afb1518ea8e98755273c0603b00a2a2c2",
-      "placements": [
-        "app/lib/progress.dart"
-      ],
+      "placements": [],
       "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
     },
     {
       "id": "app.rep_first_end",
       "text": "Your week ends on {date}.",
       "sourceSha256": "8367ba0cfb83b1ee7a10792e35ace6600cd84c032868601f255e5201f1aa27e9",
-      "placements": [
-        "app/lib/progress.dart"
-      ],
+      "placements": [],
       "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
     },
     {
@@ -652,12 +715,19 @@
       "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
     },
     {
-      "id": "app.rep_logged",
-      "text": "You logged a rating on {n, plural, one{one day} other{{n} days}} this week.",
-      "sourceSha256": "a3b15883bcd8ce4cf767dd0786cf80363721331a56c9db75d3c729e885535d72",
+      "id": "app.rep_legend",
+      "text": "Hatching means no plan. A baseline mark means zero.",
+      "sourceSha256": "993993ecaed515d59da18c3f59153cf2322f1cce74ef39dc0907b7de9a6a1821",
       "placements": [
         "app/lib/progress.dart"
       ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_logged",
+      "text": "You logged a rating on {n, plural, one{one day} other{{n} days}} this week.",
+      "sourceSha256": "a3b15883bcd8ce4cf767dd0786cf80363721331a56c9db75d3c729e885535d72",
+      "placements": [],
       "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
     },
     {
@@ -697,9 +767,27 @@
       "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
     },
     {
+      "id": "app.rep_no_counts",
+      "text": "No counts recorded this week.",
+      "sourceSha256": "9ab9038cdd4c9285de42123b51f6b27c908699853013363bbf93105d5f592775",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
       "id": "app.rep_no_history",
       "text": "No earlier reports yet.",
       "sourceSha256": "fad0db163b9461fabbb5ba3181d208d55535c041e80b46b480e0e46eb4acdbcc",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_no_series",
+      "text": "No morning or evening steps this week.",
+      "sourceSha256": "b1bbdb71f1412b1c8bdab1b970996863eb794bd68d3cc54aaefae2154004581a",
       "placements": [
         "app/lib/progress.dart"
       ],
@@ -718,6 +806,15 @@
       "id": "app.rep_no_work",
       "text": "N/A · Strong steps were paused",
       "sourceSha256": "d3a4558f6f79bd41ed7838d6c6b7752c1676f4bedc665f824b367895a1d93dcc",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
+      "id": "app.rep_none",
+      "text": "No ratings recorded this week.",
+      "sourceSha256": "c44d84d6ed02a786dee258a044cb7bc90c791036555252f6c5a119700dc12116",
       "placements": [
         "app/lib/progress.dart"
       ],
@@ -756,9 +853,7 @@
       "id": "app.rep_progress_hint",
       "text": "Photos, daily activity and breakouts",
       "sourceSha256": "49cccc5bb84eea514e5fd62b21872595982cc09c9de8fd969318b1ebb8523063",
-      "placements": [
-        "app/lib/progress.dart"
-      ],
+      "placements": [],
       "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
     },
     {
@@ -792,9 +887,7 @@
       "id": "app.rep_rating_units",
       "text": "Rating from 1 to 5",
       "sourceSha256": "9de76027d456bbecfe812675557d4d10b736d23ff8bee9b4232e8836992a5db0",
-      "placements": [
-        "app/lib/progress.dart"
-      ],
+      "placements": [],
       "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
     },
     {
@@ -888,6 +981,15 @@
       "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
     },
     {
+      "id": "app.rep_show_data",
+      "text": "View data",
+      "sourceSha256": "249495a1a8ee38797cb29e545fcd3b50a5a236533674bbedd9a80e1251f9cdd0",
+      "placements": [
+        "app/lib/progress.dart"
+      ],
+      "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
+    },
+    {
       "id": "app.rep_skipped",
       "text": "Skipped steps",
       "sourceSha256": "9bc63fdb363020a72d266cc82caa737f050152bd413a7e340af54f02d3edc2f1",
@@ -900,9 +1002,7 @@
       "id": "app.rep_so_far",
       "text": "You’ve logged {n, plural, one{one rating} other{{n} ratings}} this week.",
       "sourceSha256": "9d01e91ab680c33b96dfda5d5978eb4e2ebbaa45b0436fd5166983bd62c42101",
-      "placements": [
-        "app/lib/progress.dart"
-      ],
+      "placements": [],
       "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
     },
     {
@@ -954,9 +1054,7 @@
       "id": "app.rep_trend",
       "text": "Skin trend",
       "sourceSha256": "2f1000ee9d0335e34456adc8717488e7517a5c606e42487e078a72fdd2771b0e",
-      "placements": [
-        "app/lib/progress.dart"
-      ],
+      "placements": [],
       "context": "Weekly report. Compare adjacent seven-day windows. Apply five-sample coverage and the inclusive 0.5 rating threshold."
     },
     {

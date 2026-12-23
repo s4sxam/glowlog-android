@@ -16,6 +16,7 @@ import io.flutter.plugin.common.MethodChannel
 
 class MainActivity : FlutterActivity() {
     private val reminders by lazy { ReminderBridge(this) }
+    private val updates by lazy { AppUpdateInstaller(this) }
     // Only discontinuities need a native event. Flutter owns the minute timer.
     private val clockChanges = object : BroadcastReceiver() {
         override fun onReceive(context: Context, intent: Intent) {
@@ -39,12 +40,19 @@ class MainActivity : FlutterActivity() {
         if (Build.VERSION.SDK_INT >= 33) registerReceiver(clockChanges, filter, RECEIVER_NOT_EXPORTED)
         else registerReceiver(clockChanges, filter)
         reminders.foreground(true)
+        updates.foreground(true)
     }
 
     override fun onPause() {
+        updates.foreground(false)
         unregisterReceiver(clockChanges)
         reminders.foreground(false)
         super.onPause()
+    }
+
+    override fun onDestroy() {
+        updates.close()
+        super.onDestroy()
     }
 
     override fun onRequestPermissionsResult(
@@ -68,7 +76,16 @@ class MainActivity : FlutterActivity() {
             .setMethodCallHandler { call, result ->
                 val uri = Uri.fromParts("package", packageName, null)
                 try {
+                    if (updates.handle(call, result)) return@setMethodCallHandler
                     when (call.method) {
+                        "appVersion" -> {
+                            val installed = packageManager.getPackageInfo(packageName, 0)
+                            @Suppress("DEPRECATION")
+                            val code = if (Build.VERSION.SDK_INT >= 28) installed.longVersionCode
+                                else installed.versionCode.toLong()
+                            result.success(mapOf("name" to installed.versionName, "code" to code))
+                            return@setMethodCallHandler
+                        }
                         "vaultOpen" -> {
                             startActivity(VaultActivity.intent(
                                 this, call.argument<String>("action") ?: "home",

@@ -64,7 +64,8 @@ public final class ReleaseSmoke extends Instrumentation {
             require("dev.quietlight.glowlog".equals(id));
             int flags = app.getApplicationInfo().flags;
             require((flags & (ApplicationInfo.FLAG_ALLOW_BACKUP | ApplicationInfo.FLAG_DEBUGGABLE)) == 0);
-            require(app.checkSelfPermission("android.permission.INTERNET") == PackageManager.PERMISSION_DENIED);
+            require(app.checkSelfPermission("android.permission.INTERNET") == PackageManager.PERMISSION_GRANTED);
+            require(!android.security.NetworkSecurityPolicy.getInstance().isCleartextTrafficPermitted());
             report.putLong("pageBytes", Os.sysconf(OsConstants._SC_PAGESIZE));
             stage = "launch";
             UiAutomation ui = getUiAutomation();
@@ -95,7 +96,13 @@ public final class ReleaseSmoke extends Instrumentation {
             while (delivery.length() == 0 && SystemClock.elapsedRealtime() < end) SystemClock.sleep(500);
             require(delivery.length() > 0);
             stage = "visible-route";
+            boolean firstRun = "birth year".equals(expected);
             while (!label(ui.getRootInActiveWindow(), 0)) {
+                if (firstRun) {
+                    expected = "choose a theme";
+                    if (label(ui.getRootInActiveWindow(), 0)) break;
+                    expected = "birth year";
+                }
                 require(SystemClock.elapsedRealtime() < end);
                 SystemClock.sleep(700);
             }

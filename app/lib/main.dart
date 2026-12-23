@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 
 import 'data/journal.dart';
+import 'data/updates.dart';
 import 'data/core_api.g.dart';
 import 'reminder_api.g.dart';
 
@@ -20,6 +21,8 @@ import 'l10n/app_localizations.dart';
 import 'expanded_english.dart';
 
 part 'common.dart';
+part 'first_theme.dart';
+part 'updates.dart';
 part 'model.dart';
 part 'journal_model.dart';
 part 'reminders.dart';
@@ -65,11 +68,13 @@ class GlowApp extends ConsumerStatefulWidget {
     super.key,
     this.initial = '/launch',
     this.fixture,
+    this.releaseFeed,
     this.media,
     this.direction,
   });
   final String initial;
   final Log? fixture;
+  final ReleaseFeed? releaseFeed;
   final MediaQueryData? media;
   final TextDirection? direction;
   @override
@@ -79,6 +84,7 @@ class GlowApp extends ConsumerStatefulWidget {
 class _GlowAppState extends ConsumerState<GlowApp> with WidgetsBindingObserver {
   late final Log g;
   late final GoRouter router;
+  late final _AppPrompts prompts;
   static const _clockEvents = MethodChannel('dev.quietlight.glowlog/clock');
   bool _foreground = true;
   bool _brandPending = false;
@@ -89,8 +95,14 @@ class _GlowAppState extends ConsumerState<GlowApp> with WidgetsBindingObserver {
     g = widget.fixture ?? ref.read(logProvider);
     _brandPending = widget.initial == '/launch';
     router = _router(g, widget.initial);
+    prompts = _AppPrompts(
+      this,
+      widget.releaseFeed ?? (widget.fixture == null ? ReleaseFeed() : null),
+    );
+    router.routerDelegate.addListener(prompts.schedule);
     WidgetsBinding.instance.addObserver(this);
     if (widget.fixture == null) {
+      unawaited(prompts.readInstalledVersion());
       _clockEvents.setMethodCallHandler((call) async {
         if (call.method == 'changed' && _foreground && !g.opening && g._store != null) {
           await _resume();
@@ -188,9 +200,11 @@ class _GlowAppState extends ConsumerState<GlowApp> with WidgetsBindingObserver {
   void didChangeAppLifecycleState(AppLifecycleState state) {
     _foreground = state == AppLifecycleState.resumed;
     if (state != AppLifecycleState.resumed) {
+      prompts.suspend();
       vaultLock();
       ticker?.cancel();
     } else {
+      prompts.schedule();
       if (widget.fixture == null) {
         if (!g.opening && g._store != null) unawaited(_resume());
       } else {
@@ -202,6 +216,8 @@ class _GlowAppState extends ConsumerState<GlowApp> with WidgetsBindingObserver {
   @override
   void dispose() {
     ticker?.cancel();
+    router.routerDelegate.removeListener(prompts.schedule);
+    prompts.suspend();
     if (widget.fixture == null) _clockEvents.setMethodCallHandler(null);
     WidgetsBinding.instance.removeObserver(this);
     router.dispose();
@@ -584,6 +600,7 @@ class _ReadyBrandState extends State<_ReadyBrand> {
     final app = context.findAncestorStateOfType<_GlowAppState>();
     play = app?._brandPending ?? false;
     app?._brandPending = false;
+    app?.prompts.schedule();
   }
 
   @override
@@ -724,7 +741,7 @@ class _LaunchState extends State<_Launch> {
                             crossAxisAlignment: CrossAxisAlignment.stretch,
                             spacing: 16,
                             children: [
-                              Text(l.pref_diag_device),
+                              Text(_deviceLabel(g, l)),
                               Text(l.pref_diag_errors, style: c.type[TypeRole.titleSmall]),
                               SelectableText(
                                 g.launchError == 'storage'

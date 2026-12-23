@@ -285,6 +285,7 @@ List<Widget> _privacySections(BuildContext c) {
     for (final pair in [
       (l.pref_protect, l.pref_protect_body),
       (l.pref_limits, l.pref_limits_body),
+      (l.upd_title, l.upd_privacy),
       (l.pref_tradeoffs, l.pref_tradeoffs_body),
     ])
       _pStack([
@@ -485,7 +486,7 @@ class _DiagnosticsState extends State<_Diagnostics> {
     };
     final actual = Reminders.status(g);
     final categories = [
-      (l.pref_diag_basics, l.pref_diag_device),
+      (l.pref_diag_basics, _deviceLabel(g, l)),
       (l.pref_diag_permissions, l.pref_diag_permission_line(mode)),
       (
         l.pref_diag_alarms,
@@ -557,16 +558,21 @@ class _AboutGlowLog extends StatelessWidget {
   @override
   Widget build(BuildContext c) {
     final l = c.l;
+    final installed = c.log.installedVersion;
+    final version = installed == null
+        ? l.pref_version
+        : l.upd_label(installed.name, installed.code);
     return _pPage(c, l.pref_about, [
       Row(
         children: [
           const BrandMark(use: MarkUse.splash, extent: GlowSize.brandLarge),
           const SizedBox(width: GlowSpace.s16),
           Expanded(
-            child: _pStack([_pTitle(c, l.brand_name), _pNote(c, l.pref_version)], GlowSpace.s4),
+            child: _pStack([_pTitle(c, l.brand_name), _pNote(c, version)], GlowSpace.s4),
           ),
         ],
       ),
+      const _UpdatePanel(),
       _pTitle(c, l.pref_clinical, TypeRole.titleSmall),
       Text(l.pref_clinical_pending, style: c.type[TypeRole.body]),
       _pNote(c, l.journal_test),
@@ -590,7 +596,7 @@ class _AboutGlowLog extends StatelessWidget {
           () => showLicensePage(
             context: c,
             applicationName: l.brand_name,
-            applicationVersion: l.pref_version,
+            applicationVersion: version,
           ),
           icon: Icons.description_outlined,
         ),

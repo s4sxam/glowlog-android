@@ -120,7 +120,26 @@ class Log extends ChangeNotifier {
       clock = ValueNotifier(at ?? DateTime.now());
   final ValueNotifier<DateTime> clock;
   int clockEpoch = 0;
-  ThemeMode appearanceTheme = ThemeMode.system;
+  bool autoUpdates = true;
+  String? deferredUpdate;
+  DateTime? updateDeferredAt;
+  ({String name, int code})? installedVersion;
+  ThemeMode _appearanceTheme = ThemeMode.system;
+  bool _themeChosen = false, _themeOffered = false;
+  ThemeMode get appearanceTheme => _appearanceTheme;
+  set appearanceTheme(ThemeMode value) {
+    _appearanceTheme = value;
+    _themeChosen = true;
+  }
+
+  bool get needsFirstTheme =>
+      !_disposed &&
+      _store != null &&
+      !opening &&
+      launchError == null &&
+      !savingFailed &&
+      !_themeChosen &&
+      !_themeOffered;
   DateTime? _fixed;
   JournalStore? _store;
   JournalFrame? _saved;
@@ -368,6 +387,9 @@ class Log extends ChangeNotifier {
   }
 
   void reset() {
+    autoUpdates = true;
+    deferredUpdate = null;
+    updateDeferredAt = null;
     plans = [];
     history = {};
     checks = {};
@@ -393,7 +415,8 @@ class Log extends ChangeNotifier {
     quietStart = 1320;
     quietEnd = 420;
     motionMode = 0;
-    appearanceTheme = ThemeMode.system;
+    _appearanceTheme = ThemeMode.system;
+    _themeChosen = _themeOffered = false;
     haptics = followUp = weekly = photoReminder = true;
     _fixed = null;
     clockEpoch++;
