@@ -199,7 +199,7 @@
   "@pref_wipe_result": {
     "description": "pref wipe result"
   },
-  "pref_version": "Version 1.0.2 · Build 3",
+  "pref_version": "Version 1.0.4 · Build 4",
   "@pref_version": {
     "description": "pref version"
   },
@@ -259,7 +259,7 @@
   "@pref_diag_preview": {
     "description": "pref diag preview"
   },
-  "pref_diag_device": "GlowLog 1.0.2 (3) · Android internal test",
+  "pref_diag_device": "GlowLog 1.0.4 (4) · Android internal test",
   "@pref_diag_device": {
     "description": "pref diag device"
   },
