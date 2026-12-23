@@ -1,7 +1,7 @@
 name: glowlog
 description: Quiet Light offline Android journal for GlowLog
 publish_to: none
-version: 1.0.2+3
+version: 1.0.5+5
 environment:
   sdk: ^3.14.0
 dependencies:
@@ -17,13 +17,18 @@ dependencies:
   flutter_riverpod: ^3.0.0
   glowlog_components:
     path: ../glowlog_components
+  video_player: ^2.9.2
 dev_dependencies:
   pigeon: 31.1.0
+  video_player_platform_interface: ^6.9.0
   flutter_test:
     sdk: flutter
 flutter:
   generate: true
   uses-material-design: true
+  assets:
+    - assets/motion/
+    - assets/motion/posters/
 hooks:
   user_defines:
     sqlite3:

@@ -27,7 +27,8 @@ android {
     packaging.resources.excludes.add("META-INF/versions/9/OSGI-INF/MANIFEST.MF")
 
     defaultConfig {
-        applicationId = "dev.quietlight.glowlog"
+        // Preview builds have their own signer and install alongside the original journal.
+        applicationId = "dev.quietlight.glowlog.preview"
         // Every advertised ABI needs both the Flutter engine and the AOT app.
         // CameraX and SQLCipher also ship 32-bit binaries in their AARs.
         ndk {
