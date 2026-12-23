@@ -39,9 +39,11 @@ class TimerStateData {
   }
 
   int get now => _anchor + _watch.elapsedMilliseconds;
-  bool get canAdd => total > 0 && total <= 3570000 && phase != TimerPhase.interrupted;
+  bool get canAdd =>
+      total > 0 && total <= 3570000 && phase != TimerPhase.interrupted;
   bool get counting =>
-      phase == TimerPhase.running && (_loading || (boot == _boot && deadline > now));
+      phase == TimerPhase.running &&
+      (_loading || (boot == _boot && deadline > now));
 
   void interruptUnverified() {
     if (!_loading || phase != TimerPhase.running) return;
@@ -75,7 +77,9 @@ class TimerStateData {
   }
 
   void start() {
-    if ((phase != TimerPhase.idle && phase != TimerPhase.paused) || remaining <= 0) return;
+    if ((phase != TimerPhase.idle && phase != TimerPhase.paused) ||
+        remaining <= 0)
+      return;
     boot = _boot;
     deadline = now + remaining;
     phase = TimerPhase.running;
@@ -104,8 +108,10 @@ class TimerStateData {
 }
 
 extension SessionTimers on Log {
-  TimerStateData? otherTimer(Occurrence owner) =>
-      occurrences.where((o) => o != owner && !o.closed && o.timer.counting).firstOrNull?.timer;
+  TimerStateData? otherTimer(Occurrence owner) => occurrences
+      .where((o) => o != owner && !o.closed && o.timer.counting)
+      .firstOrNull
+      ?.timer;
 
   /// The dialog grants permission to pause a specific running timer only.
   /// Revalidate both steps and change both cues in a single journal write.
@@ -162,9 +168,15 @@ Future<String?> _hbSkipReason(BuildContext c, {bool routine = false}) {
           actions: [
             _hbButton(
               routine ? l.today_skip_today : l.ses_skip_confirm,
-              selected == null ? null : () => Navigator.pop(b, _hbReasons[selected!]),
+              selected == null
+                  ? null
+                  : () => Navigator.pop(b, _hbReasons[selected!]),
             ),
-            _hbButton(l.common_cancel, () => Navigator.pop(b), ButtonVariant.text),
+            _hbButton(
+              l.common_cancel,
+              () => Navigator.pop(b),
+              ButtonVariant.text,
+            ),
           ],
         );
       },
@@ -202,7 +214,9 @@ Future<void> skipRoutine(BuildContext c, Occurrence o) async {
     c,
     c.l.ses_routine_skipped,
     undo: () {
-      if (g.find(o.id) != o || rows.any((s) => s.outcome != done || s.reason != reason)) return;
+      if (g.find(o.id) != o ||
+          rows.any((s) => s.outcome != done || s.reason != reason))
+        return;
       g.change(() {
         for (final s in rows) {
           s.outcome = Outcome.pending;
@@ -421,7 +435,8 @@ class _GuidedState extends State<_Guided> with WidgetsBindingObserver {
     bool skip = false,
     String? retryReason,
   }) async {
-    if (busy || o.closed || s != o.steps[o.currentIndex!] || g.find(o.id) != o) return;
+    if (busy || o.closed || s != o.steps[o.currentIndex!] || g.find(o.id) != o)
+      return;
     busy = true;
     try {
       final reason = skip ? retryReason ?? await _hbSkipReason(context) : null;
@@ -483,7 +498,9 @@ class _GuidedState extends State<_Guided> with WidgetsBindingObserver {
       failedStep = null;
       celebrate = o.complete;
       if (o.complete) {
-        first = !g.history.values.expand((r) => r).any((x) => x != o && x.complete);
+        first = !g.history.values
+            .expand((r) => r)
+            .any((x) => x != o && x.complete);
         newDay = g.streak > before;
         showPrompt = claimed;
       }
@@ -514,7 +531,8 @@ class _GuidedState extends State<_Guided> with WidgetsBindingObserver {
               title: row.title,
               leading: row.icon,
               detail: switch (row.outcome) {
-                Outcome.excused => row.reason == 'pause' ? b.l.today_paused : b.l.ses_paused,
+                Outcome.excused =>
+                  row.reason == 'pause' ? b.l.today_paused : b.l.ses_paused,
                 Outcome.done => b.l.common_done,
                 Outcome.skipped => b.l.today_skipped,
                 Outcome.missed => b.l.today_missed,
@@ -524,8 +542,16 @@ class _GuidedState extends State<_Guided> with WidgetsBindingObserver {
         ], gap: 8),
         actions: [
           if (undo != null && undo.valid(o))
-            _hbButton(b.l.ses_undo, () => Navigator.pop(b, true), ButtonVariant.tonal),
-          _hbButton(b.l.common_done, () => Navigator.pop(b, false), ButtonVariant.text),
+            _hbButton(
+              b.l.ses_undo,
+              () => Navigator.pop(b, true),
+              ButtonVariant.tonal,
+            ),
+          _hbButton(
+            b.l.common_done,
+            () => Navigator.pop(b, false),
+            ButtonVariant.text,
+          ),
         ],
       ),
     );
@@ -537,9 +563,18 @@ class _GuidedState extends State<_Guided> with WidgetsBindingObserver {
     final other = g.otherTimer(o);
     final l = context.l;
     if (other != null &&
-        !await confirm(context, l.ses_timer_busy, l.ses_timer_switch, l.ses_timer_confirm))
+        !await confirm(
+          context,
+          l.ses_timer_busy,
+          l.ses_timer_switch,
+          l.ses_timer_confirm,
+        ))
       return;
-    if (!mounted || t != o.timer || g.find(o.id) != o || t.phase == TimerPhase.running) return;
+    if (!mounted ||
+        t != o.timer ||
+        g.find(o.id) != o ||
+        t.phase == TimerPhase.running)
+      return;
     if (!g.startTimer(o, s, pause: other)) {
       toast(context, l.common_save_error);
       return;
@@ -564,7 +599,10 @@ class _GuidedState extends State<_Guided> with WidgetsBindingObserver {
       if (g.otherTimer(o) != null) c.l.ses_timer_busy,
     ];
     void update(VoidCallback fn) {
-      if (t != o.timer || g.find(o.id) != o || o.closed || o.steps[o.currentIndex!] != s)
+      if (t != o.timer ||
+          g.find(o.id) != o ||
+          o.closed ||
+          o.steps[o.currentIndex!] != s)
         return;
       if (!g.save(fn)) {
         toast(c, c.l.common_save_error);
@@ -620,21 +658,25 @@ class _GuidedState extends State<_Guided> with WidgetsBindingObserver {
         newlyEarned: newDay,
         skip: !celebrate,
       ),
-      if (o.steps.any((s) => s.type == 'Sunscreen' && s.outcome == Outcome.done))
+      if (o.steps.any(
+        (s) => s.type == 'Sunscreen' && s.outcome == Outcome.done,
+      ))
         _hbBadge(c, l.ses_sunscreen),
       if (g.freezes.contains(g.yesterday)) _hbText(c, l.ses_freeze),
       if (irritation) ...[
         Text(l.ses_fin_irritated),
         _hbButton(l.ses_options, _safety, ButtonVariant.text),
       ],
-      if (showPrompt) QuickCheck(onDefer: () => setState(() => showPrompt = false)),
+      if (showPrompt)
+        QuickCheck(onDefer: () => setState(() => showPrompt = false)),
       if (next != null)
         _hbText(
           c,
           l.today_next_at(next.plan.name, clockText(c, next.plan.minute)),
           role: TypeRole.body,
         ),
-      if (!o.complete) _hbButton(l.today_review, () => _options(o), ButtonVariant.tonal),
+      if (!o.complete)
+        _hbButton(l.today_review, () => _options(o), ButtonVariant.tonal),
     ], gap: 16);
   }
 
@@ -653,7 +695,13 @@ class _GuidedState extends State<_Guided> with WidgetsBindingObserver {
     ];
   }
 
-  Widget _body(BuildContext c, Occurrence o, CareStep s, bool landscape, String position) {
+  Widget _body(
+    BuildContext c,
+    Occurrence o,
+    CareStep s,
+    bool landscape,
+    String position,
+  ) {
     final short = MediaQuery.sizeOf(c).height < 500;
     final description = _hbStack([
       if (!short)
@@ -670,19 +718,28 @@ class _GuidedState extends State<_Guided> with WidgetsBindingObserver {
         header: true,
         liveRegion: true,
         label: '$position, ${s.title}',
-        child: ExcludeSemantics(child: Text(s.title, style: c.type[TypeRole.stepTitle])),
+        child: ExcludeSemantics(
+          child: Text(s.title, style: c.type[TypeRole.stepTitle]),
+        ),
       ),
       if (s.product.isNotEmpty) _hbText(c, s.product, role: TypeRole.body),
       if (g.pregnant && s.tag == 'Retinoid')
         _hbBadge(c, ComponentStrings.of(c).safetyDoctor, warning: true),
-      if (s.notes.isNotEmpty) GlowCard(kind: CardKind.inset, child: Text(s.notes)),
+      if (s.notes.isNotEmpty)
+        GlowCard(kind: CardKind.inset, child: Text(s.notes)),
+      HowToMotion(step: s),
       if (failedStep == s)
         GlowBanner(
           kind: BannerKind.error,
           text: c.l.ses_error,
           action: ActionSpec(
             c.l.common_retry,
-            () => _commit(o, s, skip: failedReason != null, retryReason: failedReason),
+            () => _commit(
+              o,
+              s,
+              skip: failedReason != null,
+              retryReason: failedReason,
+            ),
           ),
         ),
     ]);
@@ -732,10 +789,17 @@ class _GuidedState extends State<_Guided> with WidgetsBindingObserver {
     final scale = MediaQuery.textScalerOf(c).scale(16) / 16;
     final compact = size.width < 500 || scale > 1.25;
     final short = size.height < 460 && scale > 1.3;
-    final action = _hbButton(l.common_done, s == null ? _leave : () => _commit(o, s));
+    final action = _hbButton(
+      l.common_done,
+      s == null ? _leave : () => _commit(o, s),
+    );
     final skip = s == null
         ? null
-        : _hbButton(l.common_skip, () => _commit(o, s, skip: true), ButtonVariant.text);
+        : _hbButton(
+            l.common_skip,
+            () => _commit(o, s, skip: true),
+            ButtonVariant.text,
+          );
     final title = l.today_routine(o.plan.name);
     final header = Row(
       spacing: 8,
@@ -808,17 +872,29 @@ class _GuidedState extends State<_Guided> with WidgetsBindingObserver {
                           label: position,
                         ),
                       if (s == null && _savingFrom != null)
-                        Semantics(liveRegion: true, child: Text(l.common_saving))
+                        Semantics(
+                          liveRegion: true,
+                          child: Text(l.common_saving),
+                        )
                       else if (s == null)
-                        KeyedSubtree(key: const ValueKey('receipt'), child: _finish(c, o))
+                        KeyedSubtree(
+                          key: const ValueKey('receipt'),
+                          child: _finish(c, o),
+                        )
                       else
                         Semantics(
                           customSemanticsActions: {
-                            CustomSemanticsAction(label: l.ses_mark): () => _commit(o, s),
-                            CustomSemanticsAction(label: l.ses_skip_confirm): () =>
+                            CustomSemanticsAction(label: l.ses_mark): () =>
+                                _commit(o, s),
+                            CustomSemanticsAction(
+                              label: l.ses_skip_confirm,
+                            ): () =>
                                 _commit(o, s, skip: true),
-                            if (s.seconds > 0 && o.timer.phase == TimerPhase.idle)
-                              CustomSemanticsAction(label: l.ses_start_timer): () =>
+                            if (s.seconds > 0 &&
+                                o.timer.phase == TimerPhase.idle)
+                              CustomSemanticsAction(
+                                label: l.ses_start_timer,
+                              ): () =>
                                   _startTimer(o, s),
                           },
                           child: AnimatedSwitcher(
@@ -831,7 +907,9 @@ class _GuidedState extends State<_Guided> with WidgetsBindingObserver {
                                 child: Transform.translate(
                                   offset: Offset(
                                     0,
-                                    (a.status == AnimationStatus.reverse ? -16 : 16) *
+                                    (a.status == AnimationStatus.reverse
+                                            ? -16
+                                            : 16) *
                                         (1 - a.value),
                                   ),
                                   child: child,

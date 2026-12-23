@@ -14,6 +14,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter/semantics.dart' show CustomSemanticsAction;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:video_player/video_player.dart';
 import 'package:intl/intl.dart' show DateFormat, NumberFormat;
 import 'package:glowlog_components/design_system.dart';
 
@@ -35,6 +36,7 @@ part 'habits.dart';
 part 'habits_editor.dart';
 part 'habits_reminders.dart';
 part 'habits_session.dart';
+part 'motion.dart';
 part 'progress.dart';
 part 'vault.dart';
 part 'vault_media.dart';
@@ -51,14 +53,16 @@ final logProvider = Provider<Log>((ref) {
 });
 
 class _Session extends InheritedNotifier<Log> {
-  const _Session({required Log model, required super.child}) : super(notifier: model);
+  const _Session({required Log model, required super.child})
+    : super(notifier: model);
 }
 
 final _expandedEnglish = ExpandedEnglish();
 
 extension GlowHost on BuildContext {
-  AppLocalizations get l =>
-      kDebugMode && readLog.debug.pseudo ? _expandedEnglish : AppLocalizations.of(this);
+  AppLocalizations get l => kDebugMode && readLog.debug.pseudo
+      ? _expandedEnglish
+      : AppLocalizations.of(this);
   Log get log => dependOnInheritedWidgetOfExactType<_Session>()!.notifier!;
   Log get readLog => getInheritedWidgetOfExactType<_Session>()!.notifier!;
 }
@@ -104,7 +108,10 @@ class _GlowAppState extends ConsumerState<GlowApp> with WidgetsBindingObserver {
     if (widget.fixture == null) {
       unawaited(prompts.readInstalledVersion());
       _clockEvents.setMethodCallHandler((call) async {
-        if (call.method == 'changed' && _foreground && !g.opening && g._store != null) {
+        if (call.method == 'changed' &&
+            _foreground &&
+            !g.opening &&
+            g._store != null) {
           await _resume();
         }
       });
@@ -117,7 +124,8 @@ class _GlowAppState extends ConsumerState<GlowApp> with WidgetsBindingObserver {
     if (g.opening) return;
     g.opening = true;
     g.launchError = null;
-    if (router.routeInformationProvider.value.uri.path == '/launch') g._publish();
+    if (router.routeInformationProvider.value.uri.path == '/launch')
+      g._publish();
     JournalStore? store;
     var stage = OpenStage.lease;
     try {
@@ -138,7 +146,10 @@ class _GlowAppState extends ConsumerState<GlowApp> with WidgetsBindingObserver {
       await store?.close();
       if (mounted) {
         g.launchError =
-            (error is JournalOpenFailure ? error : JournalOpenFailure(stage, error)).code;
+            (error is JournalOpenFailure
+                    ? error
+                    : JournalOpenFailure(stage, error))
+                .code;
         g.opening = false;
         g._publish();
       }
@@ -189,7 +200,9 @@ class _GlowAppState extends ConsumerState<GlowApp> with WidgetsBindingObserver {
     ticker?.cancel();
     if (!_foreground) return;
     final now = g.now;
-    final delay = Duration(milliseconds: 60000 - now.second * 1000 - now.millisecond);
+    final delay = Duration(
+      milliseconds: 60000 - now.second * 1000 - now.millisecond,
+    );
     ticker = Timer(delay, () {
       g.tick(minuteOnly: true);
       _scheduleMinute();
@@ -237,8 +250,10 @@ class _GlowAppState extends ConsumerState<GlowApp> with WidgetsBindingObserver {
         themeMode: kDebugMode ? g.debugTheme : g.appearanceTheme,
         themeAnimationDuration:
             g.reduce ||
-                (widget.media?.disableAnimations ?? MediaQuery.disableAnimationsOf(c)) ||
-                (widget.media?.accessibleNavigation ?? MediaQuery.accessibleNavigationOf(c))
+                (widget.media?.disableAnimations ??
+                    MediaQuery.disableAnimationsOf(c)) ||
+                (widget.media?.accessibleNavigation ??
+                    MediaQuery.accessibleNavigationOf(c))
             ? Duration.zero
             : const Duration(milliseconds: 180),
         themeAnimationCurve: Curves.easeOutCubic,
@@ -252,21 +267,29 @@ class _GlowAppState extends ConsumerState<GlowApp> with WidgetsBindingObserver {
           final l = c.l;
           var media = widget.media ?? MediaQuery.of(c);
           if (kDebugMode) media = g.previewMedia(media);
-          g.systemReduced = media.disableAnimations || media.accessibleNavigation;
+          g.systemReduced =
+              media.disableAnimations || media.accessibleNavigation;
           final reduced = g.systemReduced || g.reduce;
-          final dark = ThemeData.estimateBrightnessForColor(c.ink.bg) == Brightness.dark;
+          final dark =
+              ThemeData.estimateBrightnessForColor(c.ink.bg) == Brightness.dark;
           return AnnotatedRegion<SystemUiOverlayStyle>(
-            value: (dark ? SystemUiOverlayStyle.light : SystemUiOverlayStyle.dark).copyWith(
-              statusBarColor: Colors.transparent,
-              systemNavigationBarColor: Colors.transparent,
-              systemNavigationBarIconBrightness: dark ? Brightness.light : Brightness.dark,
-            ),
+            value:
+                (dark ? SystemUiOverlayStyle.light : SystemUiOverlayStyle.dark)
+                    .copyWith(
+                      statusBarColor: Colors.transparent,
+                      systemNavigationBarColor: Colors.transparent,
+                      systemNavigationBarIconBrightness: dark
+                          ? Brightness.light
+                          : Brightness.dark,
+                    ),
             child: MediaQuery(
               data: media.copyWith(disableAnimations: reduced),
               child: Directionality(
                 textDirection:
                     widget.direction ??
-                    (kDebugMode && g.rtl ? TextDirection.rtl : Directionality.of(c)),
+                    (kDebugMode && g.rtl
+                        ? TextDirection.rtl
+                        : Directionality.of(c)),
                 child: MotionScope(
                   motion: GlowMotion(
                     reduce: reduced,
@@ -277,7 +300,8 @@ class _GlowAppState extends ConsumerState<GlowApp> with WidgetsBindingObserver {
                     pending: (_) => l.common_saving,
                     ratingLabel: l.rate_label,
                     question: l.today_rating_prompt,
-                    number: (n) => NumberFormat.decimalPattern(l.localeName).format(n),
+                    number: (n) =>
+                        NumberFormat.decimalPattern(l.localeName).format(n),
                     counter: (n, max) => l.common_count(max, n),
                     increase: l.common_increase,
                     decrease: l.common_decrease,
@@ -288,9 +312,12 @@ class _GlowAppState extends ConsumerState<GlowApp> with WidgetsBindingObserver {
                     beginCount: l.rate_breakouts_cta,
                     breakouts: l.rate_count,
                     child: ReportTitles(
-                      label: (s) => s == ReportSection.progress ? l.g_progress : l.g_details,
+                      label: (s) => s == ReportSection.progress
+                          ? l.g_progress
+                          : l.g_details,
                       child: PickerHost(
-                        time: (c, t) => showTimePicker(context: c, initialTime: t),
+                        time: (c, t) =>
+                            showTimePicker(context: c, initialTime: t),
                         date: (c, d, lo, hi) => showDatePicker(
                           context: c,
                           initialDate: d,
@@ -302,7 +329,10 @@ class _GlowAppState extends ConsumerState<GlowApp> with WidgetsBindingObserver {
                           children: [
                             ExcludeSemantics(
                               excluding: g.savingFailed,
-                              child: IgnorePointer(ignoring: g.savingFailed, child: n!),
+                              child: IgnorePointer(
+                                ignoring: g.savingFailed,
+                                child: n!,
+                              ),
                             ),
                             if (g.savingFailed && !g.opening)
                               Navigator(
@@ -315,24 +345,34 @@ class _GlowAppState extends ConsumerState<GlowApp> with WidgetsBindingObserver {
                                           child: SingleChildScrollView(
                                             padding: const EdgeInsets.all(24),
                                             child: ConstrainedBox(
-                                              constraints: const BoxConstraints(maxWidth: 480),
+                                              constraints: const BoxConstraints(
+                                                maxWidth: 480,
+                                              ),
                                               child: Column(
                                                 mainAxisSize: MainAxisSize.min,
                                                 spacing: 20,
                                                 children: [
-                                                  const GlowIllustration(art: Art.pausedLeaf),
+                                                  const GlowIllustration(
+                                                    art: Art.pausedLeaf,
+                                                  ),
                                                   Semantics(
                                                     liveRegion: true,
-                                                    child: Text(l.journal_retry),
+                                                    child: Text(
+                                                      l.journal_retry,
+                                                    ),
                                                   ),
                                                   GlowButton(
-                                                    variant: ButtonVariant.primary,
+                                                    variant:
+                                                        ButtonVariant.primary,
                                                     label: l.common_retry,
                                                     onPressed: g.retrySave,
                                                   ),
                                                   if (g.adult)
                                                     SafetyAction(
-                                                      onPressed: () => showSafety(retryContext),
+                                                      onPressed: () =>
+                                                          showSafety(
+                                                            retryContext,
+                                                          ),
                                                     ),
                                                 ],
                                               ),
@@ -411,15 +451,18 @@ GoRouter _router(Log g, String initial) {
     overridePlatformDefaultLocation: true,
     redirect: (c, s) {
       final p = s.uri.path;
-      if (g.opening || g.launchError != null) return p == '/launch' ? null : '/launch';
+      if (g.opening || g.launchError != null)
+        return p == '/launch' ? null : '/launch';
       if (p == '/launch') return null;
-      if (!g.adult && !onboarding.take(3).contains(p)) return '/onboarding/welcome';
+      if (!g.adult && !onboarding.take(3).contains(p))
+        return '/onboarding/welcome';
       if (!g.onboarded && !onboarding.contains(p)) return g.stage;
       if (g.onboarded && onboarding.contains(p)) return '/today';
       if (p.startsWith('/session/')) {
         final item = g.find(s.pathParameters['occurrenceId'] ?? '');
         final gen = s.uri.queryParameters['generation'];
-        if (item == null || gen != null && int.tryParse(gen) != item.plan.revision) {
+        if (item == null ||
+            gen != null && int.tryParse(gen) != item.plan.revision) {
           WidgetsBinding.instance.addPostFrameCallback((_) {
             if (c.mounted) toast(c, c.l.today_stale);
           });
@@ -432,14 +475,17 @@ GoRouter _router(Log g, String initial) {
     routes: [
       route('/launch', (c, s) => const _Launch()),
       for (final p in onboarding) route(p, habitsPage),
-      if (kDebugMode) route('/debug/gallery', (c, s) => const DesignGalleryPage()),
+      if (kDebugMode)
+        route('/debug/gallery', (c, s) => const DesignGalleryPage()),
       StatefulShellRoute(
         navigatorContainerBuilder: (c, s, branches) =>
             _BranchViews(active: s.currentIndex, branches: branches),
         builder: (c, s, shell) => _Shell(shell: shell),
         branches: [
           StatefulShellBranch(
-            routes: [route('/today', (c, s) => const TodayScreen(), root: true)],
+            routes: [
+              route('/today', (c, s) => const TodayScreen(), root: true),
+            ],
           ),
           StatefulShellBranch(
             routes: [
@@ -449,8 +495,16 @@ GoRouter _router(Log g, String initial) {
                 root: true,
                 routes: [
                   route('templates', habitsPage),
-                  route('products', progressPage, routes: [route('new', progressPage)]),
-                  route(':id', habitsPage, routes: [route('step/:stepId', habitsPage)]),
+                  route(
+                    'products',
+                    progressPage,
+                    routes: [route('new', progressPage)],
+                  ),
+                  route(
+                    ':id',
+                    habitsPage,
+                    routes: [route('step/:stepId', habitsPage)],
+                  ),
                 ],
               ),
             ],
@@ -487,7 +541,8 @@ GoRouter _router(Log g, String initial) {
                   ])
                     route(p, progressPage),
                   for (final p in ['vault', 'recovery']) route(p, vaultPage),
-                  for (final p in ['reminders', 'reminder-status']) route(p, habitsPage),
+                  for (final p in ['reminders', 'reminder-status'])
+                    route(p, habitsPage),
                 ],
               ),
             ],
@@ -531,7 +586,8 @@ class _ShellState extends State<_Shell> {
           if (e.widget is Offstage && (e.widget as Offstage).offstage) return;
           if (e is StatefulElement && e.state is ScrollableState) {
             final pos = (e.state as ScrollableState).position;
-            if (pos.axis == Axis.vertical && pos.hasPixels && pos.pixels > 0) vertical = pos;
+            if (pos.axis == Axis.vertical && pos.hasPixels && pos.pixels > 0)
+              vertical = pos;
           }
           if (vertical == null) e.visitChildren(search);
         }
@@ -541,7 +597,11 @@ class _ShellState extends State<_Shell> {
           if (c.motion.reduce) {
             vertical!.jumpTo(0);
           } else {
-            vertical!.animateTo(0, duration: c.motion.standard, curve: GlowMotion.cStandard);
+            vertical!.animateTo(
+              0,
+              duration: c.motion.standard,
+              curve: GlowMotion.cStandard,
+            );
           }
           return;
         }
@@ -564,7 +624,11 @@ class _ShellState extends State<_Shell> {
               color: c.ink.surface,
               child: SafeArea(
                 top: false,
-                child: GlowNavBar(index: index, vaultLocked: locked, onSelect: select),
+                child: GlowNavBar(
+                  index: index,
+                  vaultLocked: locked,
+                  onSelect: select,
+                ),
               ),
             ),
       body: Row(
@@ -573,7 +637,11 @@ class _ShellState extends State<_Shell> {
           if (rail)
             SafeArea(
               right: false,
-              child: GlowRail(index: index, vaultLocked: locked, onSelect: select),
+              child: GlowRail(
+                index: index,
+                vaultLocked: locked,
+                onSelect: select,
+              ),
             ),
           Expanded(child: shell),
         ],
@@ -645,7 +713,10 @@ class _LaunchState extends State<_Launch> {
   @override
   void initState() {
     super.initState();
-    _progress = Timer(const Duration(milliseconds: 500), () => setState(() => _slow = true));
+    _progress = Timer(
+      const Duration(milliseconds: 500),
+      () => setState(() => _slow = true),
+    );
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) _open();
     });
@@ -709,7 +780,11 @@ class _LaunchState extends State<_Launch> {
                   if (migrating)
                     LinearProgressIndicator(value: c.motion.reduce ? 0 : null)
                   else
-                    Text(g.launchError == 'storage' ? l.launch_storage : l.launch_recovery),
+                    Text(
+                      g.launchError == 'storage'
+                          ? l.launch_storage
+                          : l.launch_recovery,
+                    ),
                   if (!kDebugMode)
                     GlowButton(
                       variant: ButtonVariant.secondary,
@@ -742,11 +817,15 @@ class _LaunchState extends State<_Launch> {
                             spacing: 16,
                             children: [
                               Text(_deviceLabel(g, l)),
-                              Text(l.pref_diag_errors, style: c.type[TypeRole.titleSmall]),
+                              Text(
+                                l.pref_diag_errors,
+                                style: c.type[TypeRole.titleSmall],
+                              ),
                               SelectableText(
                                 g.launchError == 'storage'
                                     ? 'START_STORAGE'
-                                    : g.launchError?.startsWith('START_') == true
+                                    : g.launchError?.startsWith('START_') ==
+                                          true
                                     ? g.launchError!
                                     : 'START_OPEN',
                               ),
@@ -781,8 +860,12 @@ class _BranchViews extends StatefulWidget {
   State<_BranchViews> createState() => _BranchViewsState();
 }
 
-class _BranchViewsState extends State<_BranchViews> with SingleTickerProviderStateMixin {
-  late final AnimationController fade = AnimationController(vsync: this, value: 1);
+class _BranchViewsState extends State<_BranchViews>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController fade = AnimationController(
+    vsync: this,
+    value: 1,
+  );
   int? previous;
   @override
   void didUpdateWidget(_BranchViews old) {
