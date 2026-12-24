@@ -51,10 +51,16 @@ List<MotionClip> motionClipsForStep(CareStep step) {
   if (word('shave') || word('razor')) {
     return _seq(['shave_cream', 'shave_strokes', 'razor_rinse']);
   }
-  if (word('makeup') || word('micellar') || title.contains('remover')) {
+  if ((word('makeup') &&
+          (title.contains('remove') || title.contains('removal'))) ||
+      word('micellar') ||
+      title.contains('remover')) {
     return _seq(['hands_dry', 'remover_pad', 'pad_eye', 'pad_wipe', 'pad_all']);
   }
   if (word('toner') || word('essence')) return _seq(['toner_press']);
+  if (title.contains('wash hands') || title.contains('wash your hands')) {
+    return _seq(['hands_wash']);
+  }
   if (title.contains('dry hands') || title.contains('dry your hands')) {
     return _seq(['hands_dry']);
   }
@@ -113,6 +119,7 @@ class _HowToMotionState extends State<HowToMotion> with WidgetsBindingObserver {
     super.didChangeDependencies();
     if (context.motion.reduce) {
       _controller?.pause();
+      _disposeController();
     } else if (clips.isNotEmpty &&
         !motionUseFakePlayer &&
         _controller == null &&
