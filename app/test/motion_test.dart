@@ -56,6 +56,9 @@ void main() {
       'water_smooth',
       'pat_dry',
     ]);
+    // False positives: mask/product names must not trigger cleanser clips.
+    expect(names(_step('Mask', 'Wash-off mask')), isEmpty);
+    expect(names(_step('Other', 'Wash and dry hands')), ['hands_dry']);
     // No finished clip yet: no video, no error.
     expect(names(_step('Moisturizer', 'Moisturizer')), isEmpty);
     expect(names(_step('Sunscreen', 'Sunscreen')), isEmpty);
